@@ -1,0 +1,146 @@
+{
+  "case_id": "case_352",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_352",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": 32.0,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_299"
+      },
+      "allocation_usd": 69
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_300"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "unallocated_budget_usd": 71,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_299"
+      },
+      "spend_usd": 93,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_299"
+      },
+      "spend_usd": 93,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 13.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_300"
+      },
+      "spend_usd": 93,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_28",
+          "ad_29"
+        ],
+        "varied": [
+          "creative"
+        ],
+        "held_fixed": [
+          "scope_id"
+        ],
+        "decision_rule": "Test ad variants with at least $32 media per arm to evaluate number transfers and household qualification."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_299",
+        "detail": "Dallas-Fort Worth scope capped at 114.0 USD."
+      },
+      {
+        "source_id": "scope_300",
+        "detail": "Houston scope capped at 75.0 USD."
+      }
+    ],
+    "rationale": "Funded approved rollout placements in Dallas-Fort Worth (scope_299) and Houston (scope_300) up to their respective caps, leaving 71 USD unallocated. A test slot is proposed using the remaining balance since it meets the estimated cost of 64 USD."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

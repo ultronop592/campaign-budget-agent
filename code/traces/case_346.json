@@ -1,0 +1,98 @@
+{
+  "case_id": "case_346",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_346",
+    "closed_scopes": [
+      "scope_505"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 125,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_504"
+      },
+      "spend_usd": 899.19,
+      "qualifying_outcomes": 207,
+      "primary": {
+        "name": "net_value",
+        "value": -1520.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_504"
+      },
+      "spend_usd": 899.19,
+      "qualifying_outcomes": 153,
+      "primary": {
+        "name": "net_value",
+        "value": -1358.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_504",
+        "detail": "California scope eligible with max spend USD 125.0"
+      },
+      {
+        "source_id": "campaign_20",
+        "detail": "Campaign ID campaign_20 for Nike Air Monarch IV"
+      },
+      {
+        "source_id": "case_346",
+        "detail": "Case ID case_346 with total budget USD 125"
+      }
+    ],
+    "rationale": "The budget of USD 125 is left unallocated as neither reservation offers positive net value under campaign_20. Scope scope_504 in California is eligible, and secondary return rates for both variants meet the limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

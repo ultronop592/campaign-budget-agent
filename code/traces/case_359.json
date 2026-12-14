@@ -1,0 +1,119 @@
+{
+  "case_id": "case_359",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_359",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2203"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_1255"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_1255"
+      },
+      "spend_usd": 779.13,
+      "qualifying_outcomes": 165,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_1255"
+      },
+      "spend_usd": 779.13,
+      "qualifying_outcomes": 121,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate clear call focus and trend-focused messaging inspired by peer creative ad_119 to set an engagement target.",
+        "reference": "ad_119"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1255",
+        "detail": "Allocated USD 150 to scope_1255 on Facebook feed in California."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Ad variant ad_117 achieved 165 qualifying orders with a cost per outcome of USD 4.72."
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Ad variant ad_118 achieved 121 qualifying orders with a cost per outcome of USD 6.44."
+      },
+      {
+        "source_id": "ad_119",
+        "detail": "Peer creative from Anker soundcore used for inspiration."
+      }
+    ],
+    "rationale": "Allocated the full USD 150 budget to scope_1255 targeting Facebook in California. Client spend continues to make sense for ad_117, which delivered 165 paid, fulfilled Soundgear Clips orders that customers kept through the return window at a cost per outcome of USD 4.72, meeting the secondary return rate limit of under 10 percent at 8.33 percent. Anker soundcore's peer creative ad_119 inspires a clearer call-focused engagement angle for future tests. There is USD 0 left unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

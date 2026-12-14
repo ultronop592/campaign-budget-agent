@@ -1,0 +1,102 @@
+{
+  "case_id": "case_350",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_350",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2195"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1249"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1249"
+      },
+      "spend_usd": 960.57,
+      "qualifying_outcomes": 273,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_1249"
+      },
+      "spend_usd": 960.57,
+      "qualifying_outcomes": 221,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1249",
+        "detail": "Eligible scope with maximum spend of 160.0 USD."
+      },
+      {
+        "source_id": "delivery_2195",
+        "detail": "Reference delivery extract used for the campaign review."
+      }
+    ],
+    "rationale": "Allocated the full budget of 160 USD to scope_1249 for ad_81, leaving 0 USD unallocated. Secondary metrics met the required thresholds under campaign_18."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

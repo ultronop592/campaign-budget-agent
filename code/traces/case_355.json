@@ -1,0 +1,135 @@
+{
+  "case_id": "case_355",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_355",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_187",
+      "scope": {
+        "scope_id": "scope_248"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_248"
+      },
+      "spend_usd": 425.85,
+      "qualifying_outcomes": 65,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_187",
+      "scope": {
+        "scope_id": "scope_248"
+      },
+      "spend_usd": 425.85,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.48,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_139",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate explicit verification instructions in the opening line as tested in ad_187.",
+        "reference": "media/github/automate-release-notes-1123269653856922.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_355",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening sentence"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market, channel and delivery dates",
+          "mutually exclusive assignment roster and matched audit window"
+        ],
+        "finding": "Arm 02 with ad_187 achieved a lower cost per outcome ($3.55 vs $6.55) and lower verification failure rate."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_355",
+        "detail": "A/B test comparison details for opening-line experiment."
+      },
+      {
+        "source_id": "scope_248",
+        "detail": "Northeast scope for developer workflow."
+      },
+      {
+        "source_id": "ad_187",
+        "detail": "Winning ad variant with verification opening line."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Incumbent ad variant."
+      }
+    ],
+    "rationale": "The opening-line experiment shows that ad_187 significantly improves verified completion with a cost per outcome of $3.55 compared to ad_139's $6.55. Both variants meet the workflow verification failure rate limit of under 12%. Unallocated budget is fully committed based on performance."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

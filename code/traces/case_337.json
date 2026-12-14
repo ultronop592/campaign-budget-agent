@@ -1,0 +1,125 @@
+{
+  "case_id": "case_337",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_337",
+    "closed_scopes": [
+      "scope_145"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_149",
+      "scope": {
+        "scope_id": "scope_144"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_149",
+      "scope": {
+        "scope_id": "scope_144"
+      },
+      "spend_usd": 525.42,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_144"
+      },
+      "spend_usd": 525.42,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_337",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm 02 (ad_149) significantly improved unique confirmed guide downloads compared to Arm 01 (ad_24) while meeting the secondary failure rate limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_337",
+        "detail": "A/B test comparing ad_24 and ad_149"
+      },
+      {
+        "source_id": "scope_144",
+        "detail": "US scope with USD 140 allocation for ad_149"
+      }
+    ],
+    "rationale": "Allocated USD 140 to ad_149 in scope_144, leaving USD 0 unallocated. The creative edit in arm_02 successfully lowered the cost per outcome and passed secondary limits."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

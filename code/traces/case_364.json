@@ -1,0 +1,102 @@
+{
+  "case_id": "case_364",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_364",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2207"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1258"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1258"
+      },
+      "spend_usd": 1148.28,
+      "qualifying_outcomes": 266,
+      "primary": {
+        "name": "net_value",
+        "value": 10023.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1258"
+      },
+      "spend_usd": 1148.28,
+      "qualifying_outcomes": 210,
+      "primary": {
+        "name": "net_value",
+        "value": 7671.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_364",
+        "detail": "Campaign 26 Bose Coastal Collection target review"
+      },
+      {
+        "source_id": "scope_1258",
+        "detail": "New York eligible scope with 155 USD spend allocation"
+      }
+    ],
+    "rationale": "Spend is directed to New York scope scope_1258 using ad variant ad_123, delivering net value of 10023.72 USD and a coastal collection return rate of 4.55% meeting the <= 8% limit. All 155 USD of the budget is allocated with zero remaining unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

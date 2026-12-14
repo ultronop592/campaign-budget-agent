@@ -1,0 +1,119 @@
+{
+  "case_id": "case_375",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_375",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_1415"
+      },
+      "allocation_usd": 82
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_1416"
+      },
+      "allocation_usd": 63
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_1415"
+      },
+      "spend_usd": 664.2,
+      "qualifying_outcomes": 102,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_1416"
+      },
+      "spend_usd": 664.2,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.06,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "workflow_check",
+        "proposed_change": "Test when the workflow check appears in the ad as requested.",
+        "reference": "ad_113"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1415",
+        "detail": "Northeast scope max spend USD 110 with ad_113 allocated USD 82."
+      },
+      {
+        "source_id": "scope_1416",
+        "detail": "West Coast scope max spend USD 90 with ad_114 allocated USD 63."
+      },
+      {
+        "source_id": "ad-limit_554",
+        "detail": "Current signed spend clearance for placement ad_113 is USD 82.0."
+      }
+    ],
+    "rationale": "Rollout allocations are set to USD 82 for ad_113 and USD 63 for ad_114 under the $145 budget limit, fully exhausting available funds with zero unallocated budget. Secondary post-publish verification failure rates remain well below the 10% limit. Testing the second variant later will evaluate workflow check placement timing."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

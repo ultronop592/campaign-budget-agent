@@ -1,0 +1,105 @@
+{
+  "case_id": "case_336",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_336",
+    "closed_scopes": [
+      "scope_1245",
+      "scope_1247"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2191"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1246"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1246"
+      },
+      "spend_usd": 741.6,
+      "qualifying_outcomes": 171,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1246"
+      },
+      "spend_usd": 741.6,
+      "qualifying_outcomes": 135,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.49,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1246",
+        "detail": "Eligible scope with maximum spend and variant allocation"
+      },
+      {
+        "source_id": "campaign_14",
+        "detail": "Campaign ID for DraftKings first app open review"
+      }
+    ],
+    "rationale": "Allocated the USD 140 budget entirely to ad_63 in scope_1246, leaving USD 0 unallocated. Secondary metrics met the rejection rate limit of 5%. Delivery_2191 was reviewed as the reference extract."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

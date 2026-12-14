@@ -1,0 +1,98 @@
+{
+  "case_id": "case_343",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_343",
+    "closed_scopes": [
+      "scope_501"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 160,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_500"
+      },
+      "spend_usd": 683.04,
+      "qualifying_outcomes": 176,
+      "primary": {
+        "name": "net_value",
+        "value": -823.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_500"
+      },
+      "spend_usd": 683.04,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "net_value",
+        "value": -785.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.23,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_500",
+        "detail": "Atlanta scope eligible with max spend USD 160.0"
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign ID campaign_18 for Amazon Grocery"
+      },
+      {
+        "source_id": "case_343",
+        "detail": "Case ID case_343 with total budget USD 160"
+      }
+    ],
+    "rationale": "The budget of USD 160 is left unallocated because neither reservation offers positive net value under the specified criteria for campaign_18. Scope scope_500 in Atlanta is the only eligible delivery region, and the secondary limit for substitution_rate is met by both ad variants."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

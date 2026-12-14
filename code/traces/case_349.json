@@ -1,0 +1,106 @@
+{
+  "case_id": "case_349",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_349",
+    "closed_scopes": [
+      "scope_508"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_507"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_507"
+      },
+      "spend_usd": 631.08,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.01,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "intended_audience_share_of_delivered_guides",
+        "value": 77.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 80,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_507"
+      },
+      "spend_usd": 631.08,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.01,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "intended_audience_share_of_delivered_guides",
+        "value": 80.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 80,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_507",
+        "detail": "US scope eligible for Postman guide downloads"
+      },
+      {
+        "source_id": "campaign_05",
+        "detail": "Campaign ID campaign_05 for Postman"
+      },
+      {
+        "source_id": "case_349",
+        "detail": "Case ID case_349 with USD 140 budget"
+      }
+    ],
+    "rationale": "The USD 140 budget is allocated to ad_variant_id ad_25 in scope_507. While ad_24 had a lower cost per outcome, it failed the secondary audit limit of 80% intended audience share (77.5%), making ad_25 the compliant choice at an 80.0% share."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

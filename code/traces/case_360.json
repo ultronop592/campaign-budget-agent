@@ -1,0 +1,100 @@
+{
+  "case_id": "case_360",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_360",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_511"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_511"
+      },
+      "spend_usd": 786.76,
+      "qualifying_outcomes": 312,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_511"
+      },
+      "spend_usd": 786.76,
+      "qualifying_outcomes": 247,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_511",
+        "detail": "Defines Greater London delivery scope and shopper audience."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Meets stock-related cancellation rate limit of <= 8% with 6.0%."
+      }
+    ],
+    "rationale": "Ad_68 was allocated the next USD 145 because it met the secondary stock-related cancellation rate limit of <= 8% (at 6.0%), whereas ad_67 failed the limit at 9.0%. All budget is fully allocated with no remainder. Secondary limit checks were strictly enforced."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

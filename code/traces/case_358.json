@@ -1,0 +1,116 @@
+{
+  "case_id": "case_358",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_358",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_509"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_509"
+      },
+      "spend_usd": 496,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 78.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_509"
+      },
+      "spend_usd": 496,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 84.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_140",
+        "element": "ad_copy",
+        "proposed_change": "Extend ad_140 as it successfully meets the practice workspace quality floor.",
+        "reference": "media/github/one-patch-every-repo-1029248403561261.mp4"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_509",
+        "detail": "Northeast maintainer scope."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Winning creative meeting practice org share threshold."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Creative failing secondary limit."
+      },
+      {
+        "source_id": "case_358",
+        "detail": "Case context and constraints."
+      }
+    ],
+    "rationale": "Ad_140 is selected for extension in the Northeast because it satisfies the practice workspace quality floor with an 84.44% correct share, exceeding the 82% requirement. Ad_139 failed this secondary limit at 78.16%. The allocation fully utilizes the $130 budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
