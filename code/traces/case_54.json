@@ -1,0 +1,219 @@
+{
+  "case_id": "case_54",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_54",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "o",
+      "n",
+      "e",
+      " ",
+      "p",
+      "a",
+      "i",
+      "d",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "f",
+      "u",
+      "l",
+      "f",
+      "i",
+      "l",
+      "l",
+      "e",
+      "d",
+      " ",
+      "F",
+      "o",
+      "l",
+      "d",
+      "8",
+      " ",
+      "s",
+      "w",
+      "i",
+      "t",
+      "c",
+      "h",
+      "e",
+      "r",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      " ",
+      "p",
+      "e",
+      "r",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "h",
+      "o",
+      "u",
+      "s",
+      "e",
+      "h",
+      "o",
+      "l",
+      "d",
+      " ",
+      "i",
+      "f",
+      " ",
+      "k",
+      "e",
+      "p",
+      "t",
+      " ",
+      "t",
+      "h",
+      "r",
+      "o",
+      "u",
+      "g",
+      "h",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "e",
+      "t",
+      "u",
+      "r",
+      "n",
+      " ",
+      "w",
+      "i",
+      "n",
+      "d",
+      "o",
+      "w",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_336"
+      },
+      "allocation_usd": 71
+    },
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_336"
+      },
+      "allocation_usd": 89
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_336"
+      },
+      "spend_usd": 1453.08,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 108,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.63,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_336"
+      },
+      "spend_usd": 1453.08,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 156,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_336",
+        "detail": "Eligible YouTube in-feed scope in California with max spend USD 160.0."
+      },
+      {
+        "source_id": "ad-limit_715",
+        "detail": "Signed indivisible booking for ad_42 at $71 total."
+      },
+      {
+        "source_id": "ad-limit_713",
+        "detail": "Signed indivisible booking for ad_41 at $150 total."
+      }
+    ],
+    "rationale": "Both ad_41 and ad_42 satisfy the return rate ceiling of <= 10% (7.63% and 7.41% respectively). Budget is allocated across the approved options in California (scope_336), with ad_42 receiving $71 and ad_41 receiving $89, fully using the $160 budget with $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

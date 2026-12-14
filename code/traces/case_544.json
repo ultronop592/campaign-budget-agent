@@ -1,0 +1,100 @@
+{
+  "case_id": "case_544",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_544",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_1006"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_1006"
+      },
+      "spend_usd": 689.5,
+      "qualifying_outcomes": 147,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_1007"
+      },
+      "spend_usd": 689.5,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_419",
+        "detail": "Ad limit restricts spend on scope_1006 to USD 150."
+      },
+      {
+        "source_id": "scope_1006",
+        "detail": "Eligible scope for California."
+      }
+    ],
+    "rationale": "An additional budget of USD 150 is allocated entirely to scope_1006 (California) for variant ad_117, fully exhausting the available ad limit and remaining budget without any unallocated funds. Both variants meet the secondary return rate limit under 10 percent, with ad_117 demonstrating superior cost efficiency."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

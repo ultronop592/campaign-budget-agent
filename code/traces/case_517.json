@@ -1,0 +1,102 @@
+{
+  "case_id": "case_517",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_517",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2304"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1328"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1328"
+      },
+      "spend_usd": 658.62,
+      "qualifying_outcomes": 180,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1328"
+      },
+      "spend_usd": 658.62,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1328",
+        "detail": "Mumbai eligible scope for Stack Leatherette case sales."
+      },
+      {
+        "source_id": "delivery_2304",
+        "detail": "Reference extract for past campaign review."
+      }
+    ],
+    "rationale": "The $150 budget is allocated entirely to Mumbai (scope_1328) for ad_33, which achieves an efficient cost per outcome of $3.66. Secondary metrics for eligible case return rates remain well below the 10% limit at 6.06%. Delivery_2304 is used as the reference extract for the review."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

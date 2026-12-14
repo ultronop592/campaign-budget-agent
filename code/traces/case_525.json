@@ -1,0 +1,112 @@
+{
+  "case_id": "case_525",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_525",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_601"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "unallocated_budget_usd": 70,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_601"
+      },
+      "spend_usd": 230.56,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_601"
+      },
+      "spend_usd": 273.8,
+      "qualifying_outcomes": 52,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_107",
+        "element": "ad_copy",
+        "proposed_change": "Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero.",
+        "reference": "media/stripe/share-a-payment-link-1683921193299585.mp4"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_23",
+        "detail": "Stripe campaign to get small merchants to complete their first Payment Link checkout in test mode."
+      },
+      {
+        "source_id": "scope_601",
+        "detail": "US Eastern scope with max spend USD 140.0."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Ad variant with confirmed outcomes and USD 273.8 spend."
+      }
+    ],
+    "rationale": "With a budget of $140, allocations are set to $70 for ad_108 in scope_601, leaving $70 unallocated. Ad_108 achieved confirmed outcomes with a live mode misrouting rate of 0.0%, meeting the limit of <= 2%. Since ad_107 has a settled count of zero outcomes, a follow-up creative test is recommended for ad_107 per account notes."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

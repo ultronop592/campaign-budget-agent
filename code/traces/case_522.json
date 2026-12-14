@@ -1,0 +1,100 @@
+{
+  "case_id": "case_522",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_522",
+    "closed_scopes": [],
+    "min_outcomes": 8,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_600"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_600"
+      },
+      "spend_usd": 81.98,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_600"
+      },
+      "spend_usd": 81.98,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_116",
+        "detail": "Current approved ceiling of $62 for ad_93."
+      },
+      {
+        "source_id": "scope_600",
+        "detail": "California scope eligible for Air Monarch IV campaign."
+      }
+    ],
+    "rationale": "Committed $62 to ad_93 based on its approved spending limit and confirmed 10 outcomes. Ad_92 was withheld from funding because it has pending outcomes below the minimum threshold of 8. The remaining unallocated budget is $63."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

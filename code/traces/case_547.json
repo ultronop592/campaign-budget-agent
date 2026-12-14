@@ -1,0 +1,148 @@
+{
+  "case_id": "case_547",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_547",
+    "closed_scopes": [
+      "scope_1012"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1011"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1010"
+      },
+      "spend_usd": 673.28,
+      "qualifying_outcomes": 176,
+      "primary": {
+        "name": "net_value",
+        "value": 6718.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1010"
+      },
+      "spend_usd": 673.28,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "net_value",
+        "value": 4030.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1011"
+      },
+      "spend_usd": 673.28,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "net_value",
+        "value": 3694.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1011"
+      },
+      "spend_usd": 673.28,
+      "qualifying_outcomes": 208,
+      "primary": {
+        "name": "net_value",
+        "value": 8062.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1011",
+        "detail": "Active New York scope for Bose Coastal Collection."
+      },
+      {
+        "source_id": "scope_1012",
+        "detail": "Closed scope for Massachusetts."
+      }
+    ],
+    "rationale": "The next spend of USD 155 is allocated to scope_1011 in New York for variant ad_124, which achieves the highest net value and efficient qualified delivery. Massachusetts (scope_1012) is closed, and secondary return rates remain within the 8 percent limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

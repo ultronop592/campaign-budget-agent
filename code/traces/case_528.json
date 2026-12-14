@@ -1,0 +1,141 @@
+{
+  "case_id": "case_528",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_528",
+    "closed_scopes": [
+      "scope_212"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_174",
+      "scope": {
+        "scope_id": "scope_211"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_174",
+      "scope": {
+        "scope_id": "scope_211"
+      },
+      "spend_usd": 486.92,
+      "qualifying_outcomes": 147,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_211"
+      },
+      "spend_usd": 486.92,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 9.47,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_174",
+        "element": "ad_copy",
+        "proposed_change": "Apply the winning opening line to the creative in Colorado before the next flight.",
+        "reference": "media/puma/app-early-access-1829335934289583.jpg"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_528",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line in ad copy"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 2 (ad_174) achieved a lower cost per outcome of $3.31 compared to $5.80 for Arm 1 (ad_97), while both met the secondary uninstall rate limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_21",
+        "detail": "PUMA campaign for early access app orders in Colorado and Texas."
+      },
+      {
+        "source_id": "scope_211",
+        "detail": "Colorado scope with max spend USD 130.0."
+      },
+      {
+        "source_id": "ab-test_528",
+        "detail": "A/B test comparing control ad_97 and variant ad_174."
+      },
+      {
+        "source_id": "ad_174",
+        "detail": "Winning ad variant with 147 outcomes at $3.31 cost per outcome."
+      }
+    ],
+    "rationale": "The $130 budget is fully allocated to ad_174 in scope_211, with $0 unallocated. The A/B test ab-test_528 confirms that ad_174 significantly outperforms ad_97 while maintaining a seven-day uninstall rate of 8.85% (below the 10% limit). Therefore, the team can apply the proposed creative edit in Colorado before the next flight."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

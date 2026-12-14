@@ -1,0 +1,130 @@
+{
+  "case_id": "case_539",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_539",
+    "closed_scopes": [
+      "scope_128"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_143",
+      "scope": {
+        "scope_id": "scope_127"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_127"
+      },
+      "spend_usd": 668.01,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.95,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 10.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_143",
+      "scope": {
+        "scope_id": "scope_127"
+      },
+      "spend_usd": 668.01,
+      "qualifying_outcomes": 182,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 11.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_143",
+        "element": "ad_copy",
+        "proposed_change": "Retain the added opening line 'Check your dresser model before requesting the free anchoring kit.'",
+        "reference": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_539",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Arm 2 (ad_143) significantly improved primary performance, dropping cost per outcome from $7.95 to $3.67 while keeping the rejection rate within limits."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_539",
+        "detail": "IKEA control vs variation test in New York City"
+      },
+      {
+        "source_id": "scope_127",
+        "detail": "New York City scope with $120 allocation"
+      },
+      {
+        "source_id": "ad_143",
+        "detail": "Winning ad variant with updated opening line copy"
+      }
+    ],
+    "rationale": "Allocate $120 to New York City (scope_127) using ad_143, with $0 unallocated. The creative edit adding the opening check instruction drove cost per outcome down to $3.67 while satisfying secondary rejection rate limits. This successful edit can be repeated across similar dresser-owner segments."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
