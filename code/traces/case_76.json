@@ -1,0 +1,104 @@
+{
+  "case_id": "case_76",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_76",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_353"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_353"
+      },
+      "spend_usd": 1234.08,
+      "qualifying_outcomes": 288,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 83.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 88,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_353"
+      },
+      "spend_usd": 1234.08,
+      "qualifying_outcomes": 192,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 88.18,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 88,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_353",
+        "detail": "Eligible scope for Greater London with maximum spend cap of USD 135.0."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Ad variant ad_23 achieved a cost per outcome of USD 6.43 and passed the secondary metric limit at 88.18%."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Ad variant ad_21 had a lower cost per outcome of USD 4.29 but failed the secondary metric check with 83.33% vs the 88% minimum threshold."
+      }
+    ],
+    "rationale": "Budget of USD 135 is fully allocated to ad_23 in scope_353, leaving $0 unallocated. Although ad_21 posted a lower cost per outcome ($4.29 vs $6.43), its audited QR approved poster entry rate of 83.33% failed the mandatory >=88% secondary limit. Variant ad_23 met the secondary requirement with 88.18% approved poster share of QR entries."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

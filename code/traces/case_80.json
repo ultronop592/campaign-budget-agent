@@ -1,0 +1,125 @@
+{
+  "case_id": "case_80",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_80",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_178",
+      "scope": {
+        "scope_id": "scope_221"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_221"
+      },
+      "spend_usd": 369.9,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.99,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_178",
+      "scope": {
+        "scope_id": "scope_221"
+      },
+      "spend_usd": 369.9,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.95,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_80",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy (“Open the assigned Payment Link in test mode before starting checkout.”).",
+          "Changed CTA from “Sign Up” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_178) achieved 84 qualifying outcomes at a cost per outcome of USD 4.40 compared to 42 outcomes at USD 8.81 for Arm A (ad_107), successfully meeting secondary limit requirements."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_80",
+        "detail": "Comparison between ad_107 and ad_178 showing improved cost per outcome."
+      },
+      {
+        "source_id": "scope_221",
+        "detail": "Scope for US Eastern region allocated USD 140."
+      }
+    ],
+    "rationale": "Budget is fully allocated to scope_221 with USD 140 assigned to ad_variant_id ad_178, leaving USD 0 unallocated. Secondary metrics for both arms met the required limit of <= 2%. The comparison ab-test_80 confirms that the creative updates in ad_178 improved test checkout performance."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

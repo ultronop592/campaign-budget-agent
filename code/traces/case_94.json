@@ -1,0 +1,104 @@
+{
+  "case_id": "case_94",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_94",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_692"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_690"
+      },
+      "spend_usd": 492.75,
+      "qualifying_outcomes": 40,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_692"
+      },
+      "spend_usd": 492.75,
+      "qualifying_outcomes": 70,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_692",
+        "detail": "scope_692 in Nashik is eligible with max spend of $150.0 and delivered a cost per outcome of $7.04."
+      },
+      {
+        "source_id": "scope_690",
+        "detail": "scope_690 in Parbhani is eligible with max spend of $150.0 but delivered a higher cost per outcome of $12.32."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "ad_71 achieved 70 qualifying outcomes at $7.04 each with an invalid campaign code rate of 7.84%."
+      }
+    ],
+    "rationale": "Budget of $150 is allocated entirely to ad_71 in Nashik (scope_692) as it provides the most efficient delivery at a cost per outcome of $7.04 versus $12.32 for ad_72 in Parbhani (scope_690). Both variants satisfy the secondary requirement of invalid campaign code rate <= 10%, with ad_71 recording 7.84% and ad_72 recording 8.14%. Scopes scope_689 and scope_691 are ineligible, leaving $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

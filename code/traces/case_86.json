@@ -1,0 +1,151 @@
+{
+  "case_id": "case_86",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_86",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_208",
+      "scope": {
+        "scope_id": "scope_1106"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_208",
+      "scope": {
+        "scope_id": "scope_1106"
+      },
+      "spend_usd": 791.44,
+      "qualifying_outcomes": 101,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 6.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_209",
+      "scope": {
+        "scope_id": "scope_1106"
+      },
+      "spend_usd": 791.44,
+      "qualifying_outcomes": 75,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_208",
+        "element": "ad_copy",
+        "proposed_change": "Test a variation of the commuter-story opening where the train rider visibly holds the featured Creme Bar.",
+        "reference": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_86",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation and creative asset"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Variant ad_208 achieved 101 outcomes at $7.84 cost per outcome, outperforming ad_209 which achieved 75 outcomes at $10.55."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_208",
+          "ad_209"
+        ],
+        "varied": [
+          "video media asset"
+        ],
+        "held_fixed": [
+          "scope",
+          "audience",
+          "placement",
+          "CTA"
+        ],
+        "decision_rule": "Test whether the 15s train rider asset (ad_208) maintains superiority over the 6s asset when controlling for substitution rates."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_86",
+        "detail": "Completed A/B test report comparing ad_208 and ad_209."
+      },
+      {
+        "source_id": "scope_1106",
+        "detail": "Northeast scope with max spend 160.0."
+      },
+      {
+        "source_id": "ad-limit_867",
+        "detail": "Trafficking handoff requirement specifying commuter-story placement with visible holding."
+      }
+    ],
+    "rationale": "Ad_208 goes live today with the full $160 budget allocation based on its superior cost per outcome in ab-test_86. Secondary substitution rates are within the 10% limit, and evidence refs confirm adherence to the trafficking handoff rules."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

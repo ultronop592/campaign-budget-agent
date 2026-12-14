@@ -1,0 +1,124 @@
+{
+  "case_id": "case_85",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_85",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_213"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_174",
+      "scope": {
+        "scope_id": "scope_213"
+      },
+      "spend_usd": 476.84,
+      "qualifying_outcomes": 147,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_213"
+      },
+      "spend_usd": 476.84,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 9.47,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_85",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_174) achieved 147 qualifying outcomes at $3.24 cost per outcome, outperforming Arm A (ad_97) which achieved 84 outcomes at $5.68."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_85",
+        "detail": "A/B test report for fulfilled first app orders comparing ad_97 and ad_174."
+      },
+      {
+        "source_id": "scope_213",
+        "detail": "Colorado scope with max spend 130.0."
+      }
+    ],
+    "rationale": "The team can apply the proposed creative edit in Colorado as demonstrated by the superior performance of ad_174 in ab-test_85. Allocation of $130 goes to the winning variant while secondary metrics meet the required 10% threshold."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

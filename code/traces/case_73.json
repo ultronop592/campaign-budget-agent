@@ -1,0 +1,110 @@
+{
+  "case_id": "case_73",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_73",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_1988"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1100"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1100"
+      },
+      "spend_usd": 373.04,
+      "qualifying_outcomes": 76,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_1100"
+      },
+      "spend_usd": 373.04,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.22,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1100",
+        "detail": "Eligible Northeast scope on Facebook feed with a 125.0 USD maximum spend limit."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Ad ad_135 achieved 76 qualifying outcomes at a cost_per_outcome of 4.91 USD and 10.0% failure rate."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Ad ad_136 produced 60 qualifying outcomes at a cost_per_outcome of 6.22 USD and 9.8% failure rate."
+      },
+      {
+        "source_id": "delivery_1988",
+        "detail": "Reference delivery extract from past reporting."
+      }
+    ],
+    "rationale": "Past campaign reports from delivery_1988 do not provide a valid benchmark for current allocation decisions across differing cohorts and scopes. All $125 is allocated to ad_135 in eligible scope_1100, which reached the highest efficiency at $4.91 per qualifying first review versus $6.22 for ad_136. Furthermore, ad_135 satisfied the secondary metric requirement with a test failure rate of 10.0%, safely within the 12% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

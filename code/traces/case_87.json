@@ -1,0 +1,108 @@
+{
+  "case_id": "case_87",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_87",
+    "closed_scopes": [],
+    "min_outcomes": 11,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_360"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 65,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_360"
+      },
+      "spend_usd": 77.87,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.99,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_360"
+      },
+      "spend_usd": 77.87,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_77",
+        "detail": "Approved spend ceiling limits ad_12 in scope_360 to $65.0."
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "ad_12 achieved 13 confirmed qualifying outcomes at $5.99 cost_per_outcome and 7.84% seven_day_uninstall_rate, satisfying the secondary limit of <= 10% and the minimum requirement of 11 outcomes."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "ad_13 outcomes and cost_per_outcome remain pending, making it ineligible for funding unproven options."
+      },
+      {
+        "source_id": "scope_360",
+        "detail": "Eligible scope for iPhone users in Seattle with max spend of $130.0."
+      }
+    ],
+    "rationale": "Only ad_12 qualifies with 13 confirmed outcomes (exceeding the 11 outcome threshold) and meets the secondary limit with a 7.84% uninstall rate. Allocation to ad_12 is capped at $65 by ad-limit_77. The remaining $65 cannot be committed today because ad_13 has pending outcomes and cannot be funded as an unproven option."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

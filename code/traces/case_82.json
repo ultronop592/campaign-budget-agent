@@ -1,0 +1,142 @@
+{
+  "case_id": "case_82",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_82",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1381"
+      },
+      "allocation_usd": 72
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_1382"
+      },
+      "allocation_usd": 53
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1381"
+      },
+      "spend_usd": 407.45,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_1382"
+      },
+      "spend_usd": 407.45,
+      "qualifying_outcomes": 50,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.47,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_136",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate the draft creative question regarding showing a passing test result before the demo preview.",
+        "reference": "media/cursor/demo-first-review-1533986461599660.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_135",
+          "ad_136"
+        ],
+        "varied": [
+          "ad_copy",
+          "cta"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "channel"
+        ],
+        "decision_rule": "Test whether showing a passing test result before the demo preview improves the cost per first verified agent-change review while maintaining secondary limits."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1381",
+        "detail": "Max spend limit of 125.0 for Northeast scope."
+      },
+      {
+        "source_id": "scope_1382",
+        "detail": "Max spend limit of 125.0 for West Coast scope."
+      },
+      {
+        "source_id": "ad-limit_490",
+        "detail": "Current signed spend clearance for ad_135."
+      },
+      {
+        "source_id": "ad-limit_491",
+        "detail": "Current signed spend clearance for ad_136."
+      }
+    ],
+    "rationale": "Allocations adhere strictly to the available client budget of $125 distributed between ad_135 ($72) and ad_136 ($53). Both variants meet the secondary metric limit for first exercise test failure rate under 12%. A proposed test is included to evaluate the second variant using the draft creative question."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,152 @@
+{
+  "case_id": "case_93",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_93",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_215",
+      "scope": {
+        "scope_id": "scope_1108"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_214",
+      "scope": {
+        "scope_id": "scope_1108"
+      },
+      "spend_usd": 703.52,
+      "qualifying_outcomes": 74,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_215",
+      "scope": {
+        "scope_id": "scope_1108"
+      },
+      "spend_usd": 703.52,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 5.97,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_215",
+        "element": "product image",
+        "proposed_change": "Test an isolated silver-device front-and-back render variant against the approved dark device hero under the inventory requirements.",
+        "reference": "media/apple/iphone-trade-in-1446205074020714.jpg"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_93",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "placement",
+          "delivery dates and qualifying cohort",
+          "Offer and destination held fixed"
+        ],
+        "finding": "Arm 02 using ad_215 achieved 100 qualifying outcomes at a cost per outcome of USD 7.04 and a secondary metric of 5.97 percent, outperforming Arm 01."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_215",
+          "proposed_variant"
+        ],
+        "varied": [
+          "creative image render format"
+        ],
+        "held_fixed": [
+          "Currently approved cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "and CTA"
+        ],
+        "decision_rule": "Proceed with the test if the alternative silver device render maintains an invalid estimate rate at or below 8 percent while improving the cost per completed eligible trade-in estimate."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1108",
+        "detail": "California trade-in placement allocated with USD 155."
+      },
+      {
+        "source_id": "ab-test_93",
+        "comparison_id": "ab-test_93",
+        "detail": "Reported comparison between arm_01 and arm_02."
+      },
+      {
+        "source_id": "ad-limit_904",
+        "detail": "Signed trafficking handoff specifying the dark device hero display inventory."
+      }
+    ],
+    "rationale": "The USD 155 budget is fully allocated to scope_1108 using ad_215, leaving 0 unallocated. Secondary limit checks for invalid estimate rates are satisfied at 5.97%, meeting the <=8% threshold. A follow-up test is proposed to evaluate a silver device render against the approved dark device hero while keeping all other cues fixed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

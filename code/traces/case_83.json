@@ -1,0 +1,108 @@
+{
+  "case_id": "case_83",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_83",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_356"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "unallocated_budget_usd": 78,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_356"
+      },
+      "spend_usd": 643.86,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_356"
+      },
+      "spend_usd": 764.64,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.59,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.93,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "ad_copy",
+        "proposed_change": "Revise creative for ad_75 following the disappointing launch and settled zero count.",
+        "reference": "media/renault/discover-kangoo-28046608111677272.jpg"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_356",
+        "detail": "Greater London eligible scope with max spend 155.0."
+      },
+      {
+        "source_id": "ad-limit_76",
+        "detail": "Approved ceiling for ad_76 delivery line."
+      }
+    ],
+    "rationale": "The allocation commits $77 to ad_76 in Greater London, leaving $78 unallocated from the $155 budget. Secondary metric dealer no_show_rate is within the 18% limit. A follow-up creative test for ad_75 is recommended due to its settled zero qualifying outcomes."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

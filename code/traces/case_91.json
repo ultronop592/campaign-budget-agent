@@ -1,0 +1,156 @@
+{
+  "case_id": "case_91",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_91",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": 24.0,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_313"
+      },
+      "allocation_usd": 83
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_314"
+      },
+      "allocation_usd": 64
+    }
+  ],
+  "unallocated_budget_usd": 27,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_313"
+      },
+      "spend_usd": 109,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.43,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_313"
+      },
+      "spend_usd": 109,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 14.75,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_314"
+      },
+      "spend_usd": 109,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_58",
+          "ad_162"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "scope_313",
+          "cta",
+          "channel"
+        ],
+        "decision_rule": "Switch to ad_162 if it achieves lower cost_per_outcome than ad_58 while keeping two_channel_publication_failure_rate <= 12%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_49",
+        "detail": "Signed placement clearance caps ad_58 in scope_313 at $83.0."
+      },
+      {
+        "source_id": "scope_313",
+        "detail": "US Eastern scope allocated $83."
+      },
+      {
+        "source_id": "scope_314",
+        "detail": "US Pacific scope allocated $64 to ad_61, reaching its max spend."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "ad_61 meets the secondary limit in scope_314 (10.0% <= 12%) but failed in scope_313 (14.75% > 12%)."
+      }
+    ],
+    "rationale": "Rollout allocations fund ad_58 in US Eastern up to its $83 cap (ad-limit_49) and ad_61 in US Pacific up to its $64 cap, leaving $27 unallocated. A separate 2-arm test in US Eastern requires at least $48 ($24 per arm), which exceeds the remaining $27; thus, the test cannot be funded under the current budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

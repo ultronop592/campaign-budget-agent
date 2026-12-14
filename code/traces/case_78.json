@@ -1,0 +1,152 @@
+{
+  "case_id": "case_78",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_78",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_219",
+      "scope": {
+        "scope_id": "scope_1104"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_218",
+      "scope": {
+        "scope_id": "scope_1104"
+      },
+      "spend_usd": 518.14,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_219",
+      "scope": {
+        "scope_id": "scope_1104"
+      },
+      "spend_usd": 518.14,
+      "qualifying_outcomes": 93,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "visual",
+        "proposed_change": "Maintain the approved white Nike Air Monarch sneaker with navy blue accents displayed against a plain white background.",
+        "reference": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 2 (ad_219) achieved a lower cost per outcome of USD 5.57 and met the secondary return rate limit of 7.02%."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad variant"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination",
+          "CTA"
+        ],
+        "decision_rule": "Select the variant with the lowest cost per retained order that satisfies the secondary return rate limit <= 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1104",
+        "detail": "California Google Display scope with max spend USD 125.0."
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "Winning ad variant using media showing the white Nike Air Monarch sneaker with navy blue accents."
+      },
+      {
+        "source_id": "ab-test_78",
+        "detail": "Completed A/B test comparison comparing ad_218 and ad_219."
+      },
+      {
+        "source_id": "ad-limit_927",
+        "detail": "Ad limit stating the white SKU display is the only approved presentation for this placement."
+      }
+    ],
+    "rationale": "Budget is fully allocated to scope_1104 using variant ad_219 for USD 125.0, leaving USD 0 unallocated. The completed comparison ab-test_78 shows ad_219 achieved superior performance with a cost per outcome of USD 5.57 and a secondary return rate of 7.02%, successfully meeting the limit of <= 10%. Secondary limits and approved SKU presentations for California inventory have been verified."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

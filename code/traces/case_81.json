@@ -1,0 +1,104 @@
+{
+  "case_id": "case_81",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_81",
+    "closed_scopes": [],
+    "min_outcomes": 10,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_355"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_355"
+      },
+      "spend_usd": 96.14,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "net_value",
+        "value": 785.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_355"
+      },
+      "spend_usd": 96.14,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "net_value",
+        "value": 407.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.83,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_355",
+        "detail": "Scope scope_355 in New York has max_spend_usd of $155.0."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "ad_123 achieved 21 qualifying outcomes, net_value of $785.86, and a return rate of 5.56%."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "ad_124 achieved 12 qualifying outcomes, net_value of $407.86, and a return rate of 5.83%."
+      }
+    ],
+    "rationale": "The remaining $155 budget is fully allocated to ad_123 in scope_355, leaving $0 unallocated. Both ad_123 and ad_124 exceed the 10 confirmed outcomes requirement and satisfy the <= 8% Coastal Collection return rate limit (5.56% and 5.83% respectively), but ad_123 delivers higher net value ($785.86 vs $407.86)."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

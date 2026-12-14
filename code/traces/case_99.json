@@ -1,0 +1,106 @@
+{
+  "case_id": "case_99",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_99",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2004"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1111"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1111"
+      },
+      "spend_usd": 1406.72,
+      "qualifying_outcomes": 252,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 4.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1111"
+      },
+      "spend_usd": 1406.72,
+      "qualifying_outcomes": 196,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2004",
+        "detail": "delivery_2004 provided the reference extract used to review performance across scopes."
+      },
+      {
+        "source_id": "scope_1111",
+        "detail": "scope_1111 in Greater London is eligible with a max spend of $145.0."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "ad_67 achieved a cost per outcome of $5.58 with a stock-related cancellation rate of 4.44%."
+      }
+    ],
+    "rationale": "The full budget of $145 is allocated to ad_67 in Greater London (scope_1111). Delivery metrics show ad_67 is more efficient with a cost per outcome of $5.58 compared to $7.18 for ad_68, while meeting the secondary condition with a stock-related cancellation rate of 4.44% (<= 8%). Scopes scope_1110 and scope_1112 are ineligible, leaving zero unallocated budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
