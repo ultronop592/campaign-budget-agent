@@ -1,0 +1,100 @@
+{
+  "case_id": "case_453",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_453",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_558"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_558"
+      },
+      "spend_usd": 652.8,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.89,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 11.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_558"
+      },
+      "spend_usd": 652.8,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_558",
+        "detail": "Eligible scope in Colorado for mobile shoppers checking early access."
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Creative earning the next USD 130 with a cost per outcome of USD 5.10 and meeting the 7-day uninstall rate limit."
+      }
+    ],
+    "rationale": "Ad variant ad_98 is allocated the USD 130 budget for scope_558, leaving 0 unallocated. While ad_97 had a lower cost per outcome, its seven-day uninstall rate of 11.0% breached the 10% cap; therefore, ad_98 is selected as it successfully meets the secondary metric limit with an 8.0% uninstall rate."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

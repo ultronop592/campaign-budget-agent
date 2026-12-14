@@ -1,0 +1,100 @@
+{
+  "case_id": "case_462",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_462",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_939"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_938"
+      },
+      "spend_usd": 994.18,
+      "qualifying_outcomes": 176,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 176,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 1.96,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_939"
+      },
+      "spend_usd": 994.18,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 110,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 2.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_938",
+        "detail": "Twin Cities scope with zero remaining capacity due to ad-limit_355."
+      },
+      {
+        "source_id": "scope_939",
+        "detail": "Chicago scope with approved backup capacity under ad-limit_357."
+      }
+    ],
+    "rationale": "Allocated USD 62 to ad_11 in scope_939 in accordance with the approved local backup capacity limit of USD 62.0. This leaves USD 63 unallocated out of the USD 125 budget because scope_938 has zero remaining spend capacity."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

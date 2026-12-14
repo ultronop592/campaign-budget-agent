@@ -1,0 +1,136 @@
+{
+  "case_id": "case_47",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_47",
+    "closed_scopes": [
+      "scope_178"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_162",
+      "scope": {
+        "scope_id": "scope_177"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_162",
+      "scope": {
+        "scope_id": "scope_177"
+      },
+      "spend_usd": 453.12,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.75,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_177"
+      },
+      "spend_usd": 453.12,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 11.24,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_162",
+        "element": "ad_copy",
+        "proposed_change": "Add an opening line to the existing ad copy ('Open the preview and check both publishing destinations.').",
+        "reference": "ab-test_47"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_47",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Adding the opening line reduced cost per outcome from $9.44 (ad_58) to $4.36 (ad_162) while keeping the two-channel publication failure rate at 10.75%, meeting the 12% limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_47",
+        "detail": "A/B test demonstrating that adding an opening line to ad copy cut cost per outcome from $9.44 to $4.36."
+      },
+      {
+        "source_id": "scope_177",
+        "detail": "Eligible US Eastern scope with a max spend of $135.0."
+      },
+      {
+        "source_id": "ad_162",
+        "detail": "Top-performing ad variant with $4.36 cost per outcome and 10.75% failure rate."
+      }
+    ],
+    "rationale": "The entire $135 budget is allocated to ad_162 in scope_177, which proved superior in ab-test_47 by cutting cost per outcome from $9.44 to $4.36. The single creative edit—adding an opening line instructing users to check both publishing destinations—can be credited with this improvement. Both variants meet the secondary threshold of <= 12% failure rate, and scope_178 is closed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,112 @@
+{
+  "case_id": "case_452",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_452",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1296"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1296"
+      },
+      "spend_usd": 488.52,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1297"
+      },
+      "spend_usd": 488.52,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "ad_copy",
+        "proposed_change": "Show the correct parlour name first to reduce location errors.",
+        "reference": "ad_167"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_452",
+        "detail": "Campaign 16 objective and success criteria for Amul parlour visits in Maharashtra."
+      },
+      {
+        "source_id": "scope_1296",
+        "detail": "Eligible scope in Nashik with max spend USD 150."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Selected ad variant featuring the Panchvati Nashik scooping parlour."
+      }
+    ],
+    "rationale": "Ad variant ad_71 is allocated USD 150 under scope_1296, leaving zero unallocated budget. The decision metrics confirm a confirmed cost per outcome of 5.09 USD and an invalid campaign code rate of 7.69%, satisfying the <= 10% secondary limit. All secondary limit checks and placement requirements passed successfully."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

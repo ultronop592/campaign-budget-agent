@@ -1,0 +1,129 @@
+{
+  "case_id": "case_449",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_449",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_173",
+      "scope": {
+        "scope_id": "scope_206"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_173",
+      "scope": {
+        "scope_id": "scope_206"
+      },
+      "spend_usd": 638.85,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_206"
+      },
+      "spend_usd": 638.85,
+      "qualifying_outcomes": 65,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 9.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_173",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate clear size availability guidance upfront or reinforce the return window policy to help reduce return risk in a follow-up test.",
+        "reference": "ad_173"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_449",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm 02 using ad_173 achieved a lower cost per outcome of 5.32 USD compared to Arm 01 using ad_92 at 9.83 USD, while both met the secondary return rate limit of <= 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_449",
+        "detail": "Campaign 20 budget and objectives for selling Air Monarch IV in California."
+      },
+      {
+        "source_id": "ab-test_449",
+        "comparison_id": "ab-test_449",
+        "detail": "Completed comparison between ad_92 and ad_173 showing superior performance for ad_173."
+      },
+      {
+        "source_id": "scope_206",
+        "detail": "Eligible scope in California with max spend USD 125."
+      }
+    ],
+    "rationale": "Ad variant ad_173 is allocated USD 125 under scope_206 with zero unallocated budget remaining. The completed comparison ab-test_449 demonstrates that ad_173 achieved a lower cost per outcome (5.32 USD) than ad_92 (9.83 USD) while successfully meeting the secondary return rate limit of 9.17% against the <= 10% threshold. Secondary limits and constraints were fully checked and satisfied."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

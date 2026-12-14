@@ -1,0 +1,145 @@
+{
+  "case_id": "case_456",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_456",
+    "closed_scopes": [
+      "scope_1304"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_195",
+      "scope": {
+        "scope_id": "scope_1303"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_194",
+      "scope": {
+        "scope_id": "scope_1303"
+      },
+      "spend_usd": 775.44,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_195",
+      "scope": {
+        "scope_id": "scope_1303"
+      },
+      "spend_usd": 775.44,
+      "qualifying_outcomes": 93,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 6.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_195",
+        "element": "video playback window",
+        "proposed_change": "Isolate the footage that actually played in this placement ensuring viewers can see a Fold8 screen explicitly labeled Quick Share at timestamp 00:00–00:01.",
+        "reference": "delivery_2268"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_456",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 2 (ad_195) achieved a lower cost per outcome (8.34 USD) and a lower secondary return rate (6.56%) compared to Arm 1."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Quick Share screen visibility and labeling"
+        ],
+        "held_fixed": [
+          "Currently approved cue, audience, placement, offer, destination, and CTA"
+        ],
+        "decision_rule": "Apply the limit to the footage that actually played in this placement and renew ad_195 as it meets all primary and secondary criteria."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_456",
+        "detail": "Compared ad_194 and ad_195 under campaign_09."
+      },
+      {
+        "source_id": "ad-limit_789",
+        "detail": "Signed trafficking handoff for both trial variants in scope_1303."
+      },
+      {
+        "source_id": "scope_1303",
+        "detail": "California Facebook feed allocation of USD 160."
+      }
+    ],
+    "rationale": "The team allocated the full USD 160 budget to scope_1303 using ad_195 with zero unallocated budget remaining. Secondary limit checks confirmed that the eligible Fold8 return rate of 6.56% is well below the 10% maximum limit. Variant ad_195 outperformed ad_194, achieving a lower cost per outcome of 8.34 USD. The team can renew ad_195 for the California rollout."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

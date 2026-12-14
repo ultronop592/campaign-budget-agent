@@ -1,0 +1,104 @@
+{
+  "case_id": "case_461",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_461",
+    "closed_scopes": [
+      "scope_561"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "caps the seven-day uninstall rate at 10%"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_560"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_560"
+      },
+      "spend_usd": 775.4,
+      "qualifying_outcomes": 210,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_560"
+      },
+      "spend_usd": 775.4,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_560",
+        "detail": "Colorado scope funding ad_97."
+      },
+      {
+        "source_id": "campaign_21",
+        "detail": "PUMA app order campaign reference."
+      }
+    ],
+    "rationale": "Allocated USD 130 to ad_97 in scope_560 as it delivers a lower cost per fulfilled first app order of USD 3.69 while successfully meeting the seven-day uninstall rate limit of <= 10%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

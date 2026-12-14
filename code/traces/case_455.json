@@ -1,0 +1,150 @@
+{
+  "case_id": "case_455",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_455",
+    "closed_scopes": [
+      "scope_1302"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_216",
+      "scope": {
+        "scope_id": "scope_1301"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_216",
+      "scope": {
+        "scope_id": "scope_1301"
+      },
+      "spend_usd": 509.04,
+      "qualifying_outcomes": 93,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_217",
+      "scope": {
+        "scope_id": "scope_1301"
+      },
+      "spend_usd": 509.04,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.81,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_216",
+        "element": "ad_copy",
+        "proposed_change": "Ensure regional language copy requirements are consistently paired with the approved asset in follow-up tests.",
+        "reference": "ad_189"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_455",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 01 using ad_216 achieved a lower cost per outcome of 5.47 USD compared to Arm 02 using ad_217 at 7.38 USD, while both met the delivery failure rate limit of <= 10%."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Call-to-action button text while holding the primary Telugu body copy fixed"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, and visual asset"
+        ],
+        "decision_rule": "Choose the CTA variant that minimizes cost per completed first order while keeping the delivery failure rate at or below 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_455",
+        "detail": "Campaign 19 first-order app objectives in Hyderabad."
+      },
+      {
+        "source_id": "ab-test_455",
+        "comparison_id": "ab-test_455",
+        "detail": "Completed comparison showing ad_216 outperforming ad_217."
+      },
+      {
+        "source_id": "ad-limit_921",
+        "detail": "Placement handoff and inventory requirements for Hyderabad."
+      },
+      {
+        "source_id": "scope_1301",
+        "detail": "Eligible scope in Hyderabad with max spend USD 120."
+      }
+    ],
+    "rationale": "Ad variant ad_216 is allocated USD 120 under scope_1301, leaving zero unallocated budget. The completed comparison ab-test_455 demonstrates that ad_216 achieved a lower cost per outcome (5.47 USD) than ad_217 (7.38 USD) while meeting the secondary first-order delivery failure rate limit of 7.46% against the <= 10% threshold. Secondary limit checks and placement guidelines were fully observed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

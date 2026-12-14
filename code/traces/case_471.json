@@ -1,0 +1,124 @@
+{
+  "case_id": "case_471",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_471",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_153",
+      "scope": {
+        "scope_id": "scope_152"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_153",
+      "scope": {
+        "scope_id": "scope_152"
+      },
+      "spend_usd": 981.6,
+      "qualifying_outcomes": 184,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 9.2,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_152"
+      },
+      "spend_usd": 981.6,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_153",
+        "element": "ad copy opening line",
+        "proposed_change": "Added an opening line to the existing ad copy: 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.'",
+        "reference": "ab-test_471"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_471",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy and removed CTA label."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Arm 2 (ad_153) achieved a lower cost per outcome of 5.33 USD with a 9.2% return rate, meeting the secondary limit of <=10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_471",
+        "detail": "A/B test report comparing ad_33 and ad_153 in Mumbai."
+      },
+      {
+        "source_id": "scope_152",
+        "detail": "Mumbai scope allocation of USD 150."
+      }
+    ],
+    "rationale": "The USD 150 budget was fully allocated to scope_152 using ad_153 with zero unallocated funds. The secondary limit for eligible case return rate was met at 9.2% against the 10% limit. The team can successfully apply the proposed creative edit in Mumbai before the next flight."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,126 @@
+{
+  "case_id": "case_458",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_458",
+    "closed_scopes": [
+      "scope_170"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_159",
+      "scope": {
+        "scope_id": "scope_169"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_159",
+      "scope": {
+        "scope_id": "scope_169"
+      },
+      "spend_usd": 728.28,
+      "qualifying_outcomes": 161,
+      "primary": {
+        "name": "net_value",
+        "value": 3457.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 7.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_169"
+      },
+      "spend_usd": 728.28,
+      "qualifying_outcomes": 98,
+      "primary": {
+        "name": "net_value",
+        "value": 1819.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_159",
+        "element": "ad copy opening line",
+        "proposed_change": "Added an opening line to the existing ad copy: 'Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery…'",
+        "reference": "ab-test_458"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_458",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Arm 2 (ad_159) significantly increased net contribution to 3457.72 USD while maintaining a late gift delivery rate of 7.08%, satisfying the secondary limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_458",
+        "detail": "A/B test report comparing ad_50 and ad_159 in Northeast."
+      },
+      {
+        "source_id": "scope_169",
+        "detail": "Northeast region allocation of USD 125."
+      }
+    ],
+    "rationale": "The USD 125 budget was fully allocated to scope_169 using ad_159 with zero unallocated funds. The secondary limit check for late gift delivery rate was successfully met at 7.08% against the 8% limit. The proposed creative edit successfully increased net contribution and can be applied in Northeast."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

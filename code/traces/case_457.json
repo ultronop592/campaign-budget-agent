@@ -1,0 +1,122 @@
+{
+  "case_id": "case_457",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_457",
+    "closed_scopes": [
+      "scope_190"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_167",
+      "scope": {
+        "scope_id": "scope_189"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_167",
+      "scope": {
+        "scope_id": "scope_189"
+      },
+      "spend_usd": 352.23,
+      "qualifying_outcomes": 81,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_189"
+      },
+      "spend_usd": 352.23,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_457",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm 02 (ad_167) generated 81 outcomes at USD 4.35 per outcome with an 8.41% invalid campaign code rate, compared to Arm 01 (ad_71) with 48 outcomes at USD 7.34 per outcome and a 9.17% invalid rate."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_189",
+        "detail": "Nashik scope allocated USD 150 for ad_167."
+      },
+      {
+        "source_id": "ab-test_457",
+        "detail": "Completed A/B test record for campaign_16."
+      },
+      {
+        "source_id": "ad-limit_706",
+        "detail": "Storefront artwork clearance guidelines for Nashik."
+      }
+    ],
+    "rationale": "USD 150 is allocated to scope_189 for ad_167 with USD 0 unallocated. Secondary metrics comply with the 10% invalid campaign code rate limit at 8.41%. Ad_167 proves to be significantly more cost-effective than ad_71."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,113 @@
+{
+  "case_id": "case_46",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_46",
+    "closed_scopes": [
+      "scope_1081",
+      "scope_1083"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_1963"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1082"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1082"
+      },
+      "spend_usd": 310.15,
+      "qualifying_outcomes": 75,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.42,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_1082"
+      },
+      "spend_usd": 310.15,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1082",
+        "detail": "Only eligible scope for US Eastern workspace prompt with max spend of $135.0."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Ad variant ad_58 achieved a cost per outcome of $4.14 with a publication failure rate of 10.42%."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Ad variant ad_61 recorded a higher cost per outcome of $5.64 with a publication failure rate of 9.80%."
+      },
+      {
+        "source_id": "delivery_1963",
+        "detail": "Reference delivery extract reviewed for past performance benchmarks."
+      }
+    ],
+    "rationale": "Ad variant ad_58 is allocated the entire $135 budget in scope_1082 as it achieves the lowest cost per outcome at $4.14 versus $5.64 for ad_61. Both variants meet the secondary limit requirement by staying below the 12% publication failure rate threshold (10.42% for ad_58 and 9.8% for ad_61). Scopes scope_1081 and scope_1083 are closed, leaving $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

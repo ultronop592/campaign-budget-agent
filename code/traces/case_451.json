@@ -1,0 +1,112 @@
+{
+  "case_id": "case_451",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_451",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1294"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1294"
+      },
+      "spend_usd": 719.12,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "net_value",
+        "value": 1568.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1294"
+      },
+      "spend_usd": 719.12,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "net_value",
+        "value": 1568.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_50",
+        "element": "ad_copy",
+        "proposed_change": "Add a delivery promise callout to assist late gift shoppers during the holiday season.",
+        "reference": "ad_159"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_451",
+        "detail": "Campaign 11 success criteria and budget rules for Barnes & Noble Calico Critters playsets."
+      },
+      {
+        "source_id": "scope_1294",
+        "detail": "Eligible scope in the Northeast with max spend USD 125."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Selected ad variant featuring the Cozy Cottage playset."
+      }
+    ],
+    "rationale": "Ad variant ad_50 is funded with USD 125 under scope_1294, leaving zero unallocated budget. The placement review confirms adherence to Cozy Cottage unboxing and gift-focused copy requirements, with a late gift delivery rate of 5.77% meeting the <= 8% limit. Secondary limits and budget constraints were fully verified."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

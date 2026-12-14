@@ -1,0 +1,102 @@
+{
+  "case_id": "case_466",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_466",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "Caps the late gift fulfillment rate at 6%."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_562"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_562"
+      },
+      "spend_usd": 809.28,
+      "qualifying_outcomes": 198,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 198,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_562"
+      },
+      "spend_usd": 809.28,
+      "qualifying_outcomes": 153,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 153,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_562",
+        "detail": "Twin Cities gift shoppers scope for Google Ads"
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Target campaign campaign_02"
+      }
+    ],
+    "rationale": "For case_466, the USD 125 budget is fully allocated to scope_562 using ad_11, which satisfies the secondary late gift fulfillment rate limit of 4.0% (capped at 6%). Ad variant ad_09 fails this secondary limit with 7.0%, making ad_11 the compliant choice."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

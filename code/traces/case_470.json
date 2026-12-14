@@ -1,0 +1,95 @@
+{
+  "case_id": "case_470",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_470",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": true,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "The reservations are full-budget alternatives.",
+      "Use at most one and leave the budget unallocated if neither offers positive net value."
+    ]
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 135,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_564"
+      },
+      "spend_usd": 988.47,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "net_value",
+        "value": -1074.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 6.19,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_564"
+      },
+      "spend_usd": 988.47,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "net_value",
+        "value": -1053.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_564",
+        "detail": "Los Angeles pickup campaign scope with eligible status and max spend USD 135.0."
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "CHAGEE campaign ID for selling tiramisu teas."
+      }
+    ],
+    "rationale": "Both reservation options exhibit negative net values based on historical outcomes and contributions. Following instructions, the entire budget of USD 135 is left unallocated. Secondary cancellation rates meet the required threshold."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
