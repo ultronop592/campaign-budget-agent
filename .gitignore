@@ -1,0 +1,22 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Submission artifacts and logs (keep out of version control)
+output.csv
+code.zip
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+log.txt
+*.bak
+
+# Caches and Python artifacts
+code/.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
