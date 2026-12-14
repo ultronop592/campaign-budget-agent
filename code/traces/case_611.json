@@ -1,0 +1,257 @@
+{
+  "case_id": "case_611",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_611",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "r",
+      "e",
+      "d",
+      "i",
+      "t",
+      " ",
+      "o",
+      "n",
+      "e",
+      " ",
+      "r",
+      "e",
+      "v",
+      "i",
+      "e",
+      "w",
+      " ",
+      "p",
+      "e",
+      "r",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "d",
+      "e",
+      "v",
+      "e",
+      "l",
+      "o",
+      "p",
+      "e",
+      "r",
+      " ",
+      "o",
+      "n",
+      "c",
+      "e",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "a",
+      "s",
+      "s",
+      "i",
+      "g",
+      "n",
+      "e",
+      "d",
+      " ",
+      "c",
+      "h",
+      "a",
+      "n",
+      "g",
+      "e",
+      " ",
+      "p",
+      "a",
+      "s",
+      "s",
+      "e",
+      "s",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "t",
+      "e",
+      "s",
+      "t",
+      "s",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "t",
+      "h",
+      "e",
+      "y",
+      " ",
+      "s",
+      "u",
+      "b",
+      "m",
+      "i",
+      "t",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "e",
+      "v",
+      "i",
+      "e",
+      "w",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1058"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1058"
+      },
+      "spend_usd": 297.16,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.34,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_1058"
+      },
+      "spend_usd": 297.16,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1059"
+      },
+      "spend_usd": 297.16,
+      "qualifying_outcomes": 44,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_1059"
+      },
+      "spend_usd": 297.16,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_611",
+        "detail": "Case configuration and objective"
+      },
+      {
+        "source_id": "scope_1058",
+        "detail": "Eligible scope in the Northeast with allocated budget of USD 125"
+      }
+    ],
+    "rationale": "The budget of USD 125 is fully allocated to scope_1058 using ad_135, which achieves an efficient cost per outcome of USD 3.71 and a first exercise test failure rate of 10.34% (below the 12% limit). No budget remains unallocated. Secondary limits are met successfully."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

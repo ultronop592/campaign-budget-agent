@@ -1,0 +1,96 @@
+{
+  "case_id": "case_593",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_593",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_1041"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_1041"
+      },
+      "spend_usd": 248.28,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.22,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_1041"
+      },
+      "spend_usd": 248.28,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 9.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1041",
+        "detail": "Eligible scope in Northeast with USD 130 max spend."
+      }
+    ],
+    "rationale": "Spend was directed to scope_1041 using ad_variant_id ad_139 with an allocation of USD 130, fully exhausting the available budget with zero unallocated funds. Ad_139 achieved an efficient cost per first verified completed workflow of USD 3.76 while maintaining a workflow verification failure rate of 10.22%, successfully meeting the <=12% secondary limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

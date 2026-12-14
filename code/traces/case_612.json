@@ -1,0 +1,270 @@
+{
+  "case_id": "case_612",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_612",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "r",
+      "e",
+      "d",
+      "i",
+      "t",
+      " ",
+      "o",
+      "n",
+      "e",
+      " ",
+      "h",
+      "o",
+      "u",
+      "s",
+      "e",
+      "h",
+      "o",
+      "l",
+      "d",
+      " ",
+      "a",
+      "f",
+      "t",
+      "e",
+      "r",
+      " ",
+      "f",
+      "o",
+      "u",
+      "r",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "l",
+      "i",
+      "n",
+      "e",
+      "s",
+      " ",
+      "a",
+      "r",
+      "e",
+      " ",
+      "a",
+      "c",
+      "t",
+      "i",
+      "v",
+      "e",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "e",
+      "q",
+      "u",
+      "i",
+      "r",
+      "e",
+      "d",
+      " ",
+      "t",
+      "r",
+      "a",
+      "n",
+      "s",
+      "f",
+      "e",
+      "r",
+      "s",
+      " ",
+      "f",
+      "i",
+      "n",
+      "i",
+      "s",
+      "h",
+      " ",
+      "w",
+      "i",
+      "t",
+      "h",
+      "i",
+      "n",
+      " ",
+      "s",
+      "e",
+      "v",
+      "e",
+      "n",
+      " ",
+      "d",
+      "a",
+      "y",
+      "s",
+      " ",
+      "o",
+      "f",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "a",
+      "d",
+      " ",
+      "c",
+      "l",
+      "i",
+      "c",
+      "k",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_197",
+      "scope": {
+        "scope_id": "scope_1371"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_196",
+      "scope": {
+        "scope_id": "scope_1371"
+      },
+      "spend_usd": 599.76,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 31.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_197",
+      "scope": {
+        "scope_id": "scope_1371"
+      },
+      "spend_usd": 599.76,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 23.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "cta",
+        "proposed_change": "Retain the Shop Now CTA and price-led starting monthly price and four-line qualifier legibility.",
+        "reference": "ad_197"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_612",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation and CTA."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 1 using ad_197 achieved a lower cost per household outcome of 23.07 USD compared to arm 2 using ad_196 at 31.57 USD."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Test alternative headline framing while keeping the approved $25/mo pricing and Shop Now CTA fixed."
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, and CTA."
+        ],
+        "decision_rule": "Adopt the variation that achieves a lower cost per household with active four lines while maintaining number transfer failure rate under 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_612",
+        "detail": "Completed A/B test comparing ad_197 and ad_196 in Dallas-Fort Worth."
+      },
+      {
+        "source_id": "ad-limit_802",
+        "detail": "Signed trafficking handoff requiring starting monthly price and four-line qualifier to be legible."
+      },
+      {
+        "source_id": "scope_1371",
+        "detail": "Dallas-Fort Worth scope with max spend USD 145.0."
+      }
+    ],
+    "rationale": "The $145 budget is allocated entirely to ad_197 in Dallas-Fort Worth based on its superior cost-per-outcome performance ($23.07 vs $31.57). Secondary number transfer failure rates are 6.45%, satisfying the <=10% limit. Historical A/B test results and video segment data confirm ad_197 is rollout-ready."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

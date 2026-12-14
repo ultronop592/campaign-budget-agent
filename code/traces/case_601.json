@@ -1,0 +1,116 @@
+{
+  "case_id": "case_601",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_601",
+    "closed_scopes": [
+      "scope_1362"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2348"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_1361"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_1361"
+      },
+      "spend_usd": 732.72,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_1361"
+      },
+      "spend_usd": 732.72,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "media_notes",
+        "proposed_change": "Use Dunkin' app-linked breakfast bundle offer concept to set an engagement target for the next creative test.",
+        "reference": "ad_17"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1361",
+        "detail": "Seattle approved market with max spend USD 130.0."
+      },
+      {
+        "source_id": "scope_1362",
+        "detail": "Boston scope is closed."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Winning ad variant in Seattle with cost per outcome of 4.58 USD."
+      }
+    ],
+    "rationale": "The budget of $130 is allocated fully to ad_13 in Seattle (scope_1361) as Boston (scope_1362) is closed. Secondary metrics for seven-day uninstall rates remain safely under the 10% limit. Ad_13 outperforms ad_12 and makes sense for first fulfilled orders based on delivery_2348 references."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

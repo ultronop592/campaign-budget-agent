@@ -1,0 +1,143 @@
+{
+  "case_id": "case_588",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_588",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_219",
+      "scope": {
+        "scope_id": "scope_1353"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_218",
+      "scope": {
+        "scope_id": "scope_1353"
+      },
+      "spend_usd": 518.14,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_219",
+      "scope": {
+        "scope_id": "scope_1353"
+      },
+      "spend_usd": 518.14,
+      "qualifying_outcomes": 93,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "media_files",
+        "proposed_change": "Preserve the approved all-black SKU presentation and white sneaker asset as reserved in the inventory handoff.",
+        "reference": "ad-limit_933"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_588",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 02 (ad_219) achieved 93 outcomes with a cost per outcome of USD 5.57 and a return rate of 7.02%, while Arm 01 (ad_218) achieved 69 outcomes at USD 7.51 per outcome with a return rate of 7.14%. Both met the secondary return rate limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Shoe SKU presentation"
+        ],
+        "held_fixed": [
+          "Approved cue, audience, placement, offer, destination, and CTA"
+        ],
+        "decision_rule": "Select the variant with the lower cost per outcome provided the return rate remains at or below 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_588",
+        "detail": "Completed comparison arms and performance reports for Nike Air Monarch IV."
+      },
+      {
+        "source_id": "ad-limit_933",
+        "detail": "Signed trafficking handoff specifying the reserved SKU presentation."
+      },
+      {
+        "source_id": "scope_1353",
+        "detail": "California scope with max spend USD 125.0."
+      }
+    ],
+    "rationale": "Allocated USD 125 to scope_1353 using ad_219, leaving USD 0 unallocated. Secondary limits for return rates were satisfied across all arms. Arm 02 delivered superior cost efficiency for retained orders."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

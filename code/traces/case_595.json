@@ -1,0 +1,112 @@
+{
+  "case_id": "case_595",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_595",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1355"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1355"
+      },
+      "spend_usd": 249.36,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1356"
+      },
+      "spend_usd": 249.36,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "ad_copy",
+        "proposed_change": "Keep Panchvati, Nashik parlour wording and storefront creative visible to reduce location errors.",
+        "reference": "case_595"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1355",
+        "detail": "Nashik scope with max spend USD 150.0."
+      },
+      {
+        "source_id": "scope_1356",
+        "detail": "Parbhani scope with max spend USD 150.0."
+      },
+      {
+        "source_id": "case_595",
+        "detail": "Placement review and verification criteria for Amul parlour campaign."
+      }
+    ],
+    "rationale": "Allocated USD 150 to scope_1355 using ad_71, leaving USD 0 unallocated. Secondary limits for invalid campaign code rates were verified at 7.69% and 8.0%, both meeting the 10% limit. The correct parlour name and storefront creative ensure reduced location errors."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

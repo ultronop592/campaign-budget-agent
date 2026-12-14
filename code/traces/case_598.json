@@ -1,0 +1,158 @@
+{
+  "case_id": "case_598",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_598",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": 20.0,
+    "test_fee": 16.0,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_303"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_304"
+      },
+      "allocation_usd": 82
+    }
+  ],
+  "unallocated_budget_usd": 65,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_303"
+      },
+      "spend_usd": 100,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_303"
+      },
+      "spend_usd": 100,
+      "qualifying_outcomes": 27,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 12.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_304"
+      },
+      "spend_usd": 100,
+      "qualifying_outcomes": 14,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "ad_copy",
+        "proposed_change": "Test leading with phone model compatibility before choosing colour options.",
+        "reference": "ad-limit_34"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Leading with compatibility vs colour choice"
+        ],
+        "held_fixed": [
+          "Approved audience, placement, offer, destination, and CTA"
+        ],
+        "decision_rule": "Switch to the variant that improves retained case orders while keeping the eligible case return rate at or below 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_303",
+        "detail": "Mumbai scope with max spend USD 106.0."
+      },
+      {
+        "source_id": "scope_304",
+        "detail": "Delhi NCR scope with max spend USD 82.0."
+      },
+      {
+        "source_id": "ad-limit_34",
+        "detail": "Signed placement clearance for the current rollout."
+      }
+    ],
+    "rationale": "Allocated USD 60 to scope_303 using ad_33 and USD 82 to scope_304 using ad_34, leaving USD 65 unallocated. Test feasibility is confirmed with an estimated cost of USD 56 against USD 65 available for testing, fully satisfying budget constraints. Secondary return rate limits were reviewed for all active decisions."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

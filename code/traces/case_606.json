@@ -1,0 +1,109 @@
+{
+  "case_id": "case_606",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_606",
+    "closed_scopes": [
+      "scope_1363",
+      "scope_1365"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2352"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1364"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1364"
+      },
+      "spend_usd": 1320.5,
+      "qualifying_outcomes": 180,
+      "primary": {
+        "name": "net_value",
+        "value": 3359.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1364"
+      },
+      "spend_usd": 1320.5,
+      "qualifying_outcomes": 140,
+      "primary": {
+        "name": "net_value",
+        "value": 2319.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_11",
+        "detail": "Campaign ID campaign_11 for Barnes & Noble."
+      },
+      {
+        "source_id": "scope_1364",
+        "detail": "Northeast eligible scope with max spend USD 125.0."
+      },
+      {
+        "source_id": "delivery_2352",
+        "detail": "Reference extract specified for review."
+      }
+    ],
+    "rationale": "Budget of USD 125 is fully allocated to scope_1364 for ad_50, delivering a net value of 3359.5 USD and a late gift delivery rate of 4.44% (meeting the <= 8% limit). Unallocated budget is 0 USD. Secondary constraints verified."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

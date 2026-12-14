@@ -1,0 +1,197 @@
+{
+  "case_id": "case_60",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_60",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_id": 150.0
+    },
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "o",
+      "n",
+      "e",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "p",
+      "a",
+      "i",
+      "d",
+      " ",
+      "p",
+      "a",
+      "r",
+      "l",
+      "o",
+      "u",
+      "r",
+      " ",
+      "p",
+      "u",
+      "r",
+      "c",
+      "h",
+      "a",
+      "s",
+      "e",
+      " ",
+      "p",
+      "e",
+      "r",
+      " ",
+      "c",
+      "a",
+      "m",
+      "p",
+      "a",
+      "i",
+      "g",
+      "n",
+      " ",
+      "c",
+      "o",
+      "d",
+      "e",
+      ",",
+      " ",
+      "v",
+      "e",
+      "r",
+      "i",
+      "f",
+      "i",
+      "e",
+      "d",
+      " ",
+      "b",
+      "y",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "s",
+      "t",
+      "o",
+      "r",
+      "e",
+      " ",
+      "r",
+      "e",
+      "c",
+      "e",
+      "i",
+      "p",
+      "t",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_343"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_342"
+      },
+      "spend_usd": 373.48,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.22,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 11.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_343"
+      },
+      "spend_usd": 373.48,
+      "qualifying_outcomes": 40,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_343",
+        "detail": "Eligible Nashik scope with a maximum spend limit of $150.00."
+      },
+      {
+        "source_id": "scope_342",
+        "detail": "Parbhani scope where ad_72 breached the secondary invalid campaign code rate limit with 11.0% vs <= 10%."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Ad variant ad_71 achieved confirmed cost per outcome of $9.34 and met the secondary metric at 8.0%."
+      }
+    ],
+    "rationale": "Ad variant ad_72 in Parbhani failed the secondary metric check with an invalid campaign code rate of 11.0%, exceeding the 10% ceiling. Ad variant ad_71 in Nashik (scope_343) achieved a confirmed cost per outcome of $9.34 and met the secondary limit with an 8.0% error rate. Thus, ad_71 receives the entire $150 allocation under scope_343."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

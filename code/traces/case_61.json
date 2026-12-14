@@ -1,0 +1,192 @@
+{
+  "case_id": "case_61",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_61",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "o",
+      "n",
+      "e",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "f",
+      "i",
+      "r",
+      "s",
+      "t",
+      " ",
+      "a",
+      "p",
+      "p",
+      " ",
+      "o",
+      "p",
+      "e",
+      "n",
+      " ",
+      "f",
+      "o",
+      "l",
+      "l",
+      "o",
+      "w",
+      "i",
+      "n",
+      "g",
+      " ",
+      "a",
+      " ",
+      "n",
+      "e",
+      "w",
+      " ",
+      "i",
+      "n",
+      "s",
+      "t",
+      "a",
+      "l",
+      "l",
+      " ",
+      "a",
+      "t",
+      "t",
+      "r",
+      "i",
+      "b",
+      "u",
+      "t",
+      "e",
+      "d",
+      " ",
+      "t",
+      "o",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "a",
+      "d",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1087"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1087"
+      },
+      "spend_usd": 635.16,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 1.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1087"
+      },
+      "spend_usd": 635.16,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.27,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_64",
+        "element": "ad copy",
+        "proposed_change": "Explain the first session plainly to help drive verified opens, noting text such as 'New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.'",
+        "reference": "ad_64"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_14",
+        "detail": "DraftKings campaign identifier."
+      },
+      {
+        "source_id": "scope_1087",
+        "detail": "Designated area A scope with USD 140 max spend."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Existing campaign ad variant funded under review."
+      }
+    ],
+    "rationale": "Allocated USD 140 to scope_1087 using ad_variant_id ad_63 with zero unallocated budget. Both ad_63 and ad_64 satisfied the secondary limit for install eligibility rejection rate (<= 5%). Ad_63 is funded as per the placement review requirements."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

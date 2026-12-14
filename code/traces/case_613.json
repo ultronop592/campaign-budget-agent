@@ -1,0 +1,226 @@
+{
+  "case_id": "case_613",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_613",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "o",
+      "n",
+      "e",
+      " ",
+      "f",
+      "i",
+      "r",
+      "s",
+      "t",
+      " ",
+      "p",
+      "u",
+      "b",
+      "l",
+      "i",
+      "s",
+      "h",
+      "e",
+      "d",
+      " ",
+      "p",
+      "r",
+      "o",
+      "j",
+      "e",
+      "c",
+      "t",
+      " ",
+      "p",
+      "e",
+      "r",
+      " ",
+      "b",
+      "u",
+      "i",
+      "l",
+      "d",
+      "e",
+      "r",
+      " ",
+      "a",
+      "f",
+      "t",
+      "e",
+      "r",
+      " ",
+      "i",
+      "t",
+      "s",
+      " ",
+      "U",
+      "R",
+      "L",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "p",
+      "r",
+      "e",
+      "s",
+      "c",
+      "r",
+      "i",
+      "b",
+      "e",
+      "d",
+      " ",
+      "w",
+      "o",
+      "r",
+      "k",
+      "f",
+      "l",
+      "o",
+      "w",
+      " ",
+      "a",
+      "r",
+      "e",
+      " ",
+      "v",
+      "e",
+      "r",
+      "i",
+      "f",
+      "i",
+      "e",
+      "d",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_180",
+      "scope": {
+        "scope_id": "scope_225"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_225"
+      },
+      "spend_usd": 783.37,
+      "qualifying_outcomes": 77,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_180",
+      "scope": {
+        "scope_id": "scope_225"
+      },
+      "spend_usd": 783.37,
+      "qualifying_outcomes": 175,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 9.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_180",
+        "element": "ad_copy",
+        "proposed_change": "Add opening line 'Run the required workflow before publishing your first project.' and include the 'Learn More' CTA.",
+        "reference": "ad_180"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_613",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to existing ad copy and changed CTA from no label to Learn More."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend."
+        ],
+        "finding": "Arm 2 with ad_180 significantly improved cost per verified first published project from 10.17 USD down to 4.48 USD."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_613",
+        "detail": "Lovable control in Northeast comparing ad_113 and ad_180."
+      },
+      {
+        "source_id": "scope_225",
+        "detail": "Northeast YouTube in-feed scope with max spend USD 145.0."
+      },
+      {
+        "source_id": "ad_180",
+        "detail": "Winning ad variant achieving a cost per outcome of 4.48 USD."
+      }
+    ],
+    "rationale": "The $145 budget is fully allocated to ad_180 in the Northeast scope based on its proven success in the historical A/B test. Secondary verification failure rates met the required limits at 9.38%. The creative edit combining clear prep instructions and a 'Learn More' CTA can be claimed and repeated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

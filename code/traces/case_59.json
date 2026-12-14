@@ -1,0 +1,167 @@
+{
+  "case_id": "case_59",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_59",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "e",
+      "a",
+      "c",
+      "h",
+      " ",
+      "p",
+      "a",
+      "i",
+      "d",
+      " ",
+      "f",
+      "e",
+      "a",
+      "t",
+      "u",
+      "r",
+      "e",
+      "d",
+      " ",
+      "t",
+      "i",
+      "r",
+      "a",
+      "m",
+      "i",
+      "s",
+      "u",
+      " ",
+      "d",
+      "r",
+      "i",
+      "n",
+      "k",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      " ",
+      "o",
+      "n",
+      "c",
+      "e",
+      ",",
+      " ",
+      "a",
+      "f",
+      "t",
+      "e",
+      "r",
+      " ",
+      "f",
+      "u",
+      "l",
+      "f",
+      "i",
+      "l",
+      "l",
+      "m",
+      "e",
+      "n",
+      "t",
+      "."
+    ]
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 135,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_340"
+      },
+      "spend_usd": 1024.2,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "net_value",
+        "value": -1112.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 6.19,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_340"
+      },
+      "spend_usd": 1024.2,
+      "qualifying_outcomes": 220,
+      "primary": {
+        "name": "net_value",
+        "value": -1145.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_340",
+        "detail": "Eligible Los Angeles pickup scope with a spend cap of $135.00."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad variant ad_101 yields a negative net value of -1112.2 USD despite passing the cancellation limit at 6.19%."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad variant ad_102 yields a negative net value of -1145.2 USD despite passing the cancellation limit at 5.88%."
+      }
+    ],
+    "rationale": "Both ad_101 and ad_102 satisfy the secondary paid pickup cancellation rate ceiling of <= 8% (at 6.19% and 5.88% respectively), but both deliver negative net values of -1112.2 USD and -1145.2 USD. Per the decision rule to leave the budget unallocated if neither reservation offers positive net value, the full budget of $135 remains unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
