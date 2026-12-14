@@ -1,0 +1,112 @@
+{
+  "case_id": "case_229",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_229",
+    "closed_scopes": [
+      "scope_1178"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2096"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1177"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1177"
+      },
+      "spend_usd": 1011.24,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.03,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_1177"
+      },
+      "spend_usd": 1011.24,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_20",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate wrapped, ready-and-delivered messaging for a gift recipient experience.",
+        "reference": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1177",
+        "detail": "Greater London allocation of USD 135 for eligible Christmas gift shoppers."
+      },
+      {
+        "source_id": "scope_1178",
+        "detail": "West Midlands scope is closed for this reporting window."
+      }
+    ],
+    "rationale": "USD 135 is allocated entirely to Greater London on ad_21, fully spending the approved budget with zero unallocated funds. The secondary rejected eligible area claim rate limit of 8% is comfortably met by both variants at 4.0% and 5.77% respectively. Peer inspiration from Lindt suggests focusing on wrapped, delivered gift appeal for future tests."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

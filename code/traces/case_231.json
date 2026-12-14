@@ -1,0 +1,106 @@
+{
+  "case_id": "case_231",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_231",
+    "closed_scopes": [
+      "scope_439"
+    ],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_id": 140.0
+    },
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "caps the failed guide delivery rate at 8%"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_438"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_438"
+      },
+      "spend_usd": 251.19,
+      "qualifying_outcomes": 63,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.99,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_438"
+      },
+      "spend_usd": 251.19,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_438",
+        "detail": "United States scope for Postman guide downloads."
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "Winning ad variant meeting secondary metrics."
+      }
+    ],
+    "rationale": "The account allocates 140 USD to ad_25 on scope_438, leaving zero unallocated budget. Ad_25 meets the failed guide delivery rate limit at 6.0% (capped at 8%), confirming the selection over ad_24 which failed the secondary limit at 9.0%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

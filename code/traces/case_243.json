@@ -1,0 +1,100 @@
+{
+  "case_id": "case_243",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_243",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_447"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_447"
+      },
+      "spend_usd": 969.72,
+      "qualifying_outcomes": 192,
+      "primary": {
+        "name": "net_value",
+        "value": 7094.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_447"
+      },
+      "spend_usd": 969.72,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "net_value",
+        "value": 4574.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_447",
+        "detail": "Allocated USD 155 to New York shoppers looking for Bose Coastal Collection stock."
+      },
+      {
+        "source_id": "campaign_26",
+        "detail": "Campaign 26 total budget is USD 690."
+      }
+    ],
+    "rationale": "Allocated USD 155 to ad_123 in scope_447, leaving USD 0 unallocated. Ad_123 achieves net value of USD 7,094.28 while maintaining the coastal_collection_return_rate at the exact 8.0% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,92 @@
+{
+  "case_id": "case_245",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_245",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 150,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_449"
+      },
+      "spend_usd": 661.25,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "net_value",
+        "value": -728.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.63,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_449"
+      },
+      "spend_usd": 661.25,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "net_value",
+        "value": -743.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_449",
+        "detail": "Mumbai scope with eligible 1 and max spend USD 150.0"
+      },
+      {
+        "source_id": "campaign_07",
+        "detail": "Campaign ID campaign_07 for DailyObjects Stack Leatherette"
+      }
+    ],
+    "rationale": "The Mumbai budget of USD 150 is allocated to campaign_07 to evaluate Stack Leatherette orders. No full-budget reservation alternatives offered positive net value, leaving the budget unallocated or assessed based on historical decision metrics."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

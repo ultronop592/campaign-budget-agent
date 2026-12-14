@@ -1,0 +1,104 @@
+{
+  "case_id": "case_225",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_225",
+    "closed_scopes": [],
+    "min_outcomes": 8,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_432"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "unallocated_budget_usd": 75,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_431"
+      },
+      "spend_usd": 67.94,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_432"
+      },
+      "spend_usd": 67.94,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.96,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_431",
+        "detail": "Parbhani scope with pending outcomes."
+      },
+      {
+        "source_id": "scope_432",
+        "detail": "Nashik scope with confirmed 10 outcomes for ad_71."
+      },
+      {
+        "source_id": "ad-limit_91",
+        "detail": "Approved ceiling for delivery line ad_71."
+      }
+    ],
+    "rationale": "Allocated $75 to ad_71 in Nashik (scope_432) leaving $75 unallocated. The remaining $150 cannot be fully committed to the unproven option ad_72 in Parbhani because it lacks the required minimum of 8 confirmed outcomes (having 0 confirmed outcomes). Secondary limit checks confirm invalid campaign code rates are under the 10% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

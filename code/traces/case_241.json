@@ -1,0 +1,147 @@
+{
+  "case_id": "case_241",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_241",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_210",
+      "scope": {
+        "scope_id": "scope_1186"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_210",
+      "scope": {
+        "scope_id": "scope_1186"
+      },
+      "spend_usd": 558.46,
+      "qualifying_outcomes": 92,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_211",
+      "scope": {
+        "scope_id": "scope_1186"
+      },
+      "spend_usd": 558.46,
+      "qualifying_outcomes": 68,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "cover",
+        "proposed_change": "Test an alternative cover highlighting specific industry segments like financial services.",
+        "reference": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_241",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "guide edition and destination"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates"
+        ],
+        "finding": "Arm 02 (ad_210, Financial Services edition) achieved 92 outcomes at $6.07 cost per outcome, outperforming Arm 01 (ad_211, general edition) which had 68 outcomes at $8.21."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_210",
+          "ad_211"
+        ],
+        "varied": [
+          "headline angle"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "CTA"
+        ],
+        "decision_rule": "Test headline messaging adjustments while keeping the winning rollout-ready creative format fixed."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_241",
+        "detail": "Completed A/B test comparing ad_210 and ad_211."
+      },
+      {
+        "source_id": "scope_1186",
+        "detail": "US engineering managers allocation of USD 140 for ad_210."
+      },
+      {
+        "source_id": "ad-limit_880",
+        "detail": "Signed trafficking handoff for trial variants."
+      }
+    ],
+    "rationale": "USD 140 is fully allocated to the US scope for ad_210, leaving zero unallocated budget. The secondary failed guide delivery rate limit of 8% is successfully met by both variants. The completed comparison shows ad_210 superior performance, and a follow-up test on headline angles is proposed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

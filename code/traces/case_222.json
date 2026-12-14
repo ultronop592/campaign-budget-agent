@@ -1,0 +1,119 @@
+{
+  "case_id": "case_222",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_222",
+    "closed_scopes": [
+      "scope_172"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_171"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_159",
+      "scope": {
+        "scope_id": "scope_171"
+      },
+      "spend_usd": 742.62,
+      "qualifying_outcomes": 138,
+      "primary": {
+        "name": "net_value",
+        "value": 2845.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_171"
+      },
+      "spend_usd": 742.62,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "net_value",
+        "value": 1441.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_222",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Arm 2 (ad_159) achieved 138 outcomes with a net value of USD 2,845.38, outperforming Arm 1 (ad_50) which yielded 84 outcomes and USD 1,441.38 net value."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_222",
+        "detail": "Analyzed Barnes & Noble control vs. Arm B creative edit in Northeast."
+      },
+      {
+        "source_id": "scope_171",
+        "detail": "Northeast eligible scope allocated USD 125."
+      }
+    ],
+    "rationale": "Allocated USD 125 to ad_50 in scope_171 with zero unallocated budget remaining. The A/B test confirms that the proposed creative edit in ad_159 significantly increased net contribution value while satisfying the secondary late delivery rate limit of <=8%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,145 @@
+{
+  "case_id": "case_228",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_228",
+    "closed_scopes": [
+      "scope_1175"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_199",
+      "scope": {
+        "scope_id": "scope_1174"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_198",
+      "scope": {
+        "scope_id": "scope_1174"
+      },
+      "spend_usd": 801.9,
+      "qualifying_outcomes": 39,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 20.56,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_199",
+      "scope": {
+        "scope_id": "scope_1174"
+      },
+      "spend_usd": 801.9,
+      "qualifying_outcomes": 53,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_199",
+        "element": "video playback window",
+        "proposed_change": "Use the populated weekly shift schedule footage matching the delivered ad and its associated asset, caption, and CTA.",
+        "reference": "ad-limit_813"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_228",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Presentation presentation via ad catalog and delivery playback window"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 2 (ad_199) generated 53 outcomes at a cost of USD 15.13 per outcome with a 6.45% verification failure rate, outperforming Arm 1 (ad_198) which had 39 outcomes at USD 20.56 per outcome."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_198",
+          "ad_199"
+        ],
+        "varied": [
+          "Workflow results display timing in video segments"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, and CTA"
+        ],
+        "decision_rule": "Verify that viewers see the populated weekly shift schedule rather than only the prompt to maintain low failure rates."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_228",
+        "detail": "Completed A/B test comparing ad_198 and ad_199 for Lovable project publication."
+      },
+      {
+        "source_id": "ad-limit_813",
+        "detail": "Signed trafficking handoff requiring viewers to see the populated weekly shift schedule in scope_1174."
+      },
+      {
+        "source_id": "video-segment_552",
+        "detail": "Segment report for delivery playback window confirming interaction metrics."
+      }
+    ],
+    "rationale": "Allocated USD 145 to ad_199 in Northeast (scope_1174) with zero unallocated budget remaining. Both completed arms stayed well within the 10% post-publish verification failure rate limit. The rollout-ready creative ad_199 is supported by the readout showing superior cost efficiency and outcome volume."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

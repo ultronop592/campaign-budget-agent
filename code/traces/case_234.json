@@ -1,0 +1,152 @@
+{
+  "case_id": "case_234",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_234",
+    "closed_scopes": [
+      "scope_789"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_788"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_787"
+      },
+      "spend_usd": 1207.7,
+      "qualifying_outcomes": 190,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_787"
+      },
+      "spend_usd": 1207.7,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.98,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_788"
+      },
+      "spend_usd": 1207.7,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_788"
+      },
+      "spend_usd": 1207.7,
+      "qualifying_outcomes": 230,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_788",
+        "detail": "Eligible scope for US Northeast with max spend of 145.0 USD"
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Ad variant with the most efficient qualifying delivery in scope_788 achieving 5.25 USD per outcome"
+      },
+      {
+        "source_id": "campaign_24",
+        "detail": "Campaign ID for Lovable first published working projects"
+      }
+    ],
+    "rationale": "The 145 USD budget is allocated entirely to ad_114 under scope_788, which achieves the most efficient qualified delivery with a cost per outcome of 5.25 USD and a post-publish verification failure rate of 6.67%, safely meeting the 10% secondary limit. There is no unallocated budget remaining. Scope_789 is closed, and scope_787 has a max spend of 0.0."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

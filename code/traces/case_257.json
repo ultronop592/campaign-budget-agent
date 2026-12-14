@@ -1,0 +1,109 @@
+{
+  "case_id": "case_257",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_257",
+    "closed_scopes": [
+      "scope_1193"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1192"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1192"
+      },
+      "spend_usd": 604.38,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 1.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1192"
+      },
+      "spend_usd": 604.38,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.27,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_63",
+        "element": "First session explainer / Battle Royale format",
+        "proposed_change": "Incorporate the Battle Royale first-session explainer to meet placement approval requirements and explain the first session more plainly.",
+        "reference": "ad_164"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1192",
+        "detail": "Allocated 140 USD to ad_63 in eligible US designated area A."
+      },
+      {
+        "source_id": "campaign_14",
+        "detail": "DraftKings campaign to get football fans through their first app session."
+      }
+    ],
+    "rationale": "Allocated the full budget of 140 USD to ad_63 within scope_1192, leaving 0 USD unallocated. Both tested ad variants met the install eligibility rejection rate limit of <=5%. Creative recommendations suggest adopting the Battle Royale first-session explainer for placement approval."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

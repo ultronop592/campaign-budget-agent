@@ -1,0 +1,152 @@
+{
+  "case_id": "case_249",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_249",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_193",
+      "scope": {
+        "scope_id": "scope_792"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_192",
+      "scope": {
+        "scope_id": "scope_792"
+      },
+      "spend_usd": 593.44,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 21.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 5.13,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_193",
+      "scope": {
+        "scope_id": "scope_792"
+      },
+      "spend_usd": 593.44,
+      "qualifying_outcomes": 38,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.54,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_193",
+        "element": "ad_copy",
+        "proposed_change": "Maintain the order-ahead message and schedule-pickup visual while testing updated CTA placement.",
+        "reference": "ad_193"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_249",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation",
+          "CTA difference"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "placement",
+          "delivery dates and qualifying cohort",
+          "Offer and destination held fixed"
+        ],
+        "finding": "Arm 2 (ad_193) achieved 38 qualifying outcomes at a cost per outcome of USD 15.62 and a uninstall rate of 6.54%, outperforming Arm 1 (ad_192) which achieved 28 outcomes at USD 21.19."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "scheduled pickup visual timing"
+        ],
+        "held_fixed": [
+          "cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "decision_rule": "Test minor variations in the 4-second video slot while keeping the order-ahead message and core parameters fixed."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_792",
+        "detail": "Seattle Facebook feed scope with eligible max spend of USD 130.0."
+      },
+      {
+        "source_id": "ab-test_249",
+        "detail": "Completed comparison between ad_192 and ad_193."
+      },
+      {
+        "source_id": "ad-limit_772",
+        "detail": "Signed trafficking handoff limiting the video slot to 4 seconds showing the order-ahead message."
+      }
+    ],
+    "rationale": "Seattle reopens its pickup placement with the USD 130 budget fully allocated to ad_193. Ad_193 successfully achieved a lower cost per outcome (USD 15.62) than ad_192 while maintaining a uninstall rate below the 10% limit. The secondary limit check passes and a follow-up test is structured around the rollout-ready creative."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

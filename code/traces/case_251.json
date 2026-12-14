@@ -1,0 +1,133 @@
+{
+  "case_id": "case_251",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_251",
+    "closed_scopes": [
+      "scope_236"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_183",
+      "scope": {
+        "scope_id": "scope_235"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_235"
+      },
+      "spend_usd": 596.4,
+      "qualifying_outcomes": 98,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.79,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_183",
+      "scope": {
+        "scope_id": "scope_235"
+      },
+      "spend_usd": 596.4,
+      "qualifying_outcomes": 161,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_183",
+        "element": "ad_copy",
+        "proposed_change": "Retain the added opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.'",
+        "reference": "ad_183"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_251",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "and total arm spend."
+        ],
+        "finding": "Arm 2 (ad_183) with the added opening line generated 161 qualifying orders at USD 3.70 per outcome compared to 98 orders at USD 6.09 for Arm 1 (ad_127)."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_235",
+        "detail": "Northeast scope with max spend USD 160.0."
+      },
+      {
+        "source_id": "ab-test_251",
+        "detail": "Completed A/B test report for Hershey's Creme Bars."
+      }
+    ],
+    "rationale": "The team allocates USD 160 to ad_183 in the Northeast scope. The A/B test established that adding the opening line significantly improved performance, yielding 161 outcomes at USD 3.70 while keeping the substitution rate at 8.77% (below the 10% limit). No further test is proposed since testing allowance and decision requirements are satisfied."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

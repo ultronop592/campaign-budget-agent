@@ -1,0 +1,154 @@
+{
+  "case_id": "case_233",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_233",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": 32.0,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_301"
+      },
+      "allocation_usd": 96
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_302"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "unallocated_budget_usd": 44,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_301"
+      },
+      "spend_usd": 93,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_301"
+      },
+      "spend_usd": 93,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 13.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_302"
+      },
+      "spend_usd": 93,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_test_1",
+          "arm_test_2"
+        ],
+        "varied": [
+          "household line eligibility criteria"
+        ],
+        "held_fixed": [
+          "offer, destination, placement, and delivery dates"
+        ],
+        "decision_rule": "Switch to the qualifying test arm if households with fewer than four eligible phones successfully convert within the seven-day activation window under the transfer failure limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_301",
+        "detail": "Dallas-Fort Worth scope allocated with 96.0 USD."
+      },
+      {
+        "source_id": "scope_302",
+        "detail": "Houston scope allocated with 75.0 USD."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Winning ad variant for scope_301."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Winning ad variant for scope_302."
+      }
+    ],
+    "rationale": "Allocated 96 USD to ad_28 in scope_301 and 75 USD to ad_29 in scope_302, leaving 44 USD unallocated. The proposed test requires 64 USD which exceeds the remaining 44 USD available balance (fits_budget: false), so the separate test slot cannot be fully funded at this time. Rollout allocations fully respect the applicable caps and secondary transfer failure rate limits."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

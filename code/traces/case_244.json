@@ -1,0 +1,116 @@
+{
+  "case_id": "case_244",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_244",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_150",
+      "scope": {
+        "scope_id": "scope_146"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_150",
+      "scope": {
+        "scope_id": "scope_146"
+      },
+      "spend_usd": 484.32,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_146"
+      },
+      "spend_usd": 484.32,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_244",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to copy and changed CTA from Download to Learn More"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform, placement, delivery dates, media asset, offer, and spend"
+        ],
+        "finding": "Arm_02 using ad_150 significantly increased unique downloads to 156 with a lower cost per outcome of USD 3.10."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_244",
+        "detail": "Comparison detail for ad_24 versus ad_150."
+      },
+      {
+        "source_id": "scope_146",
+        "detail": "Allocated USD 140 to scope_146."
+      }
+    ],
+    "rationale": "Allocated USD 140 to ad_150 within scope_146 with USD 0 unallocated. Secondary metric failed_guide_delivery_rate meets the 8% limit at 6.84%. Completed comparison ab-test_244 validates the creative edit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
