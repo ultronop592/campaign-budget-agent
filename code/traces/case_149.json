@@ -1,0 +1,147 @@
+{
+  "case_id": "case_149",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_149",
+    "closed_scopes": [],
+    "min_outcomes": 8,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": true,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "v",
+      "e",
+      "r",
+      "i",
+      "f",
+      "i",
+      "e",
+      "d",
+      " ",
+      "f",
+      "i",
+      "r",
+      "s",
+      "t",
+      " ",
+      "s",
+      "a",
+      "n",
+      "d",
+      "b",
+      "o",
+      "x",
+      " ",
+      "c",
+      "a",
+      "m",
+      "p",
+      "a",
+      "i",
+      "g",
+      "n",
+      "s",
+      " ",
+      "p",
+      "u",
+      "b",
+      "l",
+      "i",
+      "s",
+      "h",
+      "e",
+      "d"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_393"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_393"
+      },
+      "spend_usd": 110.51,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.28,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_393"
+      },
+      "spend_usd": 110.51,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_28",
+        "detail": "Campaign campaign_28 has total budget USD 510."
+      },
+      {
+        "source_id": "scope_393",
+        "detail": "Scope scope_393 has max spend USD 120.0."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad variant ad_131 allocated USD 120 with 19 qualifying outcomes meeting the min outcomes rule."
+      }
+    ],
+    "rationale": "The remaining $120 is fully committed to ad_131 in scope_393, leaving 0 unallocated budget. Ad_131 successfully surpasses the minimum requirement of 8 confirmed outcomes with 19 qualifying outcomes and meets the secondary limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

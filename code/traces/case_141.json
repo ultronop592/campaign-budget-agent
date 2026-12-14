@@ -1,0 +1,176 @@
+{
+  "case_id": "case_141",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_141",
+    "closed_scopes": [
+      "scope_388"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "f",
+      "u",
+      "l",
+      "f",
+      "i",
+      "l",
+      "l",
+      "e",
+      "d",
+      " ",
+      "p",
+      "a",
+      "i",
+      "d",
+      " ",
+      "f",
+      "e",
+      "a",
+      "t",
+      "u",
+      "r",
+      "e",
+      "d",
+      "-",
+      "d",
+      "r",
+      "i",
+      "n",
+      "k",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      "s",
+      ";",
+      " ",
+      "p",
+      "a",
+      "i",
+      "d",
+      " ",
+      "p",
+      "i",
+      "c",
+      "k",
+      "u",
+      "p",
+      " ",
+      "c",
+      "a",
+      "n",
+      "c",
+      "e",
+      "l",
+      "l",
+      "a",
+      "t",
+      "i",
+      "o",
+      "n",
+      " ",
+      "r",
+      "a",
+      "t",
+      "e",
+      " ",
+      "a",
+      "t",
+      " ",
+      "8",
+      "%"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_387"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_387"
+      },
+      "spend_usd": 898.7,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_387"
+      },
+      "spend_usd": 898.7,
+      "qualifying_outcomes": 210,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_387",
+        "detail": "Eligible scope in Los Angeles with max spend USD 135.0"
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad variant meeting secondary limit with 6.0% cancellation rate"
+      }
+    ],
+    "rationale": "Ad variant ad_101 earns the next $135 as it meets the paid pickup cancellation rate limit of <=8% (actual 6.0%), whereas ad_102 exceeds the limit at 9.0%. All $135 is allocated to scope_387 with zero unallocated budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

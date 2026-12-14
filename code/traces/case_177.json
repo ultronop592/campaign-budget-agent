@@ -1,0 +1,100 @@
+{
+  "case_id": "case_177",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_177",
+    "closed_scopes": [],
+    "min_outcomes": 11,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_408"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_408"
+      },
+      "spend_usd": 119.68,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "net_value",
+        "value": 452.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_408"
+      },
+      "spend_usd": 119.68,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "net_value",
+        "value": 218.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_408",
+        "detail": "Active qualifying scope in the US Northeast."
+      },
+      {
+        "source_id": "campaign_11",
+        "detail": "Barnes & Noble Calico Critters campaign context."
+      }
+    ],
+    "rationale": "We commit the final USD 125 to ad_50 in scope_408, leaving USD 0 unallocated. Variant ad_50 comfortably exceeds the required minimum outcome threshold of 11 with 22 confirmed outcomes and delivers superior net value."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

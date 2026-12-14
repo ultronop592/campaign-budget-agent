@@ -1,0 +1,152 @@
+{
+  "case_id": "case_148",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_148",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "u",
+      "n",
+      "i",
+      "q",
+      "u",
+      "e",
+      " ",
+      "c",
+      "o",
+      "n",
+      "f",
+      "i",
+      "r",
+      "m",
+      "e",
+      "d",
+      " ",
+      "A",
+      "I",
+      " ",
+      "f",
+      "a",
+      "c",
+      "t",
+      "o",
+      "r",
+      "y",
+      " ",
+      "g",
+      "u",
+      "i",
+      "d",
+      "e",
+      " ",
+      "d",
+      "o",
+      "w",
+      "n",
+      "l",
+      "o",
+      "a",
+      "d",
+      "s"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_722"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 60,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_721"
+      },
+      "spend_usd": 496.85,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_722"
+      },
+      "spend_usd": 496.85,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_10",
+        "detail": "Campaign ID campaign_10 total budget is USD 800 with USD 120 budget provided."
+      },
+      {
+        "source_id": "scope_722",
+        "detail": "Scope scope_722 has max spend USD 95.0 and ad_47 allocated USD 60."
+      },
+      {
+        "source_id": "ad-limit_181",
+        "detail": "Ad limit ad-limit_181 shows scope_721 max spend is 0.0 due to local capacity."
+      },
+      {
+        "source_id": "ad-limit_183",
+        "detail": "Ad limit ad-limit_183 approves backup capacity of USD 60.0 for scope_722."
+      }
+    ],
+    "rationale": "An allocation of USD 60 is placed on ad_47 in scope_722, leaving an unallocated budget of USD 60. Scope_721 has zero remaining capacity due to local operations approval limits, preventing additional spend there. Both tested variants meet the secondary metric threshold of a failed guide delivery rate <= 8%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

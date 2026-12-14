@@ -1,0 +1,110 @@
+{
+  "case_id": "case_172",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_172",
+    "closed_scopes": [
+      "scope_407"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_406"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "unallocated_budget_usd": 78,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_406"
+      },
+      "spend_usd": 448.88,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_406"
+      },
+      "spend_usd": 533.04,
+      "qualifying_outcomes": 44,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.93,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "ad copy",
+        "proposed_change": "Recommend a follow-up creative test for ad_75 only if the current cohort has a settled count of zero.",
+        "reference": null
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_17",
+        "detail": "Campaign 17 total budget is USD 810 with a testing allowance up to USD 420."
+      },
+      {
+        "source_id": "scope_406",
+        "detail": "Scope 406 max spend is USD 155.0."
+      }
+    ],
+    "rationale": "With a budget of USD 155, we allocated USD 77 to ad_76 in scope_406, leaving USD 78 unallocated. Ad_75 recorded a settled count of zero qualifying outcomes, triggering the account note condition for a creative test review. Secondary metrics for dealer no_show_rate met the required threshold below 18%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

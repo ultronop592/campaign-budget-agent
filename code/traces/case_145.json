@@ -1,0 +1,171 @@
+{
+  "case_id": "case_145",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_145",
+    "closed_scopes": [
+      "scope_390"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "p",
+      "a",
+      "i",
+      "d",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "f",
+      "u",
+      "l",
+      "f",
+      "i",
+      "l",
+      "l",
+      "e",
+      "d",
+      " ",
+      "A",
+      "i",
+      "r",
+      " ",
+      "M",
+      "o",
+      "n",
+      "a",
+      "r",
+      "c",
+      "h",
+      " ",
+      "I",
+      "V",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      " ",
+      "a",
+      "f",
+      "t",
+      "e",
+      "r",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "e",
+      "t",
+      "u",
+      "r",
+      "n",
+      " ",
+      "w",
+      "i",
+      "n",
+      "d",
+      "o",
+      "w"
+    ]
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 125,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_389"
+      },
+      "spend_usd": 1480.87,
+      "qualifying_outcomes": 221,
+      "primary": {
+        "name": "net_value",
+        "value": -1922.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_389"
+      },
+      "spend_usd": 1480.87,
+      "qualifying_outcomes": 289,
+      "primary": {
+        "name": "net_value",
+        "value": -2058.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_389",
+        "detail": "Eligible scope in California with max spend USD 125.0"
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Ad variant with negative net value"
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Ad variant with negative net value"
+      }
+    ],
+    "rationale": "Both ad variants yield negative net values (-$1922.87 and -$2058.87 respectively). Following instructions to leave the budget unallocated if neither offers positive net value, the entire $125 budget remains unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

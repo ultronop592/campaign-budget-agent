@@ -1,0 +1,201 @@
+{
+  "case_id": "case_151",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_151",
+    "closed_scopes": [
+      "scope_395"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "n",
+      "e",
+      "t",
+      " ",
+      "c",
+      "o",
+      "n",
+      "t",
+      "r",
+      "i",
+      "b",
+      "u",
+      "t",
+      "i",
+      "o",
+      "n",
+      " ",
+      "f",
+      "r",
+      "o",
+      "m",
+      " ",
+      "r",
+      "e",
+      "t",
+      "a",
+      "i",
+      "n",
+      "e",
+      "d",
+      " ",
+      "C",
+      "o",
+      "a",
+      "s",
+      "t",
+      "a",
+      "l",
+      " ",
+      "C",
+      "o",
+      "l",
+      "l",
+      "e",
+      "c",
+      "t",
+      "i",
+      "o",
+      "n",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      "s",
+      ";",
+      " ",
+      "C",
+      "o",
+      "a",
+      "s",
+      "t",
+      "a",
+      "l",
+      " ",
+      "C",
+      "o",
+      "l",
+      "l",
+      "e",
+      "c",
+      "t",
+      "i",
+      "o",
+      "n",
+      " ",
+      "r",
+      "e",
+      "t",
+      "u",
+      "r",
+      "n",
+      " ",
+      "r",
+      "a",
+      "t",
+      "e",
+      " ",
+      "a",
+      "t",
+      " ",
+      "8",
+      "%"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_394"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_394"
+      },
+      "spend_usd": 541.24,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "net_value",
+        "value": 4162.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_394"
+      },
+      "spend_usd": 541.24,
+      "qualifying_outcomes": 77,
+      "primary": {
+        "name": "net_value",
+        "value": 2692.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_26",
+        "detail": "Campaign campaign_26 total budget is USD 690."
+      },
+      {
+        "source_id": "scope_394",
+        "detail": "Scope scope_394 max spend is USD 155.0."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Ad variant ad_124 meets the coastal collection return rate cap of 8%."
+      }
+    ],
+    "rationale": "The full $155 is allocated to ad_124 in scope_394, leaving 0 unallocated budget. Variant ad_123 failed the secondary limit with a return rate of 9.0%, so ad_124 was selected as it successfully met the <=8% return rate requirement."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

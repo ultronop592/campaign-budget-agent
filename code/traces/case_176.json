@@ -1,0 +1,112 @@
+{
+  "case_id": "case_176",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_176",
+    "closed_scopes": [
+      "scope_1155"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2064"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_1154"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_1154"
+      },
+      "spend_usd": 1205.36,
+      "qualifying_outcomes": 195,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_1154"
+      },
+      "spend_usd": 1205.36,
+      "qualifying_outcomes": 143,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "ad copy",
+        "proposed_change": "Incorporate bright messaging and visual elements inspired by Google Pixel peer creative ad_44, featuring highlighted text and an engagement target.",
+        "reference": "ad_44"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_09",
+        "detail": "Campaign 09 total budget is USD 620 with a testing allowance up to USD 310."
+      },
+      {
+        "source_id": "scope_1154",
+        "detail": "Scope 1154 max spend is USD 160.0."
+      }
+    ],
+    "rationale": "The full budget of USD 160 was allocated to ad_41 under scope_1154, leaving USD 0 unallocated. Ad_41 outperformed ad_42 with a lower cost per outcome of USD 6.18 while maintaining a safe return rate of 7.69% against the 10% limit. Peer creative ad_44 provides an engagement concept using Google Pixel messaging features."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

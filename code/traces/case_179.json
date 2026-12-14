@@ -1,0 +1,108 @@
+{
+  "case_id": "case_179",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_179",
+    "closed_scopes": [
+      "scope_410"
+    ],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_id": 125.0
+    },
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_409"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_409"
+      },
+      "spend_usd": 870.39,
+      "qualifying_outcomes": 198,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 198,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_409"
+      },
+      "spend_usd": 870.39,
+      "qualifying_outcomes": 153,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 153,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_179",
+        "detail": "Case 179 evaluation for Target Apple gifting campaign."
+      },
+      {
+        "source_id": "scope_409",
+        "detail": "Scope 409 active region in Twin Cities."
+      },
+      {
+        "source_id": "scope_410",
+        "detail": "Scope 410 closed scope in Chicago."
+      }
+    ],
+    "rationale": "Funded the top-performing Apple gift creative up to the allocation limit. All secondary late gift fulfillment rates stayed at or below the 6% cap. Unallocated budget is fully deployed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

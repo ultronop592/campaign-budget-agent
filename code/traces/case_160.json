@@ -1,0 +1,116 @@
+{
+  "case_id": "case_160",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_160",
+    "closed_scopes": [
+      "scope_1145"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2050"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1144"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1144"
+      },
+      "spend_usd": 1135.4,
+      "qualifying_outcomes": 140,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_1144"
+      },
+      "spend_usd": 1135.4,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "visual",
+        "proposed_change": "Add wrapped holiday gifting accents and direct-to-door messaging inspired by peer brand Lindt.",
+        "reference": "ad_20"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1144",
+        "detail": "Greater London scope allocated USD 135."
+      },
+      {
+        "source_id": "campaign_04",
+        "detail": "Cadbury Secret Santa campaign ID."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Primary ad variant funded for confirmed free-gift claims."
+      }
+    ],
+    "rationale": "Client spend of USD 135 is allocated to scope_1144 for ad_21 to drive confirmed free-gift claims while keeping the rejected claim rate within limits. Peer brand Lindt's holiday creative inspires the engagement target recommendations. Delivery_2050 serves as the reference extract for reviewing outcomes."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

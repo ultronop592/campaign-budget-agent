@@ -1,0 +1,153 @@
+{
+  "case_id": "case_142",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_142",
+    "closed_scopes": [
+      "scope_1135",
+      "scope_1137"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2039"
+    ],
+    "other_conditions": [
+      "r",
+      "e",
+      "t",
+      "a",
+      "i",
+      "n",
+      "e",
+      "d",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      "s",
+      " ",
+      "c",
+      "o",
+      "n",
+      "t",
+      "a",
+      "i",
+      "n",
+      "i",
+      "n",
+      "g",
+      " ",
+      "a",
+      " ",
+      "f",
+      "e",
+      "a",
+      "t",
+      "u",
+      "r",
+      "e",
+      "d",
+      " ",
+      "C",
+      "r",
+      "e",
+      "m",
+      "e",
+      " ",
+      "B",
+      "a",
+      "r"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_1136"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_1136"
+      },
+      "spend_usd": 1563.3,
+      "qualifying_outcomes": 330,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_1136"
+      },
+      "spend_usd": 1563.3,
+      "qualifying_outcomes": 270,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.81,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1136",
+        "detail": "Eligible scope in the Northeast with max spend USD 160.0"
+      },
+      {
+        "source_id": "delivery_2039",
+        "detail": "Reference extract used for historical review"
+      }
+    ],
+    "rationale": "Ad variant ad_127 is selected for the Northeast scope as it meets the substitution rate limit of <=10% with a primary cost per retained order of $4.74. The full budget of $160 is allocated to scope_1136, leaving zero unallocated budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

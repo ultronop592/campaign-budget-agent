@@ -1,0 +1,225 @@
+{
+  "case_id": "case_150",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_150",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "p",
+      "a",
+      "i",
+      "d",
+      ",",
+      " ",
+      "f",
+      "u",
+      "l",
+      "f",
+      "i",
+      "l",
+      "l",
+      "e",
+      "d",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      "s",
+      " ",
+      "f",
+      "o",
+      "r",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "p",
+      "l",
+      "a",
+      "y",
+      "s",
+      "e",
+      "t",
+      "s",
+      " ",
+      "t",
+      "h",
+      "a",
+      "t",
+      " ",
+      "c",
+      "u",
+      "s",
+      "t",
+      "o",
+      "m",
+      "e",
+      "r",
+      "s",
+      " ",
+      "k",
+      "e",
+      "e",
+      "p",
+      " ",
+      "t",
+      "h",
+      "r",
+      "o",
+      "u",
+      "g",
+      "h",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "e",
+      "t",
+      "u",
+      "r",
+      "n",
+      " ",
+      "w",
+      "i",
+      "n",
+      "d",
+      "o",
+      "w"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_723"
+      },
+      "allocation_usd": 62
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_724"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 28,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_723"
+      },
+      "spend_usd": 589.2,
+      "qualifying_outcomes": 184,
+      "primary": {
+        "name": "net_value",
+        "value": 4194.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_723"
+      },
+      "spend_usd": 589.2,
+      "qualifying_outcomes": 136,
+      "primary": {
+        "name": "net_value",
+        "value": 2946.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_724"
+      },
+      "spend_usd": 626,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "net_value",
+        "value": 2286.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.43,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_11",
+        "detail": "Campaign campaign_11 total budget is USD 440."
+      },
+      {
+        "source_id": "scope_723",
+        "detail": "Scope scope_723 has max spend USD 62.0 and received USD 62 allocation."
+      },
+      {
+        "source_id": "scope_724",
+        "detail": "Scope scope_724 has max spend USD 35.0 and received USD 35 allocation."
+      }
+    ],
+    "rationale": "Allocations of USD 62 and USD 35 are applied to ad_50 in scope_723 and ad_51 in scope_724 respectively, leaving an unallocated budget of USD 28. Secondary limits for late gift delivery rates are met across all active markets under the 8% threshold."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

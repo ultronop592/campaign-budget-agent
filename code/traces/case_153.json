@@ -1,0 +1,152 @@
+{
+  "case_id": "case_153",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_153",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": 24.0,
+    "test_fee": 12.0,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_309"
+      },
+      "allocation_usd": 80
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_310"
+      },
+      "allocation_usd": 73
+    }
+  ],
+  "unallocated_budget_usd": 43,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_309"
+      },
+      "spend_usd": 102,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_309"
+      },
+      "spend_usd": 102,
+      "qualifying_outcomes": 32,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 23.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_310"
+      },
+      "spend_usd": 102,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 18.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_54",
+          "ad_160"
+        ],
+        "varied": [
+          "cost-ownership example"
+        ],
+        "held_fixed": [
+          "platform",
+          "audience",
+          "region"
+        ],
+        "decision_rule": "Switch if cost per attended qualified demo decreases and no-show rate remains <= 20%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_309",
+        "detail": "Northeast scope maximum spend USD 98.0"
+      },
+      {
+        "source_id": "scope_310",
+        "detail": "West Coast scope maximum spend USD 73.0"
+      },
+      {
+        "source_id": "ad-limit_43",
+        "detail": "Signed placement clearance for ad_54 in scope_309 up to USD 80.0"
+      }
+    ],
+    "rationale": "Allocations funded approved rollout placements in Northeast (ad_54, $80) and West Coast (ad_55, $73) up to their applicable caps, leaving $43 unallocated. The test feasibility indicates an estimated cost of $60 with only $43 available, so the test does not fit the remaining budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

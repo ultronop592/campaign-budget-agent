@@ -1,0 +1,198 @@
+{
+  "case_id": "case_152",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_152",
+    "closed_scopes": [
+      "scope_1138",
+      "scope_1140"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2043"
+    ],
+    "other_conditions": [
+      "S",
+      "t",
+      "a",
+      "c",
+      "k",
+      " ",
+      "L",
+      "e",
+      "a",
+      "t",
+      "h",
+      "e",
+      "r",
+      "e",
+      "t",
+      "t",
+      "e",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      "s",
+      " ",
+      "t",
+      "h",
+      "a",
+      "t",
+      " ",
+      "w",
+      "e",
+      "r",
+      "e",
+      " ",
+      "p",
+      "a",
+      "i",
+      "d",
+      " ",
+      "f",
+      "o",
+      "r",
+      ",",
+      " ",
+      "f",
+      "u",
+      "l",
+      "f",
+      "i",
+      "l",
+      "l",
+      "e",
+      "d",
+      ",",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "k",
+      "e",
+      "p",
+      "t",
+      " ",
+      "a",
+      "f",
+      "t",
+      "e",
+      "r",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "e",
+      "t",
+      "u",
+      "r",
+      "n",
+      " ",
+      "w",
+      "i",
+      "n",
+      "d",
+      "o",
+      "w"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1139"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1139"
+      },
+      "spend_usd": 328.55,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1139"
+      },
+      "spend_usd": 328.55,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_07",
+        "detail": "Campaign campaign_07 total budget is USD 460."
+      },
+      {
+        "source_id": "scope_1139",
+        "detail": "Scope scope_1139 has max spend USD 150.0."
+      },
+      {
+        "source_id": "delivery_2043",
+        "detail": "Reference delivery extract delivery_2043 reviewed for benchmarks."
+      }
+    ],
+    "rationale": "The budget of USD 150 is entirely allocated to ad_33 in scope_1139, leaving 0 unallocated budget. Reference delivery extract delivery_2043 confirms usable benchmarks, and ad_33 satisfies both the primary cost per outcome objective and secondary return rate limits."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

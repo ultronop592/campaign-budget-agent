@@ -1,0 +1,135 @@
+{
+  "case_id": "case_170",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_170",
+    "closed_scopes": [
+      "scope_1150"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2057"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_1149"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_1149"
+      },
+      "spend_usd": 427.85,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_1149"
+      },
+      "spend_usd": 427.85,
+      "qualifying_outcomes": 70,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_107",
+        "element": "ad_copy",
+        "proposed_change": "Automate billing by storing customer cards on file to get paid faster, inspired by Square peer creative.",
+        "reference": "ad_109"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_107",
+          "ad_108"
+        ],
+        "varied": [
+          "ad_copy",
+          "media_files"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "scope"
+        ],
+        "decision_rule": "Test engagement targets for test-mode checkouts using insights from peer creative."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1149",
+        "detail": "Active scope for US Eastern."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Primary ad variant with confirmed cost per outcome of 4.75 USD."
+      },
+      {
+        "source_id": "ad_109",
+        "detail": "Peer creative from Square inspiring the automation billing recommendation."
+      }
+    ],
+    "rationale": "Allocated $140 to ad_107 under scope_1149, leaving $0 unallocated. Live mode misrouting rates are 0.0%, well within the 2% limit. Inspired by Square's peer creative (ad_109), a creative recommendation is included to test automated billing."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

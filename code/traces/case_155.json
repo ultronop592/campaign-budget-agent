@@ -1,0 +1,106 @@
+{
+  "case_id": "case_155",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_155",
+    "closed_scopes": [
+      "scope_399"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_398"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_398"
+      },
+      "spend_usd": 856.88,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "net_value",
+        "value": 5863.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_398"
+      },
+      "spend_usd": 856.88,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "net_value",
+        "value": 3847.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_398",
+        "detail": "New York scope maximum spend USD 155.0"
+      },
+      {
+        "source_id": "scope_399",
+        "detail": "Osaka scope closed"
+      },
+      {
+        "source_id": "campaign_26",
+        "detail": "Bose Coastal Collection campaign ID"
+      }
+    ],
+    "rationale": "Allocated the full $155 to ad_123 in New York (scope_398), leaving $0 unallocated. Secondary return rates for both variants meet the <= 8% limit, and ad_123 yields superior net contribution for paid fulfilled orders."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

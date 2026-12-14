@@ -1,0 +1,126 @@
+{
+  "case_id": "case_166",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_166",
+    "closed_scopes": [
+      "scope_224"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_179",
+      "scope": {
+        "scope_id": "scope_223"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_223"
+      },
+      "spend_usd": 1050.3,
+      "qualifying_outcomes": 99,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.61,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_179",
+      "scope": {
+        "scope_id": "scope_223"
+      },
+      "spend_usd": 1050.3,
+      "qualifying_outcomes": 225,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.54,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_166",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B with the added opening line achieved a lower cost per outcome of $4.67 compared to $10.61 for the control."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_166",
+        "detail": "A/B test comparing ad_113 and ad_179 on YouTube in feed."
+      },
+      {
+        "source_id": "scope_223",
+        "detail": "Active scope with max spend USD 145.0."
+      }
+    ],
+    "rationale": "Allocated $145 to ad_179 for scope_223, leaving $0 unallocated. The account team credits the single creative edit in ad_179 for the improvement in verified first published working projects, supported by comparison ab-test_166."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

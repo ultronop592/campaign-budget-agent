@@ -1,0 +1,120 @@
+{
+  "case_id": "case_161",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_161",
+    "closed_scopes": [
+      "scope_209",
+      "scope_210"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_208"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_173",
+      "scope": {
+        "scope_id": "scope_208"
+      },
+      "spend_usd": 638.85,
+      "qualifying_outcomes": 113,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 10.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_208"
+      },
+      "spend_usd": 638.85,
+      "qualifying_outcomes": 65,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 9.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_161",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm 02 (ad_173) achieved a lower cost per outcome of 5.65 USD but failed the secondary return rate limit with 10.46%. Arm 01 (ad_92) met the secondary return rate limit at 9.35% with a cost per outcome of 9.83 USD."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_161",
+        "detail": "Comparison between ad_92 and ad_173 for campaign_20."
+      },
+      {
+        "source_id": "scope_208",
+        "detail": "California scope allocated with 125 USD budget for ad_92."
+      }
+    ],
+    "rationale": "The budget of 125 USD is fully allocated to ad_92 in scope_208. Although ad_173 achieved a lower cost per outcome of 5.65 USD, it exceeded the secondary return rate limit of 10% with 10.46%. Ad_92 successfully met the secondary limit at 9.35% return rate and complies with all secondary limit checks."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}
