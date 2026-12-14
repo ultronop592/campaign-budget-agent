@@ -1,0 +1,213 @@
+{
+  "case_id": "case_58",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_58",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "o",
+      "n",
+      "e",
+      " ",
+      "f",
+      "i",
+      "r",
+      "s",
+      "t",
+      " ",
+      "s",
+      "a",
+      "n",
+      "d",
+      "b",
+      "o",
+      "x",
+      " ",
+      "c",
+      "a",
+      "m",
+      "p",
+      "a",
+      "i",
+      "g",
+      "n",
+      " ",
+      "t",
+      "h",
+      "a",
+      "t",
+      " ",
+      "p",
+      "a",
+      "s",
+      "s",
+      "e",
+      "s",
+      " ",
+      "p",
+      "u",
+      "b",
+      "l",
+      "i",
+      "c",
+      "a",
+      "t",
+      "i",
+      "o",
+      "n",
+      " ",
+      "v",
+      "e",
+      "r",
+      "i",
+      "f",
+      "i",
+      "c",
+      "a",
+      "t",
+      "i",
+      "o",
+      "n",
+      " ",
+      "p",
+      "e",
+      "r",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "m",
+      "a",
+      "r",
+      "k",
+      "e",
+      "t",
+      "e",
+      "r",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_241"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_241"
+      },
+      "spend_usd": 615.9,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_184",
+      "scope": {
+        "scope_id": "scope_241"
+      },
+      "spend_usd": 615.9,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm arm_01 (ad_131) confirmed 55 qualifying outcomes at a cost per outcome of 11.2 USD with an 8.89% secondary failure rate, satisfying the <= 10% ceiling. Arm arm_02 (ad_184) has pending outcomes and cannot be evaluated for cost per outcome until first-publication outcomes settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_58",
+        "detail": "Arm arm_01 with ad_131 achieved 55 verified outcomes at $11.20 per outcome and an 8.89% failure rate, while arm_02 with ad_184 has outcomes pending."
+      },
+      {
+        "source_id": "scope_241",
+        "detail": "Eligible scope in Texas with max spend cap of $120.00."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Incumbent ad variant allocated $120."
+      }
+    ],
+    "rationale": "Texas (scope_241) allocates the full $120 budget to incumbent ad_131 because its primary metric is verified at $11.20 per outcome and its first sandbox publish failure rate of 8.89% satisfies the <= 10% threshold. The newer variant ad_184 in arm_02 cannot be financed yet because its qualifying outcomes are still pending verification. The comparison should wait for arm_02's first-publication outcomes to settle before re-evaluating."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,108 @@
+{
+  "case_id": "case_557",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_557",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1018"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1017"
+      },
+      "spend_usd": 1175.07,
+      "qualifying_outcomes": 286,
+      "primary": {
+        "name": "net_value",
+        "value": 6260.93,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.19,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1018"
+      },
+      "spend_usd": 1175.07,
+      "qualifying_outcomes": 208,
+      "primary": {
+        "name": "net_value",
+        "value": 4232.93,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1017",
+        "detail": "Scope 1017 max spend is 125.0 USD."
+      },
+      {
+        "source_id": "scope_1018",
+        "detail": "Scope 1018 max spend is 125.0 USD."
+      },
+      {
+        "source_id": "ad-limit_429",
+        "detail": "Ad limit 429 sets max spend for ad_50 to 0.0 USD due to stock constraints."
+      },
+      {
+        "source_id": "ad-limit_431",
+        "detail": "Ad limit 431 sets max spend for ad_51 in scope_1018 to 62.0 USD."
+      }
+    ],
+    "rationale": "Allocated $62 to ad_51 in scope_1018, respecting the approved local backup capacity. Scope 1017 max spend was restricted to 0 due to local stock availability. $63 remains unallocated out of the $125 budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

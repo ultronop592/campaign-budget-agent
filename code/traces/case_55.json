@@ -1,0 +1,207 @@
+{
+  "case_id": "case_55",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_55",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "R",
+      "e",
+      "c",
+      "o",
+      "m",
+      "m",
+      "e",
+      "n",
+      "d",
+      " ",
+      "a",
+      " ",
+      "f",
+      "o",
+      "l",
+      "l",
+      "o",
+      "w",
+      "-",
+      "u",
+      "p",
+      " ",
+      "c",
+      "r",
+      "e",
+      "a",
+      "t",
+      "i",
+      "v",
+      "e",
+      " ",
+      "t",
+      "e",
+      "s",
+      "t",
+      " ",
+      "f",
+      "o",
+      "r",
+      " ",
+      "a",
+      "d",
+      "_",
+      "4",
+      "6",
+      " ",
+      "o",
+      "n",
+      "l",
+      "y",
+      " ",
+      "i",
+      "f",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "c",
+      "u",
+      "r",
+      "r",
+      "e",
+      "n",
+      "t",
+      " ",
+      "c",
+      "o",
+      "h",
+      "o",
+      "r",
+      "t",
+      " ",
+      "h",
+      "a",
+      "s",
+      " ",
+      "a",
+      " ",
+      "s",
+      "e",
+      "t",
+      "t",
+      "l",
+      "e",
+      "d",
+      " ",
+      "c",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "o",
+      "f",
+      " ",
+      "z",
+      "e",
+      "r",
+      "o",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_338"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 60,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_338"
+      },
+      "spend_usd": 266.9,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_338"
+      },
+      "spend_usd": 316.95,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_10",
+        "detail": "NVIDIA campaign ID and parameter definitions."
+      },
+      {
+        "source_id": "scope_338",
+        "detail": "Northeast active scope with USD 120 max spend."
+      },
+      {
+        "source_id": "ad-limit_72",
+        "detail": "Current approved ceiling for ad_47 delivery line."
+      }
+    ],
+    "rationale": "Allocated USD 60 to scope_338 using ad_variant_id ad_47, leaving USD 60 unallocated from the scope max spend of USD 120. Ad variant ad_46 had zero qualifying outcomes, satisfying the condition for evaluating follow-up creative tests. Both variants respected the failed guide delivery rate limit of <= 8%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

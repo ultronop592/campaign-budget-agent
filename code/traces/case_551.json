@@ -1,0 +1,102 @@
+{
+  "case_id": "case_551",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_551",
+    "closed_scopes": [
+      "scope_614"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_613"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_613"
+      },
+      "spend_usd": 307.74,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 13.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_613"
+      },
+      "spend_usd": 307.74,
+      "qualifying_outcomes": 51,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.03,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_613",
+        "detail": "Northeast scope with USD 125 max spend."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Selected ad variant meeting the 12% failure rate cap."
+      }
+    ],
+    "rationale": "The next USD 125 is allocated to ad_136 in scope_613, leaving USD 0 unallocated. Ad_136 meets the secondary limit with a 10.0% first exercise test failure rate (<= 12%), whereas ad_135 failed the secondary limit at 13.0%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

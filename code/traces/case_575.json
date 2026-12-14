@@ -1,0 +1,134 @@
+{
+  "case_id": "case_575",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_575",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1029"
+      },
+      "allocation_usd": 75
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1030"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 40,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1029"
+      },
+      "spend_usd": 521.36,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1029"
+      },
+      "spend_usd": 521.36,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1030"
+      },
+      "spend_usd": 553.92,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1029",
+        "detail": "Approved placement scope in Mumbai with eligible status."
+      },
+      {
+        "source_id": "scope_1030",
+        "detail": "Approved placement scope in Delhi NCR with eligible status."
+      },
+      {
+        "source_id": "ad-limit_450",
+        "detail": "Placement approval for ad_34 and segment."
+      }
+    ],
+    "rationale": "Allocated USD 75 to scope_1029 and USD 35 to scope_1030 for ad_34, leaving USD 40 unallocated from the total budget. Variant ad_34 successfully met the secondary limit constraint for eligible case return rate under 10% across both approved markets. Delivery-level outcomes and spend limits support these allocations."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

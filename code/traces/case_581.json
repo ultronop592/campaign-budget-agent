@@ -1,0 +1,100 @@
+{
+  "case_id": "case_581",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_581",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1344"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1344"
+      },
+      "spend_usd": 609.76,
+      "qualifying_outcomes": 136,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1344"
+      },
+      "spend_usd": 609.76,
+      "qualifying_outcomes": 136,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_581",
+        "detail": "Case for campaign_15 focusing on Red Bull multipack orders."
+      },
+      {
+        "source_id": "scope_1344",
+        "detail": "Greater London scope with max spend USD 145.0."
+      }
+    ],
+    "rationale": "For campaign_15, ad_67 is funded for scope_1344 with a budget of $145, meeting the secondary stock-related cancellation rate limit of 8% with 5.0%. There is zero unallocated budget remaining."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

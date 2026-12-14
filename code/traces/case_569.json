@@ -1,0 +1,103 @@
+{
+  "case_id": "case_569",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_569",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_50": 18.0,
+      "ad_51": 25.0
+    },
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1444"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1444"
+      },
+      "spend_usd": 921.05,
+      "qualifying_outcomes": 260,
+      "primary": {
+        "name": "net_value",
+        "value": 3758.95,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1444"
+      },
+      "spend_usd": 921.05,
+      "qualifying_outcomes": 208,
+      "primary": {
+        "name": "net_value",
+        "value": 4278.95,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1444",
+        "detail": "Northeast scope for Barnes & Noble playsets"
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Ad variant for Calico Critters Country Home leading in net contribution value"
+      }
+    ],
+    "rationale": "Ad_51 leads with a net contribution value of $4,278.95 and a late gift delivery rate of 4.84% (meeting the <=8% limit), making it the optimal choice for the final $125 block. The budget is fully allocated, and secondary service limits are preserved."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

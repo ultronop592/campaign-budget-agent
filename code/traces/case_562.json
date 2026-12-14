@@ -1,0 +1,102 @@
+{
+  "case_id": "case_562",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_562",
+    "closed_scopes": [
+      "scope_624"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_623"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_623"
+      },
+      "spend_usd": 324.76,
+      "qualifying_outcomes": 76,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_623"
+      },
+      "spend_usd": 324.76,
+      "qualifying_outcomes": 56,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 18.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_623",
+        "detail": "Scope for US Northeast finance leads"
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Winning ad variant for attended qualified demos under 20% no-show limit"
+      }
+    ],
+    "rationale": "Ad variant ad_54 earns the next $130 in scope_623 with a confirmed cost per outcome of $4.27 and a qualified demo no-show rate of 20.0%, meeting the secondary limit of <=20%. There is zero unallocated budget remaining, and secondary limit checks pass cleanly."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,102 @@
+{
+  "case_id": "case_554",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_554",
+    "closed_scopes": [
+      "scope_618"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_617"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_617"
+      },
+      "spend_usd": 689.76,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_617"
+      },
+      "spend_usd": 689.76,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_617",
+        "detail": "Northeast scope for Lovable campaign."
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Selected ad variant with 7.0% post-publish verification failure rate."
+      }
+    ],
+    "rationale": "The next USD 145 is allocated to ad_114 in scope_617, leaving USD 0 unallocated. Ad_114 successfully meets the secondary limit of <= 10% post-publish verification failure rate and achieves a lower cost per outcome than ad_113."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

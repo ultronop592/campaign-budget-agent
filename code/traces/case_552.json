@@ -1,0 +1,138 @@
+{
+  "case_id": "case_552",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_552",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1013"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1014"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 35,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1013"
+      },
+      "spend_usd": 1118.74,
+      "qualifying_outcomes": 210,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1013"
+      },
+      "spend_usd": 1118.74,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1014"
+      },
+      "spend_usd": 1188.6,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 14.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 1.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1013",
+        "detail": "Designated area A scope with USD 70 allocation."
+      },
+      {
+        "source_id": "scope_1014",
+        "detail": "Designated area B scope with USD 35 allocation."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Winning ad variant for scope_1013."
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Winning ad variant for scope_1014."
+      }
+    ],
+    "rationale": "Allocations of USD 70 and USD 35 are assigned to scopes scope_1013 and scope_1014 respectively, leaving USD 35 unallocated out of the USD 140 budget. Both approved variants meet the install eligibility rejection rate limit of <= 5%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

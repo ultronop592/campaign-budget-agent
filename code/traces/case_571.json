@@ -1,0 +1,103 @@
+{
+  "case_id": "case_571",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_571",
+    "closed_scopes": [
+      "scope_629"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_628"
+      },
+      "allocation_usd": 67
+    }
+  ],
+  "unallocated_budget_usd": 68,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_628"
+      },
+      "spend_usd": 444.6,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.97,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_628"
+      },
+      "spend_usd": 528,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 6.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_628",
+        "detail": "Greater London scope allocated 67 USD to ad_23."
+      },
+      {
+        "source_id": "ad-limit_123",
+        "detail": "Approved ceiling of 67.0 USD for ad_23 delivery line."
+      }
+    ],
+    "rationale": "Under campaign_04, 67 USD was allocated to ad_23 in Greater London, leaving 68 USD unallocated from the 135 USD budget. Variant ad_21 had a settled count of zero confirmed claims, while ad_23 achieved 60 qualifying outcomes at an 8.80 USD cost per outcome and a 6.06 percent rejected claim rate (satisfying the <= 8 percent limit). Because ad_21 has a settled count of zero, a follow-up creative test is recommended for ad_21 per account notes. West Midlands scope_629 was closed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

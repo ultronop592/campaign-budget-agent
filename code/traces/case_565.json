@@ -1,0 +1,119 @@
+{
+  "case_id": "case_565",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_565",
+    "closed_scopes": [
+      "scope_240"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_184",
+      "scope": {
+        "scope_id": "scope_239"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_239"
+      },
+      "spend_usd": 615.9,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_184",
+      "scope": {
+        "scope_id": "scope_239"
+      },
+      "spend_usd": 615.9,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_565",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Ad variant ad_184 achieved a lower cost per outcome of 5.6 USD and a publishing failure rate of 8.77%, passing the secondary limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_565",
+        "detail": "Comparison between ad_131 and ad_184 analyzed in Texas."
+      },
+      {
+        "source_id": "scope_239",
+        "detail": "Texas scope allocated 120 USD to ad_184."
+      }
+    ],
+    "rationale": "Texas is allocated 120 USD entirely to ad_184, leaving 0 USD unallocated. Ad variant ad_184 successfully passes the secondary limit of a first sandbox publish failure rate under 10% with 8.77%. The New York scope is closed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

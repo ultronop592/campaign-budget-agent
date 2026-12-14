@@ -1,0 +1,119 @@
+{
+  "case_id": "case_550",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_550",
+    "closed_scopes": [
+      "scope_132"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_145",
+      "scope": {
+        "scope_id": "scope_131"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_131"
+      },
+      "spend_usd": 864.64,
+      "qualifying_outcomes": 91,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 91,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 5.49,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_145",
+      "scope": {
+        "scope_id": "scope_131"
+      },
+      "spend_usd": 864.64,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 154,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 5.36,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_550",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See…” The button reads “Shop Now”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target control ran on Facebook feed in Twin Cities on 2026-12-07."
+        ],
+        "finding": "Arm 2 (ad_145) generated 154 qualifying outcomes with a cost per outcome of 5.61 USD and a late gift fulfillment rate of 5.36 percent, outperforming Arm 1 (ad_09) which had 91 outcomes at 9.50 USD per outcome and a late gift fulfillment rate of 5.49 percent."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_131",
+        "detail": "Twin Cities scope allocated 125 USD for campaign_02."
+      },
+      {
+        "source_id": "ab-test_550",
+        "detail": "A/B test comparing ad_09 and ad_145 in Twin Cities."
+      }
+    ],
+    "rationale": "The team allocated the full 125 USD budget to ad_145 in Twin Cities under campaign_02, leaving 0 USD unallocated. Both variants met the secondary limit of a late gift fulfillment rate <= 6 percent, with ad_145 delivering superior net fulfilled featured Apple units (154 outcomes at 5.61 USD each). Chicago scope_132 remained closed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

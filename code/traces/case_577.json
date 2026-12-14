@@ -1,0 +1,102 @@
+{
+  "case_id": "case_577",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_577",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_125": 125.0
+    },
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_630"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_630"
+      },
+      "spend_usd": 1191.36,
+      "qualifying_outcomes": 228,
+      "primary": {
+        "name": "net_value",
+        "value": 4736.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_630"
+      },
+      "spend_usd": 1191.36,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "net_value",
+        "value": 3176.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_630",
+        "detail": "Northeast scope eligible for holiday playset campaign."
+      },
+      {
+        "source_id": "scope_631",
+        "detail": "Midwest scope marked as not eligible."
+      }
+    ],
+    "rationale": "Allocated the full requested USD 125 to ad_51 within the eligible Northeast scope, leaving zero unallocated budget. Ad_51 successfully met the late gift delivery rate limit of <= 8% with a 6.0% rate, whereas ad_50 failed the secondary limit at 9.0%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

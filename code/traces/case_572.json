@@ -1,0 +1,102 @@
+{
+  "case_id": "case_572",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_572",
+    "closed_scopes": [
+      "scope_1338"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1337"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1337"
+      },
+      "spend_usd": 457.8,
+      "qualifying_outcomes": 54,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_1337"
+      },
+      "spend_usd": 457.8,
+      "qualifying_outcomes": 54,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1337",
+        "detail": "Texas scope is eligible with max spend USD 120.0."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Funded ad variant ad_131 used for sandbox publishing campaign."
+      }
+    ],
+    "rationale": "Ad_131 is funded with USD 120 under scope_1337 for Texas, leaving USD 0 unallocated. The campaign successfully meets the first_sandbox_publish_failure_rate secondary limit of 10% with a confirmed value of 7.84%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
