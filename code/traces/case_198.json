@@ -1,0 +1,102 @@
+{
+  "case_id": "case_198",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_198",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2082"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1167"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1167"
+      },
+      "spend_usd": 1255.65,
+      "qualifying_outcomes": 315,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.99,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_1167"
+      },
+      "spend_usd": 1255.65,
+      "qualifying_outcomes": 255,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1167",
+        "detail": "Allocated USD 160 to Atlanta feed scope."
+      },
+      {
+        "source_id": "delivery_2082",
+        "detail": "Reference delivery extract used for the review."
+      }
+    ],
+    "rationale": "The full budget of USD 160 is allocated to scope_1167 for ad_81 in Atlanta, meeting the primary cost per outcome objective and secondary substitution rate limit of 10%. There is USD 0 unallocated budget remaining. Delivery_2082 serves as the reference extract for this review."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

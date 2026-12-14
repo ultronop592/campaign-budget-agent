@@ -1,0 +1,100 @@
+{
+  "case_id": "case_213",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_213",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_774"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_774"
+      },
+      "spend_usd": 209.01,
+      "qualifying_outcomes": 57,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_774"
+      },
+      "spend_usd": 209.01,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_774",
+        "detail": "Scope 774 in US Eastern is eligible with max spend USD 135.0."
+      },
+      {
+        "source_id": "campaign_13",
+        "detail": "Campaign 13 total budget is USD 560."
+      }
+    ],
+    "rationale": "Allocated USD 135 to scope_774 using ad_58, which yielded the most efficient cost per outcome of 3.67 USD while meeting the secondary two-channel publication failure rate limit of <= 12%. Unallocated budget is 0 USD."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

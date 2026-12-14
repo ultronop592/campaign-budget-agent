@@ -1,0 +1,128 @@
+{
+  "case_id": "case_210",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_210",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "ad_135"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_427"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_427"
+      },
+      "spend_usd": 587.85,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_427"
+      },
+      "spend_usd": 698.05,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.47,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "ad_copy",
+        "proposed_change": "Revise the next creative following a disappointing launch and test ad_135 if current cohort outcomes are zero.",
+        "reference": "ad_135"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_135",
+          "ad_136"
+        ],
+        "varied": [
+          "creative delivery and framing of agent-change review steps"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "scope_427"
+        ],
+        "decision_rule": "Evaluate follow-up creative test for ad_135 given the zero settled count."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_427",
+        "detail": "Northeast active delivery scope for Cursor agent review."
+      },
+      {
+        "source_id": "ad-limit_90",
+        "detail": "Current approved ceiling of 62.0 USD for ad_136."
+      }
+    ],
+    "rationale": "Allocated $62 to ad_136 in scope_427 with $63 remaining unallocated from the $125 budget. Secondary failure rates remain within the 12% limit. A creative follow-up test is proposed for ad_135 due to pending outcomes."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

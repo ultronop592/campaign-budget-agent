@@ -1,0 +1,156 @@
+{
+  "case_id": "case_182",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_182",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": 24.0,
+    "test_fee": 12.0,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_307"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_308"
+      },
+      "allocation_usd": 73
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_307"
+      },
+      "spend_usd": 102,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_307"
+      },
+      "spend_usd": 102,
+      "qualifying_outcomes": 32,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 23.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_308"
+      },
+      "spend_usd": 102,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 18.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_54",
+          "ad_55"
+        ],
+        "varied": [
+          "creative copy and call-to-action regarding cost ownership"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "audience"
+        ],
+        "decision_rule": "Select the arm yielding the lowest cost per attended qualified demo while maintaining a qualified demo no-show rate <= 20%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_182",
+        "detail": "Case 182 Ramp demo campaign assessment."
+      },
+      {
+        "source_id": "scope_307",
+        "detail": "Northeast scope with max spend USD 98."
+      },
+      {
+        "source_id": "scope_308",
+        "detail": "West Coast scope with max spend USD 73."
+      },
+      {
+        "source_id": "ad-limit_40",
+        "detail": "Signed placement clearance for ad_54."
+      }
+    ],
+    "rationale": "Funded approved rollout placements in the Northeast and West Coast up to their applicable caps. Assessed a test slot using the remaining balance, which fits the budget and feasibility requirements. Secondary no-show thresholds were evaluated against the 20% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,141 @@
+{
+  "case_id": "case_207",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_207",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "ad_131",
+      "ad_132"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1394"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_1395"
+      },
+      "allocation_usd": 50
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1394"
+      },
+      "spend_usd": 733.8,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_1395"
+      },
+      "spend_usd": 733.8,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 6.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_131",
+        "element": "ad_copy",
+        "proposed_change": "Test whether the draft-to-publish step should appear before the high-level benefit.",
+        "reference": "ad_131"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_131",
+          "ad_132"
+        ],
+        "varied": [
+          "ad copy and creative framing of draft-to-publish step"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "objective",
+          "target audience"
+        ],
+        "decision_rule": "Compare performance once the second variant is tested to determine optimal placement within the shared cap."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1394",
+        "detail": "Texas market spend limit of 105.0 USD."
+      },
+      {
+        "source_id": "scope_1395",
+        "detail": "New York market spend limit of 85.0 USD."
+      },
+      {
+        "source_id": "ad-limit_514",
+        "detail": "Signed spend clearance of 70.0 USD for ad_131."
+      }
+    ],
+    "rationale": "Allocated $120 total across approved scopes based on valid limits and secondary limit checks under 10%. The shared cap is accounted for with $120 left. A proposed comparison is recommended to test the draft-to-publish step sequence."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

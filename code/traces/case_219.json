@@ -1,0 +1,120 @@
+{
+  "case_id": "case_219",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_219",
+    "closed_scopes": [
+      "scope_138",
+      "scope_139"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_137"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_137"
+      },
+      "spend_usd": 880.16,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_146",
+      "scope": {
+        "scope_id": "scope_137"
+      },
+      "spend_usd": 528.08,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_219",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates."
+        ],
+        "finding": "Arm 2 achieved 192 outcomes at a cost per outcome of USD 4.58 compared to Arm 1's 104 outcomes at USD 8.46, both meeting the secondary uninstall rate limit of <=10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_219",
+        "detail": "Compared ad_13 and ad_146 under scope_137 with confirmed primary and secondary metrics."
+      },
+      {
+        "source_id": "scope_137",
+        "detail": "Seattle eligible scope allocated USD 130 max spend."
+      }
+    ],
+    "rationale": "Allocated USD 130 to ad_13 in Seattle (scope_137) with zero unallocated budget remaining. The A/B test analysis demonstrates that Arm 2 outperformed Arm 1 in cost per outcome while maintaining the required secondary uninstall rate below 10%. Secondary limits and testing allowances were fully respected."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

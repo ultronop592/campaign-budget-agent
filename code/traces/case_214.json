@@ -1,0 +1,100 @@
+{
+  "case_id": "case_214",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_214",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_778"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_778"
+      },
+      "spend_usd": 956.3,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.56,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 6.9,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_778"
+      },
+      "spend_usd": 956.3,
+      "qualifying_outcomes": 230,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.16,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_778",
+        "detail": "Scope 778 in Hyderabad is eligible with max spend USD 120.0."
+      },
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign 19 total budget is USD 670."
+      }
+    ],
+    "rationale": "Allocated USD 120 to scope_778 using ad_86, achieving a low cost per outcome of 4.16 USD while maintaining a first-order delivery failure rate of 7.73% which satisfies the <= 10% limit. Unallocated budget is 0 USD."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

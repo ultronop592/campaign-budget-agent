@@ -1,0 +1,110 @@
+{
+  "case_id": "case_188",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_188",
+    "closed_scopes": [
+      "scope_1157"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1156"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1156"
+      },
+      "spend_usd": 539.52,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1156"
+      },
+      "spend_usd": 539.52,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "media render",
+        "proposed_change": "Ensure the single accepted image shows a real hand holding the dark-red case with the visible camera cutout, avoiding multi-colorway covers.",
+        "reference": "ad-limit_665"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_665",
+        "detail": "Unit restriction specifying the accepted image render."
+      },
+      {
+        "source_id": "scope_1156",
+        "detail": "Scope 1156 max spend is USD 150.0."
+      }
+    ],
+    "rationale": "The entire budget of USD 150 was allocated to ad_33 under scope_1156, leaving USD 0 unallocated. Secondary limits for return rates were satisfied safely under 10%, and adherence to the signed render restriction was verified."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

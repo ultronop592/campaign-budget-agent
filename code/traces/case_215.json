@@ -1,0 +1,100 @@
+{
+  "case_id": "case_215",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_215",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_781"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_781"
+      },
+      "spend_usd": 479.75,
+      "qualifying_outcomes": 50,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_781"
+      },
+      "spend_usd": 479.75,
+      "qualifying_outcomes": 115,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_781",
+        "detail": "Scope 781 in Atlanta is eligible with max spend USD 160.0."
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign 18 total budget is USD 640."
+      }
+    ],
+    "rationale": "Allocated USD 160 to scope_781 using ad_82, yielding the most efficient cost per outcome at 4.17 USD per fulfilled first grocery order. The substitution rate of 7.55% complies with the <= 10% secondary limit. Unallocated budget is 0 USD."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,100 @@
+{
+  "case_id": "case_209",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_209",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_425"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_425"
+      },
+      "spend_usd": 425.46,
+      "qualifying_outcomes": 150,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "target_company_share_of_booked_demos",
+        "value": 77.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 80,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_425"
+      },
+      "spend_usd": 425.46,
+      "qualifying_outcomes": 114,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "target_company_share_of_booked_demos",
+        "value": 82.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 80,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_425",
+        "detail": "Northeast scope with max spend of 130.0 USD."
+      },
+      {
+        "source_id": "scope_426",
+        "detail": "Singapore scope ineligible for spend."
+      }
+    ],
+    "rationale": "Allocated the $130 budget entirely to scope_425 using ad_55, leaving zero unallocated funds. Ad_55 successfully meets the secondary metric target company share of booked demos limit of >=80% with a value of 82.5%. Secondary limits and audited bookings support this deployment for attended Token Spend Management demos."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

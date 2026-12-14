@@ -1,0 +1,108 @@
+{
+  "case_id": "case_180",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_180",
+    "closed_scopes": [
+      "scope_412"
+    ],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_id": 125.0
+    },
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_411"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_411"
+      },
+      "spend_usd": 1048.08,
+      "qualifying_outcomes": 209,
+      "primary": {
+        "name": "net_value",
+        "value": 4385.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_411"
+      },
+      "spend_usd": 1048.08,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "net_value",
+        "value": 2955.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_180",
+        "detail": "Case 180 evaluation for Barnes & Noble Calico Critters playsets."
+      },
+      {
+        "source_id": "scope_411",
+        "detail": "Scope 411 active Northeast placement."
+      },
+      {
+        "source_id": "scope_412",
+        "detail": "Scope 412 closed Midwest scope."
+      }
+    ],
+    "rationale": "Allocated funds toward the optimal playset ad variant meeting net value criteria. Late gift delivery rates remained within the 8% secondary limit. No remaining unallocated budget exists."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

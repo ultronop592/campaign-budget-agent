@@ -1,0 +1,113 @@
+{
+  "case_id": "case_190",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_190",
+    "closed_scopes": [
+      "scope_1158",
+      "scope_1160"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2071"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_1159"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_1159"
+      },
+      "spend_usd": 657.76,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_1159"
+      },
+      "spend_usd": 657.76,
+      "qualifying_outcomes": 152,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "ad copy and visual",
+        "proposed_change": "Incorporate bright triad color styling and dynamic callouts inspired by Gong cha Vietnam peer creative ad_105.",
+        "reference": "ad_105"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_22",
+        "detail": "Campaign 22 total budget is USD 480 with a testing allowance up to USD 240."
+      },
+      {
+        "source_id": "scope_1159",
+        "detail": "Scope 1159 max spend is USD 135.0."
+      }
+    ],
+    "rationale": "We allocated the full budget of USD 135 to ad_102 under scope_1159, leaving USD 0 unallocated. Variant ad_102 demonstrated superior performance with a cost per fulfilled order of USD 4.33, comfortably meeting the secondary cancellation rate limit below 8%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

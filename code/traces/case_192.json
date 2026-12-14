@@ -1,0 +1,144 @@
+{
+  "case_id": "case_192",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_192",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_201",
+      "scope": {
+        "scope_id": "scope_1161"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_200",
+      "scope": {
+        "scope_id": "scope_1161"
+      },
+      "spend_usd": 685.71,
+      "qualifying_outcomes": 51,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_201",
+      "scope": {
+        "scope_id": "scope_1161"
+      },
+      "spend_usd": 685.71,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_201",
+        "element": "ad_copy",
+        "proposed_change": "Test framing the opening around everyday workout convenience while keeping the side-on clip fit view visible.",
+        "reference": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_192",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 1 achieved 69 outcomes at a cost per outcome of USD 9.94 and 6.35% return rate, outperforming Arm 2."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening caption copy focusing on training camp vs everyday workout"
+        ],
+        "held_fixed": [
+          "Approved audience, placement, offer, destination, and CTA"
+        ],
+        "decision_rule": "Select the variant yielding the lower cost per retained Soundgear Clips order while maintaining a return rate under 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1161",
+        "detail": "California open-ear placement allocation of USD 150."
+      },
+      {
+        "source_id": "ab-test_192",
+        "comparison_id": "ab-test_192",
+        "detail": "Completed trial arms comparing ad_201 and ad_200."
+      },
+      {
+        "source_id": "ad-limit_826",
+        "detail": "Signed trafficking handoff and placement requirements."
+      }
+    ],
+    "rationale": "Allocated USD 150 to scope_1161 with zero unallocated budget. The completed trial in ab-test_192 demonstrated that ad_201 successfully met secondary return rate limits while achieving a superior cost per outcome of USD 9.94. Secondary limits were checked and satisfied with return rates well under the 10% threshold. A follow-up A/B test has been proposed keeping the approved cues and audience fixed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

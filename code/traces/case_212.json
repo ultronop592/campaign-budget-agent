@@ -1,0 +1,142 @@
+{
+  "case_id": "case_212",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_212",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_772"
+      },
+      "allocation_usd": 77
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_773"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 43,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_772"
+      },
+      "spend_usd": 1233.76,
+      "qualifying_outcomes": 176,
+      "primary": {
+        "name": "net_value",
+        "value": 6158.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_772"
+      },
+      "spend_usd": 1233.76,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "net_value",
+        "value": 3386.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_773"
+      },
+      "spend_usd": 1310.87,
+      "qualifying_outcomes": 77,
+      "primary": {
+        "name": "net_value",
+        "value": 1923.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_123",
+        "element": "ad_copy",
+        "proposed_change": "Fund ad_123 in New York to maximize net contribution from retained Coastal Collection orders.",
+        "reference": "ad_123"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_772",
+        "detail": "New York spend limit of 77.0 USD."
+      },
+      {
+        "source_id": "scope_773",
+        "detail": "Massachusetts spend limit of 35.0 USD."
+      },
+      {
+        "source_id": "ad-limit_217",
+        "detail": "Placement approval for ad_123 in scope_772."
+      }
+    ],
+    "rationale": "Allocated $77 to scope_772 and $35 to scope_773 totaling $112, leaving $43 unallocated from the $155 budget. Secondary return rates satisfy the <=8% limit. Ad_123 is funded based on superior net contribution delivery results."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

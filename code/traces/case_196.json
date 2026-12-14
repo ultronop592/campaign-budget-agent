@@ -1,0 +1,125 @@
+{
+  "case_id": "case_196",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_196",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_170",
+      "scope": {
+        "scope_id": "scope_198"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_170",
+      "scope": {
+        "scope_id": "scope_198"
+      },
+      "spend_usd": 673.5,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_198"
+      },
+      "spend_usd": 673.5,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.63,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_170",
+        "element": "ad_copy",
+        "proposed_change": "Keep the opening line 'Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP...' applied to the creative.",
+        "reference": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_196",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Arm 2 (ad_170) achieved 132 outcomes at USD 5.10 per outcome, significantly outperforming Arm 1 (ad_81) at USD 8.63."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_198",
+        "detail": "Atlanta scope allocation of USD 160."
+      },
+      {
+        "source_id": "ab-test_196",
+        "comparison_id": "ab-test_196",
+        "detail": "A/B test report for fulfilled first grocery orders in Atlanta."
+      }
+    ],
+    "rationale": "Allocated USD 160 to scope_198 with zero unallocated budget. The A/B test confirms that applying the proposed creative edit (ad_170) improves performance significantly, lowering cost per outcome to USD 5.10 while satisfying the substitution rate limit of 10%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

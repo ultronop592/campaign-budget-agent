@@ -1,0 +1,146 @@
+{
+  "case_id": "case_211",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_211",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_770"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_769"
+      },
+      "spend_usd": 1570.38,
+      "qualifying_outcomes": 308,
+      "primary": {
+        "name": "net_value",
+        "value": 6437.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 3.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_769"
+      },
+      "spend_usd": 1570.38,
+      "qualifying_outcomes": 196,
+      "primary": {
+        "name": "net_value",
+        "value": 3525.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_770"
+      },
+      "spend_usd": 1570.38,
+      "qualifying_outcomes": 182,
+      "primary": {
+        "name": "net_value",
+        "value": 3161.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_770"
+      },
+      "spend_usd": 1570.38,
+      "qualifying_outcomes": 364,
+      "primary": {
+        "name": "net_value",
+        "value": 7893.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_770",
+        "detail": "Scope 770 in US Northeast is eligible with max spend USD 125.0."
+      },
+      {
+        "source_id": "campaign_11",
+        "detail": "Campaign 11 total budget is USD 440."
+      }
+    ],
+    "rationale": "Allocated the entire budget of USD 125 to scope_770 using ad_51, which achieved 364 qualifying outcomes and a net value of 7893.62 USD while meeting the secondary limit of late_gift_delivery_rate <= 8%. The unallocated budget is 0 USD. Secondary limit checks pass successfully."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,104 @@
+{
+  "case_id": "case_218",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_218",
+    "closed_scopes": [
+      "scope_430"
+    ],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_id": 160.0
+    },
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_429"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_429"
+      },
+      "spend_usd": 691.2,
+      "qualifying_outcomes": 136,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_429"
+      },
+      "spend_usd": 691.2,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_429",
+        "detail": "Atlanta scope for first-order grocery shoppers."
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Amazon campaign for fulfilled first grocery orders."
+      }
+    ],
+    "rationale": "Allocated the full 160 USD budget to ad_81 under scope_429. Variant ad_81 achieved a confirmed cost per outcome of 5.08 USD while maintaining the secondary substitution rate at the 10.0% limit. All budget is fully utilized with no remainder."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
