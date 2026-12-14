@@ -1,0 +1,104 @@
+{
+  "case_id": "case_102",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_102",
+    "closed_scopes": [],
+    "min_outcomes": 11,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_361"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_361"
+      },
+      "spend_usd": 73.99,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_361"
+      },
+      "spend_usd": 73.99,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_361",
+        "detail": "Eligible scope for Seattle iPhone users with max spend of $130."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Variant ad_13 delivered 22 qualifying outcomes at $3.36 cost per outcome and 7.38% uninstall rate, meeting the limit of <= 10%."
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "Variant ad_12 delivered 13 qualifying outcomes at $5.69 cost per outcome and 7.84% uninstall rate."
+      }
+    ],
+    "rationale": "We allocate the entire $130 budget to ad_13 in scope_361. Both ad_12 and ad_13 exceeded the required threshold of 11 confirmed outcomes, but ad_13 achieved a significantly lower cost per outcome ($3.36 vs $5.69) while satisfying the secondary seven-day uninstall rate constraint (7.38% <= 10%). There is $0 unallocated budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

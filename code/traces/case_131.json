@@ -1,0 +1,116 @@
+{
+  "case_id": "case_131",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_131",
+    "closed_scopes": [
+      "scope_1126"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2024"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1125"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1125"
+      },
+      "spend_usd": 815.2,
+      "qualifying_outcomes": 200,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 200,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 2.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_1125"
+      },
+      "spend_usd": 815.2,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 160,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "visual",
+        "proposed_change": "Incorporate health tracking and wellness messaging inspired by peer brand Best Buy's Garmin smartwatch creative.",
+        "reference": "ad_10"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1125",
+        "detail": "Twin Cities scope allocated with maximum spend of 125.0 USD."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Campaign ID campaign_02 covering Target Apple holiday assortment."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Apple Watch Series 12 variant used for allocations."
+      }
+    ],
+    "rationale": "The budget of USD 125 is fully allocated to scope_1125 for ad_09, meeting secondary limit checks for late gift fulfillment. Peer brand Best Buy's Garmin ad can inspire health and wellness feature elements in future creative tests. Net fulfilled featured Apple units are tracked through confirmed delivery outcomes."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,102 @@
+{
+  "case_id": "case_116",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_116",
+    "closed_scopes": [
+      "scope_375"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_373"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_373"
+      },
+      "spend_usd": 586.98,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_374"
+      },
+      "spend_usd": 586.98,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_16",
+        "detail": "Campaign ID for Amul parlour visit campaign in Parbhani and Nashik."
+      },
+      {
+        "source_id": "scope_373",
+        "detail": "Parbhani scope meeting the invalid campaign code rate limit."
+      }
+    ],
+    "rationale": "For case_116, the client is optimizing for receipt-verified eligible in-store purchases under campaign_16 with a maximum invalid campaign code rate of 10%. Scope scope_373 (ad_72) meets the secondary limit with a rate of 10.0% and is allocated the full $150 budget, leaving 0 unallocated. Secondary limits and rules were fully satisfied."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

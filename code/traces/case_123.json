@@ -1,0 +1,126 @@
+{
+  "case_id": "case_123",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_123",
+    "closed_scopes": [
+      "scope_218"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_176",
+      "scope": {
+        "scope_id": "scope_217"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_217"
+      },
+      "spend_usd": 606.06,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.77,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 6.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_176",
+      "scope": {
+        "scope_id": "scope_217"
+      },
+      "spend_usd": 606.06,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 7.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_123",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy",
+          "CTA changed from no label to Learn More"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_176) achieved 162 outcomes at USD 3.74 per outcome compared to 78 outcomes at USD 7.77 for Arm A (ad_102), while keeping the secondary cancellation rate within the limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_123",
+        "detail": "Comparison between ad_102 and ad_176 detailing the creative edits and results."
+      },
+      {
+        "source_id": "scope_217",
+        "detail": "Los Angeles scope allocation and spend limit."
+      }
+    ],
+    "rationale": "Budget is allocated entirely to scope_217 with ad_176 receiving USD 135 and zero unallocated budget remaining. The secondary cancellation rate limit of 8% is respected with a confirmed 7.5% rate. The comparison ab-test_123 shows that adding an opening line and a 'Learn More' CTA improved performance significantly."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

@@ -1,0 +1,110 @@
+{
+  "case_id": "case_119",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_119",
+    "closed_scopes": [
+      "scope_378"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_377"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 65,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_377"
+      },
+      "spend_usd": 268.44,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.65,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_377"
+      },
+      "spend_usd": 318.78,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.63,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 18.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "ad_copy",
+        "proposed_change": "Since ad_54 achieved a settled count of zero qualifying outcomes, recommend revising the ad copy or creative elements to improve conversion while keeping the targeting and offer fixed.",
+        "reference": "scope_377"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_119",
+        "detail": "Campaign 12 finance demo campaign in US Northeast with USD 130 budget allocation."
+      },
+      {
+        "source_id": "scope_377",
+        "detail": "Eligible scope in US Northeast for Facebook feed."
+      }
+    ],
+    "rationale": "Ad_54 recorded a settled count of zero qualifying outcomes, triggering the recommendation for a follow-up creative test as requested in the account notes. Budget allocations are maintained within the approved scope limits while unallocated budget remains appropriately tracked."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

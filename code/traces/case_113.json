@@ -1,0 +1,156 @@
+{
+  "case_id": "case_113",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_113",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": 24.0,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_311"
+      },
+      "allocation_usd": 45
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_312"
+      },
+      "allocation_usd": 64
+    }
+  ],
+  "unallocated_budget_usd": 65,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_311"
+      },
+      "spend_usd": 109,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.43,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_311"
+      },
+      "spend_usd": 109,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 14.75,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_312"
+      },
+      "spend_usd": 109,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_1",
+          "arm_2"
+        ],
+        "varied": [
+          "workspace_prompt_text"
+        ],
+        "held_fixed": [
+          "scope",
+          "audience",
+          "spend_per_arm"
+        ],
+        "decision_rule": "Adopt the challenger if cost per confirmed cross-post is lower than the incumbent while keeping two-channel publication failure rate <= 12%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_46",
+        "detail": "ad-limit_46 caps spend on ad_58 in scope_311 to $45.0."
+      },
+      {
+        "source_id": "scope_312",
+        "detail": "scope_312 has a maximum spend cap of $64.0, which is fully allocated to ad_61."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "ad_61 in scope_311 failed the secondary threshold with 14.75% failure rate, but passed in scope_312 at 10.0%."
+      },
+      {
+        "source_id": "scope_311",
+        "detail": "scope_311 is allocated $45 to ad_58, leaving unallocated funds available for testing."
+      }
+    ],
+    "rationale": "Rollout allocations fund ad_58 in scope_311 up to its $45 cap from ad-limit_46 (ad_61 is disqualified in scope_311 due to a 14.75% failure rate) and ad_61 in scope_312 up to its $64 cap, totaling $109 and leaving $65 unallocated. The proposed 2-arm test requires $48 ($24 per arm), which easily fits within the available $65 balance and meets the budget feasibility criteria."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

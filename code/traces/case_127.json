@@ -1,0 +1,132 @@
+{
+  "case_id": "case_127",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_127",
+    "closed_scopes": [
+      "scope_1123"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_197",
+      "scope": {
+        "scope_id": "scope_1122"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_196",
+      "scope": {
+        "scope_id": "scope_1122"
+      },
+      "spend_usd": 599.76,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 31.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_197",
+      "scope": {
+        "scope_id": "scope_1122"
+      },
+      "spend_usd": 599.76,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 23.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "cta",
+        "proposed_change": "Deploy the winning cut ad_197 with the 'Shop Now' call-to-action and 'Same phones. New plan.' video messaging.",
+        "reference": "ab-test_127"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_127",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_196",
+          "ad_197"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm_02 using ad_197 delivered 26 qualifying households at $23.07 per outcome, outperforming arm_01 using ad_196 which delivered 19 households at $31.57 per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_127",
+        "detail": "AT&T Dallas-Fort Worth four-line placement comparison."
+      },
+      {
+        "source_id": "scope_1122",
+        "detail": "Dallas-Fort Worth Instagram feed scope."
+      }
+    ],
+    "rationale": "Analysis of the two delivered cuts shows ad_197 superior efficiency (USD 23.07 per outcome vs USD 31.57). We reserve ad_197 for live deployment today in accordance with the inventory handoff terms."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

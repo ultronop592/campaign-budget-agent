@@ -1,0 +1,122 @@
+{
+  "case_id": "case_107",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_107",
+    "closed_scopes": [
+      "scope_161"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_156",
+      "scope": {
+        "scope_id": "scope_160"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_156",
+      "scope": {
+        "scope_id": "scope_160"
+      },
+      "spend_usd": 582.48,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 8.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_160"
+      },
+      "spend_usd": 582.48,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 8.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_107",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm_02 (ad_156) strongly outperformed Arm_01 (ad_41) with a lower cost per outcome ($3.47 vs $7.28) and compliant return rate (8.55% vs 8.70%)."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_107",
+        "detail": "Completed A/B test comparing ad_41 and ad_156 in scope_160."
+      },
+      {
+        "source_id": "ad_156",
+        "detail": "Ad variant ad_156 won the comparison with 168 outcomes at $3.47 cost per outcome and 8.55% return rate."
+      },
+      {
+        "source_id": "scope_160",
+        "detail": "Eligible California scope with max spend capacity of $160."
+      }
+    ],
+    "rationale": "We allocate the full $160 budget to ad_156 in scope_160 following its decisive win in ab-test_107, yielding 168 outcomes at $3.47 each compared to $7.28 for ad_41. Both variants satisfy the secondary return rate limit of <= 10%. Scope_161 is closed, leaving $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

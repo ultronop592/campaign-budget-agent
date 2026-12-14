@@ -1,0 +1,110 @@
+{
+  "case_id": "case_124",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_124",
+    "closed_scopes": [
+      "scope_382"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_381"
+      },
+      "allocation_usd": 72
+    }
+  ],
+  "unallocated_budget_usd": 73,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_381"
+      },
+      "spend_usd": 383.05,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_381"
+      },
+      "spend_usd": 454.85,
+      "qualifying_outcomes": 50,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.48,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "ad_copy",
+        "proposed_change": "Recommend revising ad_113 since its current cohort has a settled count of zero qualifying outcomes, adjusting copy or presentation while holding platform and offer fixed.",
+        "reference": "scope_381"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_124",
+        "detail": "Lovable campaign 24 first-time builder project publication in US Northeast."
+      },
+      {
+        "source_id": "scope_381",
+        "detail": "Active delivery scope for LinkedIn feed."
+      }
+    ],
+    "rationale": "Ad_113 achieved zero qualifying outcomes in its cohort, satisfying the condition to recommend a follow-up creative test. Approved allocations are fully respected under the campaign budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

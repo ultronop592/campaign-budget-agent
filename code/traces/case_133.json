@@ -1,0 +1,105 @@
+{
+  "case_id": "case_133",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_133",
+    "closed_scopes": [
+      "scope_1129",
+      "scope_1131"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2031"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_1130"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_1130"
+      },
+      "spend_usd": 276.24,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 18.42,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_1130"
+      },
+      "spend_usd": 276.24,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 15.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1130",
+        "detail": "Active scope in Northeast with max spend USD 130.0."
+      },
+      {
+        "source_id": "delivery_2031",
+        "detail": "Reference extract used for benchmarking."
+      }
+    ],
+    "rationale": "The team allocated USD 130 to scope_1130 using ad variant ad_54, leaving 0 unallocated budget. Secondary checks confirm the qualified demo no-show rate of 18.42% meets the required <= 20% limit. Ad variant ad_54 achieved a cost per outcome of USD 4.60 with 60 qualifying outcomes."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

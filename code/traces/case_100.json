@@ -1,0 +1,153 @@
+{
+  "case_id": "case_100",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_100",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_1383"
+      },
+      "allocation_usd": 95
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_1384"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_1383"
+      },
+      "spend_usd": 661.71,
+      "qualifying_outcomes": 140,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.98,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_129",
+      "scope": {
+        "scope_id": "scope_1383"
+      },
+      "spend_usd": 661.71,
+      "qualifying_outcomes": 196,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 15.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_1384"
+      },
+      "spend_usd": 661.71,
+      "qualifying_outcomes": 91,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_127",
+          "ad_129"
+        ],
+        "varied": [
+          "First-flavor shot presentation"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "and delivery channels across approved markets"
+        ],
+        "decision_rule": "Approve the creative comparison test only if the secondary substitution rate remains at or below 10 percent."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1383",
+        "detail": "Northeast market allocation of USD 95."
+      },
+      {
+        "source_id": "scope_1384",
+        "detail": "Midwest market allocation of USD 65."
+      },
+      {
+        "source_id": "campaign_27",
+        "detail": "HERSHEY'S Creme Bars campaign configuration."
+      }
+    ],
+    "rationale": "The $160 budget is split cleanly across approved markets with $95 allocated to scope_1383 (ad_127) and $65 allocated to scope_1384 (ad_128), leaving 0 unallocated. Secondary metrics for substitution rates meet the 10% limit. The draft creative test regarding an isolated first-flavor shot is awaiting formal approval and does not affect today's spend."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,104 @@
+{
+  "case_id": "case_115",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_115",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_704"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_704"
+      },
+      "spend_usd": 801.44,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 128,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 1.96,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_705"
+      },
+      "spend_usd": 801.44,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 80,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 2.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_155",
+        "detail": "ad-limit_155 sets an operations spend limit of $125.0 on ad_09 in scope_704."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "ad_09 in scope_704 generated 128 confirmed outcomes with a late gift fulfillment rate of 1.96%."
+      },
+      {
+        "source_id": "scope_704",
+        "detail": "scope_704 covers gift buyers in the Twin Cities on Instagram feed."
+      }
+    ],
+    "rationale": "The entire $125 budget is allocated to ad_09 in scope_704, which exactly reaches the $125 ceiling established by ad-limit_155. Ad ad_09 delivers 128 confirmed outcomes compared to 80 from ad_11 in scope_705, and satisfies the secondary late fulfillment rate limit at 1.96% (<=6%), leaving $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

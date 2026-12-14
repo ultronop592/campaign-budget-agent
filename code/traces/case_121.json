@@ -1,0 +1,152 @@
+{
+  "case_id": "case_121",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_121",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": 27.0,
+    "test_fee": 6.0,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_319"
+      },
+      "allocation_usd": 52
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_320"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "unallocated_budget_usd": 62,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_319"
+      },
+      "spend_usd": 92,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_319"
+      },
+      "spend_usd": 92,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 13.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_320"
+      },
+      "spend_usd": 92,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 8.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_92",
+          "ad_93"
+        ],
+        "varied": [
+          "size cue creative elements"
+        ],
+        "held_fixed": [
+          "platform",
+          "region",
+          "budget per arm"
+        ],
+        "decision_rule": "Switch rollout preference if the return rate drops below the 10% maximum threshold while maintaining efficient cost per retained order."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_20",
+        "detail": "Campaign ID for Nike Air Monarch IV."
+      },
+      {
+        "source_id": "scope_319",
+        "detail": "California scope for rollout allocations."
+      },
+      {
+        "source_id": "scope_320",
+        "detail": "New York scope for rollout allocations."
+      }
+    ],
+    "rationale": "For case_121 under campaign_20, rollout placements are funded in California (scope_319) and New York (scope_320) up to their applicable caps ($52 and $70 respectively). The remaining balance of $62 fits the test feasibility estimated cost of $60, allowing a proposed test comparison."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

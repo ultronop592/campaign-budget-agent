@@ -1,0 +1,105 @@
+{
+  "case_id": "case_140",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_140",
+    "closed_scopes": [
+      "scope_1132",
+      "scope_1134"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2035"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_1133"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_1133"
+      },
+      "spend_usd": 460.86,
+      "qualifying_outcomes": 102,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_1133"
+      },
+      "spend_usd": 460.86,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1133",
+        "detail": "Northeast active scope for first-time builders with max spend of 145.0 USD."
+      },
+      {
+        "source_id": "delivery_2035",
+        "detail": "Reference extract specified for the benchmark review."
+      }
+    ],
+    "rationale": "The full 145 USD budget was allocated to scope_1133 using ad_113, leaving zero unallocated funds. Ad variant ad_113 achieved a favorable cost per verified outcome of 4.52 USD. Secondary verification failure rates met the required threshold below 10%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

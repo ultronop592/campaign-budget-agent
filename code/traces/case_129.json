@@ -1,0 +1,100 @@
+{
+  "case_id": "case_129",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_129",
+    "closed_scopes": [],
+    "min_outcomes": 9,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_383"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "unallocated_budget_usd": 70,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_383"
+      },
+      "spend_usd": 108.27,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.83,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_383"
+      },
+      "spend_usd": 108.27,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.83,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_383",
+        "detail": "Active scope for United States with max spend USD 140.0."
+      },
+      {
+        "source_id": "ad-limit_84",
+        "detail": "Approved spending ceiling of USD 70.0 for ad_25."
+      }
+    ],
+    "rationale": "The team committed USD 70 to ad_25 under scope_383, leaving USD 70 unallocated out of the final USD 140 budget. Secondary limit checks confirm the failed guide delivery rate of 5.83% satisfies the <= 8% limit. Ad variant ad_25 met the minimum requirement of 9 confirmed outcomes with 11 confirmed downloads."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

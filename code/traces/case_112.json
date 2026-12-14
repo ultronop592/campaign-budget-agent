@@ -1,0 +1,137 @@
+{
+  "case_id": "case_112",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_112",
+    "closed_scopes": [
+      "scope_205"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_172",
+      "scope": {
+        "scope_id": "scope_204"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_172",
+      "scope": {
+        "scope_id": "scope_204"
+      },
+      "spend_usd": 863.12,
+      "qualifying_outcomes": 224,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_204"
+      },
+      "spend_usd": 863.12,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_172",
+        "element": "caption opening line and CTA",
+        "proposed_change": "Repeat the winning creative edit featuring the opening line 'New to Flipkart?' and the 'Learn More' button across similar app acquisition campaigns.",
+        "reference": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_112",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption opening line",
+          "CTA button"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_172) doubled outcomes to 224 and lowered cost per outcome to USD 3.85 compared to Arm 01."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_204",
+        "detail": "Hyderabad scope allocated with USD 120."
+      },
+      {
+        "source_id": "scope_205",
+        "detail": "Pune scope closed."
+      },
+      {
+        "source_id": "ab-test_112",
+        "detail": "Comparison record demonstrating performance of ad_172 over ad_85."
+      }
+    ],
+    "rationale": "The USD 120 budget is allocated entirely to scope_204 using ad_172, leaving 0 unallocated. Secondary limit checks for first order delivery failure rates are met at 8.85% against the 10% limit. The account team's single creative edit is fully validated by ab-test_112."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

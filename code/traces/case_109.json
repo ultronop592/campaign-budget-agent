@@ -1,0 +1,135 @@
+{
+  "case_id": "case_109",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_109",
+    "closed_scopes": [
+      "scope_367"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_366"
+      },
+      "allocation_usd": 67
+    }
+  ],
+  "unallocated_budget_usd": 68,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_366"
+      },
+      "spend_usd": 271.52,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_366"
+      },
+      "spend_usd": 322.44,
+      "qualifying_outcomes": 44,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "ad_copy",
+        "proposed_change": "Revise ad copy to clearly emphasize scheduled post preview and checklist steps rather than only calendar opening.",
+        "reference": "ad_61"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_58",
+          "ad_61"
+        ],
+        "varied": [
+          "copy and callout structure"
+        ],
+        "held_fixed": [
+          "scope_366",
+          "platform",
+          "channel"
+        ],
+        "decision_rule": "Fund the variant that achieves confirmed qualifying cross-posts at lowest cost per outcome while maintaining publication failure rate <= 12%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_366",
+        "detail": "Eligible US Eastern scope on publishing_checklist."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Ad variant ad_61 produced 44 qualifying outcomes at $7.33 cost per outcome with a 10.11% publication failure rate."
+      },
+      {
+        "source_id": "ad-limit_79",
+        "detail": "Approved spend ceiling of $67.0 for ad_61 in scope_366."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Ad variant ad_58 had 0 qualifying outcomes and unavailable cost per outcome."
+      }
+    ],
+    "rationale": "Ad variant ad_61 is allocated $67, which is the maximum permitted by ad-limit_79 in scope_366. It met the secondary failure rate threshold (10.11% <= 12%) with 44 outcomes, whereas ad_58 recorded zero confirmed outcomes. Because of the spend ceiling and lack of other eligible delivery lines, $68 remains unallocated, and a follow-up test for ad_58 is proposed per account notes."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

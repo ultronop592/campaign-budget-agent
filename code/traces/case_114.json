@@ -1,0 +1,104 @@
+{
+  "case_id": "case_114",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_114",
+    "closed_scopes": [],
+    "min_outcomes": 10,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_372"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_372"
+      },
+      "spend_usd": 114.08,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_372"
+      },
+      "spend_usd": 114.08,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_372",
+        "detail": "scope_372 in Atlanta has a max spend limit of $160.0."
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "ad_81 achieved 21 qualifying outcomes at a confirmed cost per outcome of $5.43 with a 7.89% substitution rate."
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "ad_82 achieved 12 qualifying outcomes at a cost per outcome of $9.51 and a 7.53% substitution rate."
+      }
+    ],
+    "rationale": "Yes, we can commit the full $160 today to ad_81 in scope_372. Both ad_81 and ad_82 meet the 10 confirmed outcome threshold (21 and 12, respectively) and comply with the <=10% substitution rate limit (7.89% and 7.53%), with ad_81 being the more cost-effective option at $5.43 per outcome. This leaves $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

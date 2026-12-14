@@ -1,0 +1,112 @@
+{
+  "case_id": "case_101",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_101",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_1113"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_1113"
+      },
+      "spend_usd": 709.17,
+      "qualifying_outcomes": 161,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_1113"
+      },
+      "spend_usd": 709.17,
+      "qualifying_outcomes": 161,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "visual element",
+        "proposed_change": "Carry over the single served cocoa-topped cup and Da Hong Pao with Cap presentation for the refresh.",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1113",
+        "detail": "Los Angeles pickup placement allocated with USD 135."
+      },
+      {
+        "source_id": "ad-limit_653",
+        "detail": "Pickup availability note restricting display to Da Hong Pao with Cap and a single served cocoa-topped cup."
+      },
+      {
+        "source_id": "case_101",
+        "detail": "Case parameters and budget guidelines."
+      }
+    ],
+    "rationale": "The USD 135 budget is fully allocated to scope_1113 using ad_101, leaving 0 unallocated. Secondary limits for paid pickup cancellation rates are successfully met at 5.17%, well below the 8% limit. Based on store ops notes, ad_102 provides the approved Da Hong Pao with Cap visual element to carry over."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

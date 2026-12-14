@@ -1,0 +1,106 @@
+{
+  "case_id": "case_111",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_111",
+    "closed_scopes": [
+      "scope_371"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_370"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_370"
+      },
+      "spend_usd": 440.05,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 13.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_370"
+      },
+      "spend_usd": 440.05,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_370",
+        "detail": "Scope scope_370 in the Northeast is eligible with a max spend of $130, whereas scope_371 is closed."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "ad_140 delivers a confirmed cost per outcome of $5.50 and meets the <=12% secondary failure rate limit at 10.0%."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "ad_139 failed the secondary metric check with a 13.0% workflow verification failure rate, exceeding the 12% ceiling."
+      }
+    ],
+    "rationale": "Ad ad_140 in scope_370 receives the full $130 budget allocation. While ad_139 had a lower cost per outcome ($4.19), it violated the secondary threshold with a 13.0% workflow verification failure rate against the 12% cap. Ad ad_140 satisfied all criteria with a 10.0% failure rate, leaving $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,132 @@
+{
+  "case_id": "case_126",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_126",
+    "closed_scopes": [
+      "scope_1121"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_199",
+      "scope": {
+        "scope_id": "scope_1120"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_198",
+      "scope": {
+        "scope_id": "scope_1120"
+      },
+      "spend_usd": 801.9,
+      "qualifying_outcomes": 39,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 20.56,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_199",
+      "scope": {
+        "scope_id": "scope_1120"
+      },
+      "spend_usd": 801.9,
+      "qualifying_outcomes": 53,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_198",
+        "element": "ad_copy",
+        "proposed_change": "Adopt the winning creative variant ad_199 which yielded 53 outcomes at a lower cost per outcome of $15.13 compared to ad_198's $20.56.",
+        "reference": "ab-test_126"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_126",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_198",
+          "ad_199"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm_02 using ad_199 achieved 53 qualifying outcomes at $15.13 per outcome, outperforming arm_01 using ad_198 which had 39 outcomes at $20.56 per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_126",
+        "detail": "A/B test comparison between ad_198 and ad_199 for Lovable campaign."
+      },
+      {
+        "source_id": "scope_1120",
+        "detail": "Northeast Facebook feed scope for first-time Lovable users."
+      }
+    ],
+    "rationale": "The completed A/B test clearly demonstrates that ad_199 outperforms ad_198 in both outcome volume and cost efficiency. Therefore, ad_199 is reserved for live deployment today while keeping the audience and placement fixed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
