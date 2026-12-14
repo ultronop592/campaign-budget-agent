@@ -1,0 +1,104 @@
+{
+  "case_id": "case_67",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_67",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_349"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_349"
+      },
+      "spend_usd": 958.08,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "net_value",
+        "value": 2401.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_349"
+      },
+      "spend_usd": 958.08,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "net_value",
+        "value": 3745.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_349",
+        "detail": "Eligible New York Instagram feed scope with $155 spending limit."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Variant generating $3,745.92 confirmed net value at 6.32% return rate."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Variant generating $2,401.92 confirmed net value at 5.74% return rate."
+      }
+    ],
+    "rationale": "Ad variant ad_124 delivers superior net value ($3,745.92 vs $2,401.92 for ad_123) while comfortably remaining under the 8% coastal collection return rate ceiling at 6.32%. The entire $155 budget is allocated to ad_124 in scope_349, leaving $0 unallocated. Accounting for paid, fulfilled orders and net returns resolves the discrepancy with gross orders placed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

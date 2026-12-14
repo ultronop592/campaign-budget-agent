@@ -1,0 +1,115 @@
+{
+  "case_id": "case_63",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_63",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_345"
+      },
+      "allocation_usd": 62
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_345"
+      },
+      "allocation_usd": 83
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_345"
+      },
+      "spend_usd": 414.16,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 48,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_345"
+      },
+      "spend_usd": 414.16,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 64,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_345",
+        "detail": "Eligible Dallas–Fort Worth Instagram feed scope with available allocation capacity."
+      },
+      {
+        "source_id": "ad-limit_709",
+        "detail": "Signed indivisible block quote of $62 for ad_29 in scope_345."
+      },
+      {
+        "source_id": "ad-limit_707",
+        "detail": "Signed indivisible block quote of $131 for ad_28 in scope_345."
+      },
+      {
+        "source_id": "case_63",
+        "detail": "Confirmed delivery metrics show ad_29 achieving 64 outcomes at 7.46% failure rate versus ad_28 with 48 outcomes at 7.69%."
+      }
+    ],
+    "rationale": "Both signed block options meet the secondary number transfer failure rate ceiling of 10% (ad_28 at 7.69% and ad_29 at 7.46%). Based on historical spend of $414.16, the $62 block for ad_29 projects to floor(62 / 414.16 * 64) = 9 completed households, while the $131 block for ad_28 projects to floor(131 / 414.16 * 48) = 15 households. Following the allocation plan under the $145 budget, $62 is allocated to ad_29 and $83 to ad_28 in scope_345 with $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

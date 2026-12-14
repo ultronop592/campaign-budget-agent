@@ -1,0 +1,125 @@
+{
+  "case_id": "case_642",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_642",
+    "closed_scopes": [
+      "scope_1463"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_1462"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_1462"
+      },
+      "spend_usd": 112.7,
+      "qualifying_outcomes": 14,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.99,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_191",
+      "scope": {
+        "scope_id": "scope_1462"
+      },
+      "spend_usd": 112.7,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.03,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": null
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_642",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language from English to Spanish"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "destination",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Spanish variant ad_191 achieved a lower cost per outcome of 4.03 USD compared to 8.05 USD for the English control."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1462",
+        "detail": "US Eastern eligible scope for Stripe test exercise."
+      },
+      {
+        "source_id": "ab-test_642",
+        "detail": "A/B test comparing English and Spanish ad variants for Stripe."
+      }
+    ],
+    "rationale": "Budget of USD 140 is fully allocated to ad_107 as specified in the case allocations, with zero unallocated funds. The Spanish variant demonstrates strong performance, and secondary routing checks are evaluated against the 2% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

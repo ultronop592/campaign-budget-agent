@@ -1,0 +1,108 @@
+{
+  "case_id": "case_629",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_629",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_1078"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "unallocated_budget_usd": 78,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_1077"
+      },
+      "spend_usd": 290.96,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_1078"
+      },
+      "spend_usd": 290.96,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.07,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1077",
+        "detail": "Greater London scope with max spend USD 120.0 and zero available spend due to ad-limit_484."
+      },
+      {
+        "source_id": "scope_1078",
+        "detail": "West Midlands scope with max spend USD 130.0 and ad-limit_486 backup capacity of USD 77."
+      },
+      {
+        "source_id": "ad-limit_484",
+        "detail": "Greater London availability is local and restricted to max spend USD 0.0."
+      },
+      {
+        "source_id": "ad-limit_486",
+        "detail": "West Midlands approved local backup capacity of 77.0 USD."
+      }
+    ],
+    "rationale": "Additional spend is constrained by local availability; Greater London has zero remaining capacity (ad-limit_484), while West Midlands allows an additional USD 77 for ad_76 (ad-limit_486). This leaves USD 78 unallocated from the USD 155 budget. Secondary dealer no-show rates for both scopes remain within the <=18% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

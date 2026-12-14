@@ -1,0 +1,129 @@
+{
+  "case_id": "case_632",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_632",
+    "closed_scopes": [
+      "scope_195"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_168",
+      "scope": {
+        "scope_id": "scope_194"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_168",
+      "scope": {
+        "scope_id": "scope_194"
+      },
+      "spend_usd": 461.32,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 17.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_194"
+      },
+      "spend_usd": 461.32,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.61,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 16.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_632",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "The single creative edit (adding an opening line) improved attended eligible test drives, lowering cost per outcome from 9.61 USD to 4.44 USD while maintaining the secondary no-show rate limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_632",
+        "detail": "Historical test isolating the opening line addition."
+      },
+      {
+        "source_id": "scope_194",
+        "detail": "Greater London scope allocated $155."
+      },
+      {
+        "source_id": "ad_168",
+        "detail": "Winning ad variant deployed for the rollout."
+      }
+    ],
+    "rationale": "Allocated the full $155 budget to ad_168 in Greater London (scope_194) with zero unallocated funds. The historical test ab-test_632 isolated the addition of an opening line to the ad copy, which successfully reduced the cost per outcome. Secondary metrics for dealer no-show rate met the <=18% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

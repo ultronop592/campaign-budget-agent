@@ -1,0 +1,152 @@
+{
+  "case_id": "case_627",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_627",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_203",
+      "scope": {
+        "scope_id": "scope_1377"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_202",
+      "scope": {
+        "scope_id": "scope_1377"
+      },
+      "spend_usd": 419.46,
+      "qualifying_outcomes": 47,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 8.2,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_203",
+      "scope": {
+        "scope_id": "scope_1377"
+      },
+      "spend_usd": 419.46,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 8.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_203",
+        "element": "Highlights section",
+        "proposed_change": "Ensure the generated draft with its Highlights section visible is retained in the output-verification slot.",
+        "reference": "ad-limit_838"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_627",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation"
+        ],
+        "held_fixed": [
+          "randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 02 (ad_203) achieved a lower cost per outcome ($6.55) compared to Arm 01 ($8.92) while maintaining verification failure rates within limits."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_203",
+          "ad_187"
+        ],
+        "varied": [
+          "prompt sequence or timing"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "decision_rule": "Adopt ad_203 as the rollout-ready creative and test whether earlier prompt exposure further lowers workflow verification failure rates."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_627",
+        "detail": "Completed A/B comparison data between ad_202 and ad_203."
+      },
+      {
+        "source_id": "ad-limit_838",
+        "detail": "Signed trafficking handoff and output-verification slot requirements."
+      },
+      {
+        "source_id": "scope_1377",
+        "detail": "Northeast scope allocation and spend limit."
+      }
+    ],
+    "rationale": "Allocated $130 to ad_203 in the US Northeast scope following the completed comparison showing superior cost-per-outcome ($6.55). The approved package uses the delivered ad and its associated asset, caption, and CTA with zero unallocated budget. Secondary workflow verification failure rates met the required limits."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

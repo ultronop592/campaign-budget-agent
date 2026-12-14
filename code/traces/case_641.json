@@ -1,0 +1,125 @@
+{
+  "case_id": "case_641",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_641",
+    "closed_scopes": [
+      "scope_1461"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_190",
+      "scope": {
+        "scope_id": "scope_1460"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_190",
+      "scope": {
+        "scope_id": "scope_1460"
+      },
+      "spend_usd": 723.84,
+      "qualifying_outcomes": 224,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1460"
+      },
+      "spend_usd": 723.84,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_641",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language from English to Telugu",
+          "CTA from Shop Now to Learn More"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "destination",
+          "total arm spend"
+        ],
+        "finding": "Arm B with Telugu copy and 'Learn More' CTA achieved a lower cost per outcome of 3.23 USD compared to 6.46 USD for the English control."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1460",
+        "detail": "Eligible scope in Hyderabad for Flipkart app shoppers."
+      },
+      {
+        "source_id": "ab-test_641",
+        "detail": "A/B test comparing English control and Telugu variant with updated CTA."
+      }
+    ],
+    "rationale": "Allocation is fully directed to ad_190 with zero unallocated budget. Secondary first-order delivery failure rate limits were successfully met. The localized Telugu ad variant with the updated CTA outperformed the English version."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

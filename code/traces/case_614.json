@@ -1,0 +1,171 @@
+{
+  "case_id": "case_614",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_614",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "o",
+      "n",
+      "l",
+      "y",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "g",
+      "i",
+      "f",
+      "t",
+      " ",
+      "c",
+      "l",
+      "a",
+      "i",
+      "m",
+      "s",
+      " ",
+      "c",
+      "o",
+      "n",
+      "f",
+      "i",
+      "r",
+      "m",
+      "e",
+      "d",
+      " ",
+      "f",
+      "o",
+      "r",
+      " ",
+      "d",
+      "i",
+      "s",
+      "p",
+      "a",
+      "t",
+      "c",
+      "h",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1373"
+      },
+      "allocation_usd": 116
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_1373"
+      },
+      "allocation_usd": 19
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1373"
+      },
+      "spend_usd": 770.24,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_1373"
+      },
+      "spend_usd": 770.24,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "visual/content",
+        "proposed_change": "Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut, while excluding the animated-only card.",
+        "reference": "ad-limit_680"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1373",
+        "detail": "Greater London placement budget allocation and eligibility."
+      },
+      {
+        "source_id": "ad-limit_680",
+        "detail": "Talent window and physical signage requirements for ad_21 and ad_23."
+      }
+    ],
+    "rationale": "Allocated $135 to Greater London using ad_21 ($116) and ad_23 ($19) strictly within the signed ad limits and zero unallocated budget. Confirmed gift claims for dispatch met secondary limit thresholds. Creative recommendations highlight keeping the physical Postal Service sign and presenter's purple gift message board visible."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

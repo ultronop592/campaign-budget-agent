@@ -1,0 +1,278 @@
+{
+  "case_id": "case_618",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_618",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "o",
+      "n",
+      "e",
+      " ",
+      "p",
+      "a",
+      "i",
+      "d",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "f",
+      "u",
+      "l",
+      "f",
+      "i",
+      "l",
+      "l",
+      "e",
+      "d",
+      " ",
+      "F",
+      "o",
+      "l",
+      "d",
+      "8",
+      " ",
+      "s",
+      "w",
+      "i",
+      "t",
+      "c",
+      "h",
+      "e",
+      "r",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      " ",
+      "p",
+      "e",
+      "r",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "h",
+      "o",
+      "u",
+      "s",
+      "e",
+      "h",
+      "o",
+      "l",
+      "d",
+      " ",
+      "i",
+      "f",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      " ",
+      "i",
+      "s",
+      " ",
+      "k",
+      "e",
+      "p",
+      "t",
+      " ",
+      "t",
+      "h",
+      "r",
+      "o",
+      "u",
+      "g",
+      "h",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "e",
+      "t",
+      "u",
+      "r",
+      "n",
+      " ",
+      "w",
+      "i",
+      "n",
+      "d",
+      "o",
+      "w",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_1447"
+      },
+      "allocation_usd": 95
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_1448"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_1447"
+      },
+      "spend_usd": 1671.74,
+      "qualifying_outcomes": 308,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_45",
+      "scope": {
+        "scope_id": "scope_1447"
+      },
+      "spend_usd": 1671.74,
+      "qualifying_outcomes": 420,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.98,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 15.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_1448"
+      },
+      "spend_usd": 1671.74,
+      "qualifying_outcomes": 210,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.96,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_41",
+          "ad_45"
+        ],
+        "varied": [
+          "creative workflow presentation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer"
+        ],
+        "decision_rule": "Test whether showing the exact workflow earlier changes qualified orders without violating the return rate limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1447",
+        "detail": "California scope allocation and eligibility."
+      },
+      {
+        "source_id": "scope_1448",
+        "detail": "Texas scope allocation and eligibility."
+      },
+      {
+        "source_id": "ad-limit_614",
+        "detail": "California spend clearance."
+      },
+      {
+        "source_id": "ad-limit_615",
+        "detail": "Texas spend clearance."
+      }
+    ],
+    "rationale": "Split the $160 budget across California ($95 for ad_41) and Texas ($65 for ad_42) according to current signed spend clearances with zero unallocated budget. The proposed creative test regarding workflow timing is awaiting approval and should not alter today's spend. Secondary return rate limits are met across approved markets."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

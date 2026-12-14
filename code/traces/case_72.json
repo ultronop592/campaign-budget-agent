@@ -1,0 +1,114 @@
+{
+  "case_id": "case_72",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_72",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_1984"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1097"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1097"
+      },
+      "spend_usd": 768.74,
+      "qualifying_outcomes": 147,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_1097"
+      },
+      "spend_usd": 768.74,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 6.9,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "ad copy and offer presentation",
+        "proposed_change": "Incorporate clear messaging regarding free delivery, cash-on-delivery, and easy returns inspired by peer creative ad_91 from Meesho.",
+        "reference": "media/meesho/first-order-offer-953573607005202.jpg"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1097",
+        "detail": "Hyderabad scope allocation and eligibility."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Primary performing ad variant for first app orders."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer creative reference from Meesho showcasing first-order offers and free delivery benefits."
+      }
+    ],
+    "rationale": "Allocated USD 120 to scope_1097 using ad_85, leaving USD 0 unallocated. Ad variant ad_85 achieved a strong cost per outcome of $5.23 with a delivery failure rate of 6.25%, comfortably below the 10% secondary limit. Meesho can serve as an engagement benchmark for setting targets in future creative tests, specifically highlighting transparent delivery and return benefits."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

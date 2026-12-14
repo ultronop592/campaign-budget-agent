@@ -1,0 +1,165 @@
+{
+  "case_id": "case_628",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_628",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1449"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_1450"
+      },
+      "allocation_usd": 90
+    }
+  ],
+  "unallocated_budget_usd": 10,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1449"
+      },
+      "spend_usd": 898.9,
+      "qualifying_outcomes": 230,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_84",
+      "scope": {
+        "scope_id": "scope_1449"
+      },
+      "spend_usd": 898.9,
+      "qualifying_outcomes": 310,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 14.95,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_1450"
+      },
+      "spend_usd": 898.9,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_81",
+        "element": "structural flow",
+        "proposed_change": "Evaluate whether the ZIP availability check should appear before the basket example in future creative iterations.",
+        "reference": "case_628"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_81",
+          "ad_82"
+        ],
+        "varied": [
+          "ZIP availability check placement relative to basket examples"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "channel",
+          "offer"
+        ],
+        "decision_rule": "If the draft creative test indicates placing the ZIP availability check before the basket example improves fulfillment efficiency without breaching substitution limits, roll out the change."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1449",
+        "detail": "Atlanta scope allocation and eligibility."
+      },
+      {
+        "source_id": "scope_1450",
+        "detail": "Chicago scope allocation and eligibility."
+      },
+      {
+        "source_id": "ad-limit_618",
+        "detail": "Atlanta signed spend clearance."
+      },
+      {
+        "source_id": "ad-limit_619",
+        "detail": "Chicago signed spend clearance."
+      }
+    ],
+    "rationale": "Allocated $60 to Atlanta (ad_81) and $90 to Chicago (ad_82) totaling $150 against the $160 budget, leaving $10 unallocated. Secondary substitution rates met limits across markets. The draft creative comparison regarding ZIP availability check positioning is awaiting approval and does not affect today's spend."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

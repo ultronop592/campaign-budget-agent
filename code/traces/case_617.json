@@ -1,0 +1,199 @@
+{
+  "case_id": "case_617",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_617",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "A",
+      "n",
+      " ",
+      "A",
+      "i",
+      "r",
+      " ",
+      "M",
+      "o",
+      "n",
+      "a",
+      "r",
+      "c",
+      "h",
+      " ",
+      "I",
+      "V",
+      " ",
+      "o",
+      "r",
+      "d",
+      "e",
+      "r",
+      " ",
+      "c",
+      "o",
+      "u",
+      "n",
+      "t",
+      "s",
+      " ",
+      "o",
+      "n",
+      "c",
+      "e",
+      " ",
+      "i",
+      "t",
+      " ",
+      "i",
+      "s",
+      " ",
+      "p",
+      "a",
+      "i",
+      "d",
+      " ",
+      "f",
+      "o",
+      "r",
+      ",",
+      " ",
+      "f",
+      "u",
+      "l",
+      "f",
+      "i",
+      "l",
+      "l",
+      "e",
+      "d",
+      ",",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "k",
+      "e",
+      "p",
+      "t",
+      " ",
+      "t",
+      "h",
+      "r",
+      "o",
+      "u",
+      "g",
+      "h",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "e",
+      "t",
+      "u",
+      "r",
+      "n",
+      " ",
+      "w",
+      "i",
+      "n",
+      "d",
+      "o",
+      "w",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1066"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1066"
+      },
+      "spend_usd": 642.24,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.96,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_1067"
+      },
+      "spend_usd": 642.24,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.95,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.64,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1066",
+        "detail": "California scope with allocation of USD 125."
+      },
+      {
+        "source_id": "ad-limit_470",
+        "detail": "Max spend USD 125 for ad_92 in California."
+      }
+    ],
+    "rationale": "Allocated USD 125 to scope_1066 using ad_92, complying with the ad-limit_470 cap. Ad_92 yielded a low cost per retained order of $3.96 with a 7.41% return rate, satisfying the secondary limit of <=10%. The budget is fully allocated with zero remaining."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

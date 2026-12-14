@@ -1,0 +1,92 @@
+{
+  "case_id": "case_626",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_626",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": true,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 160,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_649"
+      },
+      "spend_usd": 589.6,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "net_value",
+        "value": -709.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_649"
+      },
+      "spend_usd": 589.6,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "net_value",
+        "value": -749.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.23,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_649",
+        "detail": "Atlanta region scope with max spend USD 160.0."
+      },
+      {
+        "source_id": "case_626",
+        "detail": "Campaign 18 case details for Atlanta grocery team."
+      }
+    ],
+    "rationale": "Both full placement reservations yield negative net values (-709.6 USD for ad_81 and -749.6 USD for ad_82). Per the instructions, since neither offers positive net value, the budget of USD 160 is left completely unallocated. Historical substitution rates for both options comply with the <=10% secondary limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

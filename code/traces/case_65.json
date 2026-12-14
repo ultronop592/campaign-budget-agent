@@ -1,0 +1,104 @@
+{
+  "case_id": "case_65",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_65",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_347"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_347"
+      },
+      "spend_usd": 300.72,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_347"
+      },
+      "spend_usd": 300.72,
+      "qualifying_outcomes": 51,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.3,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_347",
+        "detail": "Eligible US Eastern Fanout composer setup prompt scope with $135 maximum spend."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Top-performing creative variant delivering $4.36 cost per outcome and 9.38% two-channel failure rate."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Alternative creative variant delivering $5.90 cost per outcome and 9.30% two-channel failure rate."
+      }
+    ],
+    "rationale": "Ad variant ad_58 outperforms ad_61 on cost per outcome ($4.36 vs $5.90) while safely satisfying the 12% two-channel publication failure rate threshold at 9.38%. The full $135 budget is allocated to ad_58 in scope_347 with $0 remaining unallocated. This directly addresses the discrepancy between scheduled announcements and confirmed live cross-posts."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

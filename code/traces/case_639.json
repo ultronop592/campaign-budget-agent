@@ -1,0 +1,126 @@
+{
+  "case_id": "case_639",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_639",
+    "closed_scopes": [
+      "scope_1456",
+      "scope_1457"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_188",
+      "scope": {
+        "scope_id": "scope_1455"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_188",
+      "scope": {
+        "scope_id": "scope_1455"
+      },
+      "spend_usd": 115.62,
+      "qualifying_outcomes": 27,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1455"
+      },
+      "spend_usd": 115.62,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_639",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language from English to Marathi"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "destination",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B with Marathi copy achieved a lower cost per outcome of 4.28 USD compared to 7.23 USD for the control, while both met the invalid campaign code rate limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1455",
+        "detail": "Eligible scope for Nashik with max spend 150.0 USD."
+      },
+      {
+        "source_id": "ab-test_639",
+        "detail": "A/B test comparing English vs Marathi ad copy for Amul in Nashik."
+      }
+    ],
+    "rationale": "The allocation fully commits the USD 150 budget to ad_188 on scope_1455 following successful test results. The unallocated budget is USD 0. Secondary limit checks for invalid campaign code rates successfully passed below the 10% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

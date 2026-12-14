@@ -1,0 +1,104 @@
+{
+  "case_id": "case_622",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_622",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_1070"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_1070"
+      },
+      "spend_usd": 1642.35,
+      "qualifying_outcomes": 315,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_1071"
+      },
+      "spend_usd": 1642.35,
+      "qualifying_outcomes": 225,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1070",
+        "detail": "Scope 1070 in Colorado with max spend USD 130.0"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Ad variant ad_97 achieved 315 qualifying outcomes at $5.21 cost per outcome"
+      },
+      {
+        "source_id": "ad-limit_476",
+        "detail": "Updated operations approval limits ad_97 to USD 130.0 max spend locally"
+      }
+    ],
+    "rationale": "Additional spend of $130 is allocated to ad_97 on scope_1070, leaving $0 unallocated. Scope_1071 is not funded due to local availability constraints and the max spend limit on scope_1070. The secondary seven-day uninstall rate of 6.12% meets the 10% requirement."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
