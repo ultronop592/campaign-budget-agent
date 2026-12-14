@@ -1,0 +1,126 @@
+{
+  "case_id": "case_427",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_427",
+    "closed_scopes": [
+      "scope_245"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_185",
+      "scope": {
+        "scope_id": "scope_244"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_244"
+      },
+      "spend_usd": 212.49,
+      "qualifying_outcomes": 36,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_185",
+      "scope": {
+        "scope_id": "scope_244"
+      },
+      "spend_usd": 212.49,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_427",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_185) improved first verified agent-change reviews, dropping cost per outcome from $5.90 to $2.72."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_427",
+        "detail": "A/B test comparing control ad_135 and creative edit ad_185."
+      },
+      {
+        "source_id": "ad_185",
+        "detail": "Creative variant ad_185 achieved a cost per outcome of 2.72 USD."
+      }
+    ],
+    "rationale": "Creative edit ad_185 successfully improved outcomes for verified agent-change reviews while keeping the first exercise test failure rate below the 12% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

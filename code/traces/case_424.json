@@ -1,0 +1,126 @@
+{
+  "case_id": "case_424",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_424",
+    "closed_scopes": [
+      "scope_166"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_157",
+      "scope": {
+        "scope_id": "scope_165"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_157",
+      "scope": {
+        "scope_id": "scope_165"
+      },
+      "spend_usd": 544.24,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.07,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_165"
+      },
+      "spend_usd": 544.24,
+      "qualifying_outcomes": 52,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_424",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_157) significantly improved unique confirmed AI factory guide downloads with a cost per outcome of $5.04 compared to $10.47 for control."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_424",
+        "detail": "A/B test comparing control ad_46 and creative edit ad_157."
+      },
+      {
+        "source_id": "ad_157",
+        "detail": "Creative variant ad_157 achieved a cost per outcome of 5.04 USD."
+      }
+    ],
+    "rationale": "Creative edit ad_157 successfully improved downloads and met secondary delivery rate requirements, making it the version to fund and repeat."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,123 @@
+{
+  "case_id": "case_438",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_438",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_163",
+      "scope": {
+        "scope_id": "scope_179"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_163",
+      "scope": {
+        "scope_id": "scope_179"
+      },
+      "spend_usd": 597.9,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.81,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_179"
+      },
+      "spend_usd": 597.9,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 11.24,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_163",
+        "element": "ad copy and CTA",
+        "proposed_change": "Added an opening line to the existing ad copy. The CTA changed from “Schedule a test post” to “Learn More”.",
+        "reference": "ab-test_438"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_438",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy. The CTA changed from “Schedule a test post” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025-09-29."
+        ],
+        "finding": "Arm B (ad_163) improved qualifying outcomes to 156 with a lower cost per outcome of USD 3.83 while maintaining publication failure rates below the 12% limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_438",
+        "detail": "A/B test comparison for Fanout in US Eastern"
+      },
+      {
+        "source_id": "scope_179",
+        "detail": "US Eastern scope allocation"
+      }
+    ],
+    "rationale": "Allocated USD 135 to ad_163 in the US Eastern scope, leaving no unallocated budget. Secondary two-channel publication failure rates remained within the 12% limit at 10.81%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

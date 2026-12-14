@@ -1,0 +1,131 @@
+{
+  "case_id": "case_419",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_419",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_906"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_907"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 25,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_906"
+      },
+      "spend_usd": 224.19,
+      "qualifying_outcomes": 63,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.56,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_906"
+      },
+      "spend_usd": 224.19,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.98,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_907"
+      },
+      "spend_usd": 238.2,
+      "qualifying_outcomes": 36,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_01",
+        "detail": "Campaign ID campaign_01 for IKEA wall-anchoring kit."
+      },
+      {
+        "source_id": "scope_906",
+        "detail": "New York City scope approved with max spend limit."
+      }
+    ],
+    "rationale": "Allocations funded available room in approved markets where delivery-level results met the secondary limit of a 12% kit eligibility rejection rate."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,100 @@
+{
+  "case_id": "case_436",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_436",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_920"
+      },
+      "allocation_usd": 72
+    }
+  ],
+  "unallocated_budget_usd": 73,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_919"
+      },
+      "spend_usd": 1344.72,
+      "qualifying_outcomes": 234,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_920"
+      },
+      "spend_usd": 1344.72,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_920",
+        "detail": "Scope 920 is eligible for allocation."
+      },
+      {
+        "source_id": "ad-limit_343",
+        "detail": "Ad limit 343 provides approved local backup capacity."
+      }
+    ],
+    "rationale": "Allocated USD 72 to ad_68 on scope_920 using approved local backup capacity, leaving USD 73 unallocated. Scope_919 has zero remaining capacity due to local availability constraints. Secondary cancellation rates are within limits."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

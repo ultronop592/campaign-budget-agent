@@ -1,0 +1,160 @@
+{
+  "case_id": "case_414",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_414",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": 27.0,
+    "test_fee": 6.0,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_321"
+      },
+      "allocation_usd": 73
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_322"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "unallocated_budget_usd": 41,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_321"
+      },
+      "spend_usd": 92,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_321"
+      },
+      "spend_usd": 92,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 13.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_322"
+      },
+      "spend_usd": 92,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 8.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_93",
+        "element": "ad copy / CTA",
+        "proposed_change": "Incorporate earlier size cues to address the higher return rate while keeping the primary offer fixed.",
+        "reference": "case_414"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_92",
+          "ad_93"
+        ],
+        "varied": [
+          "creative size cue and CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "channel",
+          "offer"
+        ],
+        "decision_rule": "Test feasibility indicates estimated cost of $60 exceeds available test funds of $41; therefore, the test cannot proceed within the current budget constraints."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_321",
+        "detail": "California scope allocated $73.0 for ad_92."
+      },
+      {
+        "source_id": "scope_322",
+        "detail": "New York scope allocated $70.0 for ad_93."
+      },
+      {
+        "source_id": "case_414",
+        "detail": "Test feasibility shows estimated cost of $60 against available test funds of $41, failing budget fit."
+      }
+    ],
+    "rationale": "Allocated $73 to scope_321 and $70 to scope_322, leaving $41 unallocated. Secondary limits were checked, showing ad_92 meets the return rate limit while ad_93 exceeded it in California. The proposed follow-up test cannot be funded because the estimated cost of $60 exceeds the $41 available test budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

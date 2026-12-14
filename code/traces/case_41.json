@@ -1,0 +1,127 @@
+{
+  "case_id": "case_41",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_41",
+    "closed_scopes": [
+      "scope_141"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_147",
+      "scope": {
+        "scope_id": "scope_140"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_147",
+      "scope": {
+        "scope_id": "scope_140"
+      },
+      "spend_usd": 665.35,
+      "qualifying_outcomes": 175,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 6.86,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_140"
+      },
+      "spend_usd": 665.35,
+      "qualifying_outcomes": 77,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 7.27,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_147",
+        "element": "ad_copy",
+        "proposed_change": "Add an opening line (\"Find a participating Secret Santa poster to start your gift claim.\") to the existing ad copy.",
+        "reference": "ab-test_41"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_41",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Arm B (ad_147) achieved 175 qualifying outcomes at a cost per outcome of USD 3.80, compared to Arm A (ad_21) which achieved 77 outcomes at USD 8.64."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_41",
+        "detail": "Comparison between ad_21 and ad_147 showing improved performance from the added opening line."
+      },
+      {
+        "source_id": "ad_147",
+        "detail": "Winning ad variant incorporating the successful copy change."
+      }
+    ],
+    "rationale": "We can claim that adding an opening line (\"Find a participating Secret Santa poster to start your gift claim.\") to the ad copy significantly improved performance, dropping the cost per confirmed free-gift claim from USD 8.64 (ad_21) down to USD 3.80 (ad_147). This successful creative edit can be repeated across similar Facebook feed placements in Greater London where the campaign operates under scope_140. Secondary metric limits for rejected eligible area claim rates were successfully met by both variants."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

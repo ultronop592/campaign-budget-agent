@@ -1,0 +1,104 @@
+{
+  "case_id": "case_422",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_422",
+    "closed_scopes": [],
+    "min_outcomes": 9,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_547"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_547"
+      },
+      "spend_usd": 83.53,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_547"
+      },
+      "spend_usd": 83.53,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.59,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_01",
+        "detail": "Campaign ID for IKEA wall-anchoring kit."
+      },
+      {
+        "source_id": "scope_547",
+        "detail": "Eligible scope in New York City and Chicago."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Selected ad variant with superior primary cost per outcome of 4.18 USD."
+      }
+    ],
+    "rationale": "Committed the final $120 to ad_01 under scope_547, leaving $0 unallocated. Ad_01 outperformed ad_05 with a cost per outcome of $4.18 versus $7.59, while keeping the kit eligibility rejection rate within the secondary limit of <= 12%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

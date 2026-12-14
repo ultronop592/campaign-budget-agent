@@ -1,0 +1,100 @@
+{
+  "case_id": "case_434",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_434",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_918"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_916"
+      },
+      "spend_usd": 1107.47,
+      "qualifying_outcomes": 117,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_918"
+      },
+      "spend_usd": 1107.47,
+      "qualifying_outcomes": 195,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.63,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_918",
+        "detail": "Scope 918 is eligible with max spend USD 140.0."
+      },
+      {
+        "source_id": "delivery_1718",
+        "detail": "Delivery 1718 records performance for ad_64."
+      }
+    ],
+    "rationale": "Allocated USD 140 to ad_64 on scope_918, fully exhausting the case budget. Ad_64 shows superior efficiency with a lower cost per outcome compared to ad_63. Secondary eligibility rejection rates remain within acceptable limits."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

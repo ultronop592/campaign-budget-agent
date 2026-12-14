@@ -1,0 +1,142 @@
+{
+  "case_id": "case_441",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_441",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_921"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_922"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 25,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_921"
+      },
+      "spend_usd": 206.07,
+      "qualifying_outcomes": 39,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_921"
+      },
+      "spend_usd": 206.07,
+      "qualifying_outcomes": 57,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_922"
+      },
+      "spend_usd": 218.94,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 4.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "Ad copy and creative variant",
+        "proposed_change": "Fund variant ad_47 in Northeast up to USD 60 and West Coast up to USD 35 based on superior cost per download performance.",
+        "reference": "scope_921"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_921",
+        "detail": "Northeast allocation of USD 60 for ad_47"
+      },
+      {
+        "source_id": "scope_922",
+        "detail": "West Coast allocation of USD 35 for ad_47"
+      },
+      {
+        "source_id": "ad-limit_345",
+        "detail": "Placement approval for ad_47"
+      }
+    ],
+    "rationale": "Allocated USD 60 to ad_47 in the Northeast and USD 35 to ad_47 on the West Coast, leaving USD 25 unallocated from the total budget of USD 120. Secondary failed guide delivery rates for all evaluated variants remained below the 8 percent limit. Variant ad_47 outperformed ad_46 with a lower cost per outcome."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

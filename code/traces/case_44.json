@@ -1,0 +1,107 @@
+{
+  "case_id": "case_44",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_44",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_50": 22.0,
+      "ad_51": 25.0
+    },
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1380"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1380"
+      },
+      "spend_usd": 775.1,
+      "qualifying_outcomes": 200,
+      "primary": {
+        "name": "net_value",
+        "value": 3624.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1380"
+      },
+      "spend_usd": 775.1,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "net_value",
+        "value": 3224.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1380",
+        "detail": "Eligible scope in Northeast targeting gift shoppers browsing Calico Critters playsets on Instagram feed with max spend of $125.0."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Ad variant ad_50 achieved net_value of $3,624.90 with a late gift delivery rate of 4.29%, within the 8% limit."
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Ad variant ad_51 delivered net_value of $3,224.90 with a late gift delivery rate of 4.84%."
+      }
+    ],
+    "rationale": "Ad variant ad_50 is allocated the full $125 budget in scope_1380 because it delivers the highest net value of $3,624.90 compared to $3,224.90 for ad_51. Both variants satisfy the secondary threshold with late gift delivery rates of 4.29% and 4.84% respectively, well below the 8% ceiling. There is no unallocated budget remaining."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

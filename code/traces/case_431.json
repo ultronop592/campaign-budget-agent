@@ -1,0 +1,106 @@
+{
+  "case_id": "case_431",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_431",
+    "closed_scopes": [
+      "scope_551"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_550"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_550"
+      },
+      "spend_usd": 518.95,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "intended_audience_share_of_delivered_guides",
+        "value": 85.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 84,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_550"
+      },
+      "spend_usd": 518.95,
+      "qualifying_outcomes": 75,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "intended_audience_share_of_delivered_guides",
+        "value": 78.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 84,
+        "meets_limit": false
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_550",
+        "detail": "US audience scope allocation"
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Ad variant 24 metrics and compliance"
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "Ad variant 25 metrics"
+      }
+    ],
+    "rationale": "Ad_24 is reserved against the US audience audit because it clears the intended audience share secondary limit of 84% (at 85.71%), whereas ad_25 fails at 78.69%. The allocation fully utilizes the USD 140 budget for scope_550 with zero unallocated funds remaining."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

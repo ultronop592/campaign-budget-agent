@@ -1,0 +1,104 @@
+{
+  "case_id": "case_43",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_43",
+    "closed_scopes": [],
+    "min_outcomes": 9,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_333"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_333"
+      },
+      "spend_usd": 82.98,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_333"
+      },
+      "spend_usd": 82.98,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad_41",
+        "detail": "Ad variant ad_41 achieved 20 confirmed qualifying outcomes with a cost per outcome of $4.15 and a 7.14% return rate."
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Ad variant ad_42 achieved 11 confirmed qualifying outcomes with a cost per outcome of $7.54 and a 7.41% return rate."
+      },
+      {
+        "source_id": "scope_333",
+        "detail": "Scope scope_333 has an eligible max spend capacity of $160.0."
+      }
+    ],
+    "rationale": "Both ad_41 and ad_42 meet the condition of at least 9 confirmed outcomes and adhere to the secondary return rate limit of <= 10% (7.14% and 7.41%, respectively). Ad variant ad_41 is more cost-efficient at $4.15 per retained order compared to $7.54 for ad_42. Therefore, the full $160 budget is allocated to ad_41 in scope_333 with $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

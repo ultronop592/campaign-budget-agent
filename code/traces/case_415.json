@@ -1,0 +1,126 @@
+{
+  "case_id": "case_415",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_415",
+    "closed_scopes": [
+      "scope_186"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_166",
+      "scope": {
+        "scope_id": "scope_185"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_166",
+      "scope": {
+        "scope_id": "scope_185"
+      },
+      "spend_usd": 584.94,
+      "qualifying_outcomes": 138,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_185"
+      },
+      "spend_usd": 584.94,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.96,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 7.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_166",
+        "element": "ad_copy",
+        "proposed_change": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "reference": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_415",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Arm 2 (ad_166) achieved 138 outcomes at 4.24 USD per outcome with a 6.6% cancellation rate, compared to Arm 1 (ad_67) with 84 outcomes at 6.96 USD per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_185",
+        "detail": "Allocated USD 145 to Greater London scope."
+      },
+      {
+        "source_id": "ab-test_415",
+        "detail": "A/B test report for featured multipack orders."
+      }
+    ],
+    "rationale": "Allocated USD 145 to scope_185 using ad_166, leaving USD 0 unallocated. The secondary stock-related cancellation rate of 6.6% meets the <= 8% limit. The proposed creative edit can be applied in Greater London."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

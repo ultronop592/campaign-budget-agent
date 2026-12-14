@@ -1,0 +1,126 @@
+{
+  "case_id": "case_412",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_412",
+    "closed_scopes": [
+      "scope_136"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_146",
+      "scope": {
+        "scope_id": "scope_135"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_135"
+      },
+      "spend_usd": 880.16,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_146",
+      "scope": {
+        "scope_id": "scope_135"
+      },
+      "spend_usd": 880.16,
+      "qualifying_outcomes": 192,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_146",
+        "element": "ad_copy",
+        "proposed_change": "Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "reference": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_412",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm 2 (ad_146) produced 192 outcomes at USD 4.58 per outcome with an 8.89%uninstall rate, outperforming Arm 1 (ad_13) which had 104 outcomes at USD 8.46 per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_135",
+        "detail": "Allocated USD 130 to Seattle placement."
+      },
+      {
+        "source_id": "ab-test_412",
+        "detail": "Comparison between ad_13 and ad_146 in Seattle."
+      }
+    ],
+    "rationale": "Allocated USD 130 to scope_135 using ad_146, leaving USD 0 unallocated. The secondary seven-day uninstall rate of 8.89% satisfies the <= 10% limit. The new opening can be credited and promoted based on the performance lift."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
