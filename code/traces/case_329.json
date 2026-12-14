@@ -1,0 +1,106 @@
+{
+  "case_id": "case_329",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_329",
+    "closed_scopes": [
+      "scope_495"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_493"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_493"
+      },
+      "spend_usd": 335.76,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_494"
+      },
+      "spend_usd": 335.76,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_493",
+        "detail": "Eligible scope for Parbhani with max spend 150.0 USD."
+      },
+      {
+        "source_id": "scope_495",
+        "detail": "Closed scope for nonparticipating parlour catchment."
+      },
+      {
+        "source_id": "campaign_16",
+        "detail": "Campaign ID for Amul parlour visits."
+      }
+    ],
+    "rationale": "Allocated the full 150 USD to scope_493 using ad_72, leaving 0 USD unallocated. Scope_495 remains closed and unfunded. The secondary invalid campaign code rate is 8.0%, which is well within the 10% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

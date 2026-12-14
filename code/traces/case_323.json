@@ -1,0 +1,110 @@
+{
+  "case_id": "case_323",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_323",
+    "closed_scopes": [
+      "scope_491"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_490"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_490"
+      },
+      "spend_usd": 111.83,
+      "qualifying_outcomes": 27,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.3,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_490"
+      },
+      "spend_usd": 111.83,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_01",
+        "element": "media",
+        "proposed_change": "Feature an older woman in a red cardigan with a drill and playing child near a white dresser to maintain strong context on safety and wall anchoring.",
+        "reference": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_01",
+        "detail": "Campaign ID campaign_01 for free wall-anchoring kits."
+      },
+      {
+        "source_id": "scope_490",
+        "detail": "Scope 490 in New York City with max spend USD 120.0."
+      }
+    ],
+    "rationale": "The remaining $120 budget is allocated entirely to scope_490 for ad_01, which delivered the best cost per unique, eligible, confirmed kit request ($4.14) and successfully met the kit eligibility rejection rate limit of <=12% at 9.3%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

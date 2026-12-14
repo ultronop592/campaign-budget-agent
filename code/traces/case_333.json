@@ -1,0 +1,144 @@
+{
+  "case_id": "case_333",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_333",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_71": 135.0,
+      "ad_72": 135.0
+    },
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1413"
+      },
+      "allocation_usd": 85
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1414"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1413"
+      },
+      "spend_usd": 677.65,
+      "qualifying_outcomes": 130,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1414"
+      },
+      "spend_usd": 677.65,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_72",
+        "element": "ad_copy",
+        "proposed_change": "State the correct parlour name first to test if it reduces location errors.",
+        "reference": null
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_72",
+          "ad_71"
+        ],
+        "varied": [
+          "parlour name and location focus"
+        ],
+        "held_fixed": [
+          "channel",
+          "objective",
+          "brand"
+        ],
+        "decision_rule": "Select the variant with the lower invalid campaign code rate and lower cost per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1413",
+        "detail": "Parbhani scope allocation and delivery."
+      },
+      {
+        "source_id": "scope_1414",
+        "detail": "Nashik scope allocation and delivery."
+      },
+      {
+        "source_id": "ad-limit_550",
+        "detail": "Spend clearance for ad_72."
+      },
+      {
+        "source_id": "ad-limit_551",
+        "detail": "Spend clearance for ad_71."
+      }
+    ],
+    "rationale": "The client has $150 total budget available to allocate across the active scopes. Secondary metrics for invalid campaign code rates are successfully met below the 10% limit for both variants. The proposed test investigates whether showing the correct parlour name first reduces location errors."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

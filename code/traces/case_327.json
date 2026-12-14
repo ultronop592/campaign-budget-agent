@@ -1,0 +1,104 @@
+{
+  "case_id": "case_327",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_327",
+    "closed_scopes": [],
+    "min_outcomes": 11,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_492"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 60,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_492"
+      },
+      "spend_usd": 82.23,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_492"
+      },
+      "spend_usd": 82.23,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 8.22,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_492",
+        "detail": "Eligible scope for Hyderabad with max spend 120.0 USD."
+      },
+      {
+        "source_id": "ad-limit_104",
+        "detail": "Current approved ceiling of 60.0 USD for ad_86 on scope_492."
+      },
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign ID for Flipkart app order campaign."
+      }
+    ],
+    "rationale": "Committed 60 USD to ad_86 under scope_492, constrained by the ad spend limit ad-limit_104 of 60.0 USD. This leaves an unallocated budget of 60 USD out of the requested 120 USD. Secondary metric first_order_delivery_failure_rate is met at 8.22% against a limit of 10%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

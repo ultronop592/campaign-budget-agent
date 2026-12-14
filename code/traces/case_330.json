@@ -1,0 +1,134 @@
+{
+  "case_id": "case_330",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_330",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_848"
+      },
+      "allocation_usd": 67
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_849"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 33,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_848"
+      },
+      "spend_usd": 905.5,
+      "qualifying_outcomes": 140,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_848"
+      },
+      "spend_usd": 905.5,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_849"
+      },
+      "spend_usd": 962.1,
+      "qualifying_outcomes": 50,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 19.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_848",
+        "detail": "Greater London scope with max spend 67.0 USD."
+      },
+      {
+        "source_id": "scope_849",
+        "detail": "West Midlands scope with max spend 35.0 USD."
+      },
+      {
+        "source_id": "ad-limit_278",
+        "detail": "Placement approval for ad_21 on scope_848."
+      }
+    ],
+    "rationale": "Allocated 67 USD to ad_21 on scope_848 and 35 USD to ad_23 on scope_849, totaling 102 USD of the 135 USD budget. This leaves 33 USD unallocated. Secondary metrics for rejected eligible area claim rates are met for both scopes."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

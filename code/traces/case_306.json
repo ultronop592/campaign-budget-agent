@@ -1,0 +1,106 @@
+{
+  "case_id": "case_306",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_306",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2172"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1232"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1232"
+      },
+      "spend_usd": 1292.2,
+      "qualifying_outcomes": 266,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1232"
+      },
+      "spend_usd": 1292.2,
+      "qualifying_outcomes": 210,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1232",
+        "detail": "Designated area A scope with USD 140 budget allocation."
+      },
+      {
+        "source_id": "delivery_2172",
+        "detail": "Reference delivery extract used for review."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Allocated ad variant for DraftKings app install."
+      }
+    ],
+    "rationale": "For case_306, the USD 140 budget is allocated to scope_1232 using ad_63. Using delivery_2172 as a reference, the primary metric confirms a cost per outcome of USD 4.86, and the secondary install eligibility rejection rate is 2.56%, comfortably below the 5% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

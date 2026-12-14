@@ -1,0 +1,133 @@
+{
+  "case_id": "case_316",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_316",
+    "closed_scopes": [
+      "scope_842"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_843"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_840"
+      },
+      "spend_usd": 269.55,
+      "qualifying_outcomes": 115,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_841"
+      },
+      "spend_usd": 269.55,
+      "qualifying_outcomes": 75,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.59,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_843"
+      },
+      "spend_usd": 269.55,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_05",
+        "detail": "Campaign ID for Postman platform engineering guide downloads."
+      },
+      {
+        "source_id": "scope_843",
+        "detail": "Eligible scope in Canada receiving USD 140 allocation."
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "Ad variant allocated with a cost per outcome of USD 2.57 and a 5.0% failed delivery rate."
+      },
+      {
+        "source_id": "scope_841",
+        "detail": "US scope alternative decision metric comparison."
+      }
+    ],
+    "rationale": "Allocated the remaining USD 140 budget to scope_843 using ad_25, achieving an efficient cost per outcome of USD 2.57 while keeping the failed guide delivery rate at 5.0%, well below the 8% limit. The budget is fully utilized with zero unallocated funds. The breakdown by geographic scope and audience variant highlights differing efficiencies across regions."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

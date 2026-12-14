@@ -1,0 +1,109 @@
+{
+  "case_id": "case_325",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_325",
+    "closed_scopes": [
+      "scope_1237",
+      "scope_1239"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2180"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1238"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1238"
+      },
+      "spend_usd": 291.36,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 4.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1238"
+      },
+      "spend_usd": 291.36,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1238",
+        "detail": "Northeast scope allocated $120."
+      },
+      {
+        "source_id": "delivery_2180",
+        "detail": "Reference delivery extract used for benchmark review."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Selected creative variant for DGX guide downloads."
+      }
+    ],
+    "rationale": "The $120 budget is allocated to scope_1238 using ad_46, achieving a confirmed cost per outcome of $4.86 with a failed guide delivery rate of 4.08%, satisfying the <=8% secondary limit. Scopes 1237 and 1239 are closed. Delivery_2180 is referenced for benchmark review, and unallocated budget is $0."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

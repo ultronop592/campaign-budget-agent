@@ -1,0 +1,112 @@
+{
+  "case_id": "case_331",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_331",
+    "closed_scopes": [
+      "scope_1244"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2187"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1243"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1243"
+      },
+      "spend_usd": 778.61,
+      "qualifying_outcomes": 147,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_1243"
+      },
+      "spend_usd": 778.61,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 6.9,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate clear messaging on first order offers and easy returns inspired by peer brand Meesho.",
+        "reference": "media/meesho/first-order-offer-953573607005202.jpg"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign ID campaign_19 for Flipkart first-order app conversions."
+      },
+      {
+        "source_id": "scope_1243",
+        "detail": "Hyderabad scope with max spend USD 120.0."
+      }
+    ],
+    "rationale": "The remaining $120 budget is allocated to scope_1243 using ad_85, which met the delivery failure rate limit of <=10% at 6.25% and delivered a strong cost per outcome of $5.30."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

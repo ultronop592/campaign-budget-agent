@@ -1,0 +1,106 @@
+{
+  "case_id": "case_326",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_326",
+    "closed_scopes": [
+      "scope_1241"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1240"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1240"
+      },
+      "spend_usd": 216.54,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_1240"
+      },
+      "spend_usd": 216.54,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 8.2,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1240",
+        "detail": "Eligible scope for US Eastern region with max spend 135.0 USD."
+      },
+      {
+        "source_id": "scope_1241",
+        "detail": "Closed scope for US Pacific region with 0 eligibility."
+      },
+      {
+        "source_id": "campaign_13",
+        "detail": "Campaign ID for Fanout cross-post scheduling campaign."
+      }
+    ],
+    "rationale": "Allocated the full budget of 135 USD to scope_1240 using ad_58, leaving 0 USD unallocated. The secondary limit for two_channel_publication_failure_rate is <= 12%, and ad_58 meets this requirement at 9.68%. No additional funds were allocated to closed scope_1241."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,133 @@
+{
+  "case_id": "case_318",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_318",
+    "closed_scopes": [
+      "scope_157"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_154",
+      "scope": {
+        "scope_id": "scope_156"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_154",
+      "scope": {
+        "scope_id": "scope_156"
+      },
+      "spend_usd": 574.98,
+      "qualifying_outcomes": 150,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 6.9,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_37",
+      "scope": {
+        "scope_id": "scope_156"
+      },
+      "spend_usd": 574.98,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 7.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_154",
+        "element": "ad copy opening line",
+        "proposed_change": "Retain the added opening line 'Check whether your Android model qualifies before starting an estimate.' which drove the performance improvement.",
+        "reference": "ab-test_318"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_318",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B with the added opening line achieved a superior cost per outcome of 3.83 USD versus 8.71 USD for the control, while successfully maintaining the invalid estimate rate below 8%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_318",
+        "detail": "A/B test showing the impact of the creative edit on trade-in estimate completions."
+      },
+      {
+        "source_id": "scope_156",
+        "detail": "California scope allocation of $155"
+      }
+    ],
+    "rationale": "The single creative edit tested in ab-test_318 successfully reduced the cost per completed trade-in estimate from 8.71 USD to 3.83 USD in California. This improvement can be claimed and repeated in similar upgrade and trade-in campaigns as secondary limits are fully satisfied."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

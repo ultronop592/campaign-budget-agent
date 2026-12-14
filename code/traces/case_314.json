@@ -1,0 +1,113 @@
+{
+  "case_id": "case_314",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_314",
+    "closed_scopes": [
+      "scope_1234",
+      "scope_1236"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2176"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_1235"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_1235"
+      },
+      "spend_usd": 290.04,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.53,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_1235"
+      },
+      "spend_usd": 290.04,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 9.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_30",
+        "detail": "Campaign ID and scope review for GitHub Copilot app workflow completions."
+      },
+      {
+        "source_id": "scope_1235",
+        "detail": "Eligible scope for USD 130 spend allocation."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Primary ad variant allocated with confirmed primary cost per outcome of 4.53 USD and 10.53 percent secondary failure rate."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Alternative ad variant comparison metric showing USD 6.04 cost per outcome."
+      }
+    ],
+    "rationale": "The campaign successfully allocated the USD 130 budget to ad variant ad_139 within scope_1235, achieving a cost per outcome of USD 4.53 which met the secondary workflow verification failure rate limit of 12%. There is zero unallocated budget remaining. No further tests or creative recommendations were requested for this case."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

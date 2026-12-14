@@ -1,0 +1,133 @@
+{
+  "case_id": "case_317",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_317",
+    "closed_scopes": [
+      "scope_149"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_151",
+      "scope": {
+        "scope_id": "scope_148"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_151",
+      "scope": {
+        "scope_id": "scope_148"
+      },
+      "spend_usd": 475.56,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_148"
+      },
+      "spend_usd": 475.56,
+      "qualifying_outcomes": 52,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_151",
+        "element": "ad copy opening line",
+        "proposed_change": "Retain the added opening line 'Check all four devices before you start switching your household.' which improved performance.",
+        "reference": "ab-test_317"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_317",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B with the added opening line achieved a lower cost per outcome of 4.4 USD compared to 9.15 USD for the control while meeting the secondary limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_317",
+        "detail": "Comparison between ad_28 and ad_151 showing performance improvement from the creative edit."
+      },
+      {
+        "source_id": "scope_148",
+        "detail": "Dallas-Fort Worth scope allocation of $145"
+      }
+    ],
+    "rationale": "The account team correctly credits the single creative edit in ab-test_317 for improving households with four active lines, lowering cost per outcome from 9.15 USD to 4.4 USD while keeping the transfer failure rate below the 10% limit. We can claim this improved performance in Dallas-Fort Worth and repeat the edit across similar household switch campaigns."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

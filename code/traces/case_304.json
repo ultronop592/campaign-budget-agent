@@ -1,0 +1,105 @@
+{
+  "case_id": "case_304",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_304",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1227"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1227"
+      },
+      "spend_usd": 395.22,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "net_value",
+        "value": 3132.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1227"
+      },
+      "spend_usd": 395.22,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "net_value",
+        "value": 3132.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1227",
+        "detail": "New York scope is eligible with a max spend of USD 155.0."
+      },
+      {
+        "source_id": "campaign_26",
+        "detail": "Total budget is USD 690 with a testing allowance up to USD 340."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Ad_123 confirmed net value of 3132.78 USD with a return rate of 5.0 percent."
+      }
+    ],
+    "rationale": "Allocated USD 155 to scope_1227 for ad_123, leaving USD 0 unallocated. Secondary coastal collection return rates for both ad variants meet the <= 8 percent limit. Net contribution values are confirmed positive for the campaign."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

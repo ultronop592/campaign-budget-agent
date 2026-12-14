@@ -1,0 +1,142 @@
+{
+  "case_id": "case_328",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_328",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_1409"
+      },
+      "allocation_usd": 90
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_1410"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_1409"
+      },
+      "spend_usd": 751.77,
+      "qualifying_outcomes": 198,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_121",
+      "scope": {
+        "scope_id": "scope_1409"
+      },
+      "spend_usd": 751.77,
+      "qualifying_outcomes": 270,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 14.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_1410"
+      },
+      "spend_usd": 751.77,
+      "qualifying_outcomes": 135,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_121",
+        "element": "media",
+        "proposed_change": "Feature the two sisters traveling together to Salt Lake City while using JBL Soundgear Clips.",
+        "reference": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_25",
+        "detail": "Campaign ID campaign_25 for Soundgear Clips."
+      },
+      {
+        "source_id": "scope_1409",
+        "detail": "California scope with ad_117 allocated USD 90."
+      },
+      {
+        "source_id": "scope_1410",
+        "detail": "Florida scope with ad_118 allocated USD 60."
+      }
+    ],
+    "rationale": "The $150 budget is split into $90 for California (ad_117) and $60 for Florida (ad_118) respecting signed spend clearances. The proposed test is awaiting approval and does not affect today's spend allocations."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

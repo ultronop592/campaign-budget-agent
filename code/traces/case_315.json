@@ -1,0 +1,108 @@
+{
+  "case_id": "case_315",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_315",
+    "closed_scopes": [],
+    "min_outcomes": 9,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_487"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_487"
+      },
+      "spend_usd": 85.12,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_487"
+      },
+      "spend_usd": 85.12,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "campaign_25",
+        "detail": "Campaign ID for JBL Soundgear Clips orders."
+      },
+      {
+        "source_id": "scope_487",
+        "detail": "Eligible California scope receiving the final USD 150 budget allocation."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Proven ad variant with 20 outcomes and USD 4.26 cost per outcome."
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Comparison ad variant with 11 outcomes and USD 7.74 cost per outcome."
+      }
+    ],
+    "rationale": "Committed the final USD 150 budget to scope_487 using ad_117, which satisfied the requirement of at least 9 confirmed outcomes by generating 20 qualifying orders at USD 4.26 per outcome. The secondary return rate of 7.14% successfully met the 10% limit. All funds are fully allocated with zero remainder."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

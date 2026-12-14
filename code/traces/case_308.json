@@ -1,0 +1,111 @@
+{
+  "case_id": "case_308",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_308",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_482"
+      },
+      "allocation_usd": 55
+    },
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_482"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_482"
+      },
+      "spend_usd": 617.33,
+      "qualifying_outcomes": 70,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 70,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_482"
+      },
+      "spend_usd": 617.33,
+      "qualifying_outcomes": 98,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 98,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.04,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_482",
+        "detail": "Texas scope is eligible with max spend of 120.0"
+      },
+      {
+        "source_id": "ad-limit_736",
+        "detail": "Signed indivisible booking for ad_132 at $55"
+      },
+      {
+        "source_id": "ad-limit_734",
+        "detail": "Signed indivisible booking for ad_131 at $112"
+      }
+    ],
+    "rationale": "Allocated $55 to ad_132 and $65 to ad_131 within the $120 budget for Texas, respecting the indivisible block pricing and meeting the secondary failure rate limit under 10%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
