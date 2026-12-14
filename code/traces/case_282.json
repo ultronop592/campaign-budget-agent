@@ -1,0 +1,92 @@
+{
+  "case_id": "case_282",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_282",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 150,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_471"
+      },
+      "spend_usd": 904.12,
+      "qualifying_outcomes": 196,
+      "primary": {
+        "name": "net_value",
+        "value": -1031.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.63,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_471"
+      },
+      "spend_usd": 904.12,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "net_value",
+        "value": -1004.22,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_282",
+        "detail": "Case 282 leaves the budget unallocated at 150 USD."
+      },
+      {
+        "source_id": "scope_471",
+        "detail": "Mumbai scope_471 is eligible with max spend 150 USD."
+      }
+    ],
+    "rationale": "Leave the 150 USD budget unallocated as both ad variants (ad_33 and ad_34) produce negative net values. Secondary return rates are compliant under the 10% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

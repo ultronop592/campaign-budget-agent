@@ -1,0 +1,148 @@
+{
+  "case_id": "case_297",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_297",
+    "closed_scopes": [
+      "scope_833"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_831"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_831"
+      },
+      "spend_usd": 1494.22,
+      "qualifying_outcomes": 238,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.21,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_831"
+      },
+      "spend_usd": 1494.22,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_832"
+      },
+      "spend_usd": 1494.22,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 6.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_832"
+      },
+      "spend_usd": 1494.22,
+      "qualifying_outcomes": 294,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_831",
+        "detail": "Eligible scope in Northeast with max spend USD 160.0"
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Ad variant allocated USD 160 with 6.28 cost per outcome and 8.21% substitution rate"
+      }
+    ],
+    "rationale": "Allocated USD 160 to ad_127 in scope_831 as it delivers the most efficient qualified delivery for retained orders containing a featured Creme Bar with a cost of USD 6.28 per outcome while meeting the secondary limit of <=10% substitution rate. Unallocated budget is USD 0. No secondary limit violations occurred."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

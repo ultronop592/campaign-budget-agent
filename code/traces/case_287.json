@@ -1,0 +1,102 @@
+{
+  "case_id": "case_287",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_287",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2151"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1216"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1216"
+      },
+      "spend_usd": 331.12,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1217"
+      },
+      "spend_usd": 331.12,
+      "qualifying_outcomes": 44,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.53,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1216",
+        "detail": "Eligible scope in Parbhani allocated USD 150."
+      },
+      {
+        "source_id": "delivery_2151",
+        "detail": "Reference delivery extract used for review."
+      }
+    ],
+    "rationale": "Allocated USD 150 to scope_1216 in Parbhani for receipt-verified eligible in-store purchases with zero unallocated budget remaining. Variant ad_72 met the secondary limit with an invalid campaign code rate of 7.5%. Delivery_2151 serves as the reference extract."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

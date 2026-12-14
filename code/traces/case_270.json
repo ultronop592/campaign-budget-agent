@@ -1,0 +1,148 @@
+{
+  "case_id": "case_270",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_270",
+    "closed_scopes": [
+      "scope_814"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_812"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_812"
+      },
+      "spend_usd": 936.88,
+      "qualifying_outcomes": 49,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 19.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_812"
+      },
+      "spend_usd": 936.88,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_813"
+      },
+      "spend_usd": 936.88,
+      "qualifying_outcomes": 133,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.58,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_813"
+      },
+      "spend_usd": 936.88,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 22.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_812",
+        "detail": "Allocate remaining spend to scope_812 ad variant ad_102."
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "Campaign 22 target budget and limits."
+      }
+    ],
+    "rationale": "Allocate the full USD 135 budget to ad_102 in scope_812, which achieved the most efficient qualified delivery with a cost per outcome of USD 8.92 while meeting the secondary cancellation rate limit of 5.08% <= 8%. There is no unallocated budget remaining. Secondary limits are satisfied and no further tests are required."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

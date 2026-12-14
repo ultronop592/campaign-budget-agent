@@ -1,0 +1,106 @@
+{
+  "case_id": "case_267",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_267",
+    "closed_scopes": [
+      "scope_1195"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1194"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1194"
+      },
+      "spend_usd": 174.39,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1194"
+      },
+      "spend_usd": 174.39,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "ad_copy",
+        "proposed_change": "Ensure the creative highlights the cost and capacity sizing guide message explicitly for engineering teams.",
+        "reference": "ad_46"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1194",
+        "detail": "Northeast Facebook feed scope with max spend USD 120.0."
+      }
+    ],
+    "rationale": "The full USD 120 budget is allocated to ad_46 in the Northeast scope. Ad_46 delivered 45 outcomes at a cost of USD 3.88 per outcome, with a failed guide delivery rate of 5.0% satisfying the <= 8% limit. Placement approval criteria are fully met."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,142 @@
+{
+  "case_id": "case_264",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_264",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_1400"
+      },
+      "allocation_usd": 80
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_1401"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_1400"
+      },
+      "spend_usd": 336.12,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 4.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_1401"
+      },
+      "spend_usd": 336.12,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_25",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate finance-specific examples to make the right guide easier to recognize",
+        "reference": "ad_25"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_24",
+          "ad_25"
+        ],
+        "varied": [
+          "ad_copy",
+          "creative_media"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "cta"
+        ],
+        "decision_rule": "Test whether finance-specific examples improve unique confirmed guide downloads within the shared budget cap of USD 140."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1400",
+        "detail": "Allocation of USD 80 for ad_24 under scope_1400."
+      },
+      {
+        "source_id": "scope_1401",
+        "detail": "Allocation of USD 60 for ad_25 under scope_1401."
+      },
+      {
+        "source_id": "ad-limit_526",
+        "detail": "Signed spend clearance limit for ad_24."
+      },
+      {
+        "source_id": "ad-limit_527",
+        "detail": "Signed spend clearance limit for ad_25."
+      }
+    ],
+    "rationale": "The current rollout allocates USD 80 to ad_24 and USD 60 to ad_25, summing to the remaining shared cap of USD 140. There is USD 0 unallocated budget remaining. Both ads meet the secondary limit requirement where the failed guide delivery rate is below or equal to 8 percent."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

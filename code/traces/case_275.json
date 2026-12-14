@@ -1,0 +1,110 @@
+{
+  "case_id": "case_275",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_275",
+    "closed_scopes": [
+      "scope_258"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_257"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 25,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_257"
+      },
+      "spend_usd": 120,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 33.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_257"
+      },
+      "spend_usd": 120,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 13.64,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "ad_copy",
+        "proposed_change": "Borrow elements from peer ad_78 regarding the government grant and clean messaging to encourage small-fleet owner-operators to book an electric test drive.",
+        "reference": "ad_78"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_257",
+        "detail": "Greater London scope allocated 130 USD."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Selected ad variant for Greater London achieving a cost per outcome of 6.32 USD."
+      }
+    ],
+    "rationale": "Allocated 130 USD to scope_257 using ad_76, leaving an unallocated budget of 25 USD from the total 155 USD case budget. Ad variant ad_76 met the dealer no-show rate limit of <=18 percent with 13.64 percent, outperforming ad_75 which failed the limit at 33.33 percent. Secondary limits are fully satisfied."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

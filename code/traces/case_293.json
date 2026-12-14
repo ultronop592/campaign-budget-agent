@@ -1,0 +1,138 @@
+{
+  "case_id": "case_293",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_293",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_291"
+      },
+      "allocation_usd": 62
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_292"
+      },
+      "allocation_usd": 58
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_291"
+      },
+      "spend_usd": 105,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 30,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 12.07,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_291"
+      },
+      "spend_usd": 105,
+      "qualifying_outcomes": 23,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 23,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_292"
+      },
+      "spend_usd": 105,
+      "qualifying_outcomes": 18,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 18,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_291",
+        "detail": "Seattle scope for Starbucks rollout."
+      },
+      {
+        "source_id": "scope_292",
+        "detail": "Boston scope for Starbucks rollout."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Seattle video booking option."
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "Boston text booking option."
+      }
+    ],
+    "rationale": "For case_293, USD 120 is fully allocated across Seattle (ad_13) and Boston (ad_12) based on the fixed booking options. The rollout respects current ad caps and secondary uninstall rate limits."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

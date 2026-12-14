@@ -1,0 +1,112 @@
+{
+  "case_id": "case_260",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_260",
+    "closed_scopes": [
+      "scope_458"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "Recommend a follow-up creative test for ad_46 only if the current cohort has a settled count of zero."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_457"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 60,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_457"
+      },
+      "spend_usd": 160.35,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_457"
+      },
+      "spend_usd": 190.41,
+      "qualifying_outcomes": 36,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "ad_copy",
+        "proposed_change": "Use the cost and capacity sizing guide messaging in the creative.",
+        "reference": "ad_47"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_457",
+        "detail": "Northeast scope with max spend USD 120.0."
+      },
+      {
+        "source_id": "ad-limit_98",
+        "detail": "Approved ceiling of USD 60.0 for ad_47."
+      }
+    ],
+    "rationale": "An allocation of USD 60 is committed to ad_47 in the Northeast scope, leaving USD 60 unallocated. Ad_46 showed a pending outcome count and since the current cohort does not have a settled count of zero, a follow-up creative test for ad_46 is not triggered per account rules. Secondary failure rates for both ads remain safely under the 8% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

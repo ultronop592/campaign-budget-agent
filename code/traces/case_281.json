@@ -1,0 +1,108 @@
+{
+  "case_id": "case_281",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_281",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_469"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_469"
+      },
+      "spend_usd": 440.28,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_469"
+      },
+      "spend_usd": 522.84,
+      "qualifying_outcomes": 44,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.47,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "ad_copy",
+        "proposed_change": "Since ad_135 has a settled qualifying outcome count of zero, recommend a follow-up creative test for ad_135 to revise the messaging and improve performance.",
+        "reference": "ad_135"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_469",
+        "detail": "Northeast scope for Cursor agent change reviews."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Active ad variant with confirmed outcomes and meeting failure rate limits."
+      }
+    ],
+    "rationale": "Allocated 62 USD to scope_469 using ad_136, leaving 63 USD unallocated from the 125 USD budget. Variant ad_135 recorded zero qualifying outcomes, satisfying the condition to recommend a follow-up creative test specifically for ad_135. Secondary test failure rates for the active variants remained within the <=12 percent limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

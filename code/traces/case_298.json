@@ -1,0 +1,100 @@
+{
+  "case_id": "case_298",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_298",
+    "closed_scopes": [],
+    "min_outcomes": 11,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_477"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "unallocated_budget_usd": 75,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_477"
+      },
+      "spend_usd": 115.66,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_477"
+      },
+      "spend_usd": 115.66,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_477",
+        "detail": "Eligible scope in Mumbai for campaign_07"
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Ad variant with confirmed outcome count of 13 and cost per outcome of 8.9 USD"
+      }
+    ],
+    "rationale": "Committed the last USD 75 to ad_34 in scope_477, reaching the total budget allocation of USD 150. ad_34 meets the requirement of at least 11 confirmed outcomes (13 outcomes) and satisfies the secondary return rate limit of <=10%. Unallocated budget is USD 75."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

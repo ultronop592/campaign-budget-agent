@@ -1,0 +1,98 @@
+{
+  "case_id": "case_291",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_291",
+    "closed_scopes": [
+      "scope_476"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 160,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_475"
+      },
+      "spend_usd": 1059.52,
+      "qualifying_outcomes": 308,
+      "primary": {
+        "name": "net_value",
+        "value": -1259.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_475"
+      },
+      "spend_usd": 1059.52,
+      "qualifying_outcomes": 242,
+      "primary": {
+        "name": "net_value",
+        "value": -1216.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_475",
+        "detail": "Eligible scope for Hershey's Northeast retail placement with USD 160 max spend."
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Ad variant tested within scope 475."
+      },
+      {
+        "source_id": "ad_128",
+        "detail": "Ad variant tested within scope 475."
+      }
+    ],
+    "rationale": "For case_291, neither alternative offers positive net value after accounting for historical outcomes, reservation price, and incentive costs. The budget of USD 160 is left unallocated. Secondary limits were checked and met."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

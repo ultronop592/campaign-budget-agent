@@ -1,0 +1,102 @@
+{
+  "case_id": "case_288",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_288",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2155"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_1220"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_1220"
+      },
+      "spend_usd": 566.5,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1220"
+      },
+      "spend_usd": 566.5,
+      "qualifying_outcomes": 85,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1220",
+        "detail": "Eligible scope in Dallas–Fort Worth allocated USD 145."
+      },
+      {
+        "source_id": "delivery_2155",
+        "detail": "Reference delivery extract used for review."
+      }
+    ],
+    "rationale": "Allocated USD 145 to scope_1220 for households with four active lines and completed ports, leaving zero unallocated budget. Variant ad_28 achieved a cost per outcome of $5.40 while satisfying the secondary limit. Delivery_2155 serves as the reference extract."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

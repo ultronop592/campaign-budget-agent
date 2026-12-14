@@ -1,0 +1,105 @@
+{
+  "case_id": "case_273",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_273",
+    "closed_scopes": [
+      "scope_1198",
+      "scope_1200"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2128"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1199"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1199"
+      },
+      "spend_usd": 2037.12,
+      "qualifying_outcomes": 288,
+      "primary": {
+        "name": "net_value",
+        "value": 5450.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1199"
+      },
+      "spend_usd": 2037.12,
+      "qualifying_outcomes": 224,
+      "primary": {
+        "name": "net_value",
+        "value": 3786.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1199",
+        "detail": "Allocate USD 125 to scope_1199."
+      },
+      {
+        "source_id": "delivery_2128",
+        "detail": "Reference delivery extract used for review."
+      }
+    ],
+    "rationale": "Allocate USD 125 to ad_50 in scope_1199, yielding a net value of USD 5,450.88 with a late gift delivery rate of 4.44% meeting the <= 8% secondary limit. Zero budget is left unallocated. The reference delivery report supports this high-performing playset campaign configuration."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

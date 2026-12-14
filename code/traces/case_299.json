@@ -1,0 +1,102 @@
+{
+  "case_id": "case_299",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_299",
+    "closed_scopes": [
+      "scope_479"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_478"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_478"
+      },
+      "spend_usd": 688.24,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 12.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_478"
+      },
+      "spend_usd": 688.24,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_478",
+        "detail": "Eligible scope in Northeast with max spend USD 125.0"
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Ad variant allocated USD 125 with cost per outcome of USD 4.47 and 12.0% test failure rate"
+      }
+    ],
+    "rationale": "Allocated USD 125 to ad_135 in scope_478 to optimize for first submitted reviews of passing agent changes, achieving a cost per outcome of USD 4.47 while keeping the test failure rate at the 12% limit. Unallocated budget is USD 0. Secondary limit checks passed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

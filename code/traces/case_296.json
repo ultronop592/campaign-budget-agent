@@ -1,0 +1,103 @@
+{
+  "case_id": "case_296",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_296",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_123": 18.0,
+      "ad_124": 25.0
+    },
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1402"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1402"
+      },
+      "spend_usd": 1090.08,
+      "qualifying_outcomes": 240,
+      "primary": {
+        "name": "net_value",
+        "value": 3229.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.13,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1402"
+      },
+      "spend_usd": 1090.08,
+      "qualifying_outcomes": 192,
+      "primary": {
+        "name": "net_value",
+        "value": 3709.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1402",
+        "detail": "New York audio shoppers scope for Bose Coastal Collection."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Selected ad variant leading the product rollout."
+      }
+    ],
+    "rationale": "For case_296, the USD 155 block is allocated to ad_124, maximizing net value contribution based on the signed contribution rate of $25 per qualifying unit while keeping returns within the 8% service limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,127 @@
+{
+  "case_id": "case_294",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_294",
+    "closed_scopes": [
+      "scope_151"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_152",
+      "scope": {
+        "scope_id": "scope_150"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_152",
+      "scope": {
+        "scope_id": "scope_150"
+      },
+      "spend_usd": 621.54,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.66,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_150"
+      },
+      "spend_usd": 621.54,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.97,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_152",
+        "element": "ad_copy and cta",
+        "proposed_change": "Repeat the successful opening caption line and update the CTA from 'Shop Now' to 'Learn More' as tested in arm_02.",
+        "reference": "ad_152"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_294",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy.",
+          "The CTA changed from “Shop Now” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend."
+        ],
+        "finding": "Arm B (ad_152) significantly improved performance, yielding 162 qualifying outcomes at a cost per outcome of 3.84 USD compared to 78 outcomes at 7.97 USD for control ad_28."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_294",
+        "detail": "AT&T control vs. treatment comparison in Dallas–Fort Worth."
+      },
+      {
+        "source_id": "scope_150",
+        "detail": "Dallas–Fort Worth scope allocated 145 USD."
+      }
+    ],
+    "rationale": "Allocated 145 USD to scope_150 using ad_152, leaving 0 USD unallocated. The completed comparison ab-test_294 demonstrates that the creative edit in ad_152 successfully drove higher outcomes and lower cost per outcome while keeping the number transfer failure rate within the <=10 percent limit at 8.66 percent."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
