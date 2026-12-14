@@ -1,0 +1,117 @@
+{
+  "case_id": "case_477",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_477",
+    "closed_scopes": [
+      "scope_569"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_568"
+      },
+      "allocation_usd": 57
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_568"
+      },
+      "allocation_usd": 73
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_568"
+      },
+      "spend_usd": 1183.49,
+      "qualifying_outcomes": 187,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 187,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_568"
+      },
+      "spend_usd": 1183.49,
+      "qualifying_outcomes": 253,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 253,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_568",
+        "detail": "Seattle scope for Starbucks campaign_03."
+      },
+      {
+        "source_id": "ad-limit_721",
+        "detail": "Signed indivisible booking for ad_13 totaling $57."
+      },
+      {
+        "source_id": "ad-limit_719",
+        "detail": "Signed indivisible booking for ad_12 totaling $116."
+      },
+      {
+        "source_id": "campaign_03",
+        "detail": "Campaign ID and constraints."
+      }
+    ],
+    "rationale": "Seattle is allocated USD 130 across ad_12 (USD 73) and ad_13 (USD 57) based on signed indivisible bookings and historical performance. Vancouver (scope_569) is closed. Both ads meet the seven-day uninstall rate ceiling of <=10% (ad_12 at 7.14%, ad_13 at 7.89%)."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

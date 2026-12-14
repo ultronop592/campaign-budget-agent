@@ -1,0 +1,126 @@
+{
+  "case_id": "case_474",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_474",
+    "closed_scopes": [
+      "scope_232"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_182",
+      "scope": {
+        "scope_id": "scope_231"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_231"
+      },
+      "spend_usd": 642.32,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "net_value",
+        "value": 3725.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_182",
+      "scope": {
+        "scope_id": "scope_231"
+      },
+      "spend_usd": 642.32,
+      "qualifying_outcomes": 176,
+      "primary": {
+        "name": "net_value",
+        "value": 6749.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 7.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_182",
+        "element": "ad copy opening line",
+        "proposed_change": "Added an opening line to the existing ad copy: 'Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal...'",
+        "reference": "ab-test_474"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_474",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Arm 2 (ad_182) delivered a higher net value of 6749.68 USD and a cost per outcome of 3.65 USD, with a return rate of 7.53% satisfying the <=8% limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_474",
+        "detail": "A/B test report comparing ad_123 and ad_182 in New York."
+      },
+      {
+        "source_id": "scope_231",
+        "detail": "New York scope allocation of USD 155."
+      }
+    ],
+    "rationale": "The USD 155 budget was fully allocated to scope_231 using ad_182 with zero unallocated budget. The coastal collection return rate of 7.53% met the secondary limit of <=8%. The team can apply the proposed creative edit in New York before the next flight."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,158 @@
+{
+  "case_id": "case_479",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_479",
+    "closed_scopes": [
+      "scope_228"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_181",
+      "scope": {
+        "scope_id": "scope_227"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_227"
+      },
+      "spend_usd": 1109.88,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 9.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_181",
+      "scope": {
+        "scope_id": "scope_227"
+      },
+      "spend_usd": 1109.88,
+      "qualifying_outcomes": 189,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 8.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_181",
+        "element": "ad copy",
+        "proposed_change": "Added an opening line to the existing ad copy. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” The button reads “Shop now”.",
+        "reference": "ab-test_479"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_479",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy",
+          "delivery_ids",
+          "ad_ids",
+          "outcomes",
+          "cost_per_outcome_usd",
+          "secondary_pct",
+          "secondary_counts",
+          "report_ids"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 2 with ad_181 achieved 189 qualifying outcomes at a cost of $5.87 per outcome compared to 108 outcomes at $10.28 for Arm 1, while both met the secondary return rate limit of <= 10%."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy"
+        ],
+        "held_fixed": [
+          "scope_227",
+          "platform",
+          "channel",
+          "audience"
+        ],
+        "decision_rule": "Apply the proposed creative edit if it maintains a cost per retained order below the baseline while keeping the return rate under the 10% limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_479",
+        "detail": "A/B report comparing ad_117 and ad_181 in California under scope_227."
+      },
+      {
+        "source_id": "scope_227",
+        "detail": "California scope with max spend of USD 150.0."
+      }
+    ],
+    "rationale": "The team allocated $150 to ad_181 in California (scope_227) with 0 unallocated budget remaining. The secondary limit of <=10% return rate was satisfied by both ad variants (9.32% for ad_117 and 8.74% for ad_181). The creative edit introduced in ad_181 successfully lowered the cost per retained Soundgear Clips order to $5.87, justifying its application before the next flight."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

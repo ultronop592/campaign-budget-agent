@@ -1,0 +1,136 @@
+{
+  "case_id": "case_505",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_505",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "Count paid, fulfilled Soundgear Clips orders that customers keep through the return window."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_975"
+      },
+      "allocation_usd": 75
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_976"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 40,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_975"
+      },
+      "spend_usd": 587.07,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.59,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_975"
+      },
+      "spend_usd": 587.07,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_976"
+      },
+      "spend_usd": 623.7,
+      "qualifying_outcomes": 81,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.28,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_975",
+        "detail": "Scope 975 max spend is $75.0 with $75 allocated to ad_117."
+      },
+      {
+        "source_id": "scope_976",
+        "detail": "Scope 976 max spend is $35.0 with $35 allocated to ad_118."
+      },
+      {
+        "source_id": "ad-limit_397",
+        "detail": "Ad limit 397 sets max spend to $75.0 for ad_117 in scope_975."
+      }
+    ],
+    "rationale": "Allocations fund ad_117 with $75 in scope_975 and ad_118 with $35 in scope_976, totaling $110 out of the $150 budget, leaving $40 unallocated due to strict scope spending limits. Secondary limits for return rates are respected across all funded variants (< 10%)."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

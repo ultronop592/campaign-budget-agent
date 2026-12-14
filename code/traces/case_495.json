@@ -1,0 +1,145 @@
+{
+  "case_id": "case_495",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_495",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_131": 120.0,
+      "ad_132": 120.0
+    },
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1433"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_1434"
+      },
+      "allocation_usd": 50
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1433"
+      },
+      "spend_usd": 546,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_1434"
+      },
+      "spend_usd": 546,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 6.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_184",
+        "element": "ad_copy",
+        "proposed_change": "Test if the draft-to-publish step should appear before the high-level benefit.",
+        "reference": "media/linkedin/designed-to-work-1117316390974202.jpg"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_131",
+          "ad_184"
+        ],
+        "varied": [
+          "ad_copy order of draft-to-publish step versus high-level benefit"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "media asset"
+        ],
+        "decision_rule": "Adopt the variant that yields a lower cost per verified first campaign published while keeping the first sandbox publish failure rate at or below 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad_131",
+        "detail": "Allocated $70 for ad_131 under scope_1433."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Allocated $50 for ad_132 under scope_1434."
+      },
+      {
+        "source_id": "ad-limit_590",
+        "detail": "Max spend clearance of $70.0 for ad_131."
+      },
+      {
+        "source_id": "ad-limit_591",
+        "detail": "Max spend clearance of $50.0 for ad_132."
+      }
+    ],
+    "rationale": "The client has $120 left, which is fully allocated with $70 going to ad_131 (scope_1433) and $50 going to ad_132 (scope_1434), leaving $0 unallocated. Both ads successfully met the secondary limit with failure rates under 10%. To address the draft creative question regarding whether the draft-to-publish step should appear before the high-level benefit, a comparison is proposed between ad_131 and ad_184."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

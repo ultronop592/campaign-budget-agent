@@ -1,0 +1,100 @@
+{
+  "case_id": "case_492",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_492",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_967"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "unallocated_budget_usd": 78,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_966"
+      },
+      "spend_usd": 943.32,
+      "qualifying_outcomes": 276,
+      "primary": {
+        "name": "net_value",
+        "value": 10648.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_967"
+      },
+      "spend_usd": 943.32,
+      "qualifying_outcomes": 204,
+      "primary": {
+        "name": "net_value",
+        "value": 7624.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_966",
+        "detail": "New York scope for Bose Coastal Collection."
+      },
+      {
+        "source_id": "scope_967",
+        "detail": "Massachusetts scope for Bose Coastal Collection."
+      }
+    ],
+    "rationale": "For case_492, scope_966 has an approved max spend of $0.0 due to stock limits, while scope_967 has an allocation of $77 for ad_124. This leaves $78 unallocated out of the $155 budget while maintaining return rates within the 8% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

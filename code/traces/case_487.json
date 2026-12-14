@@ -1,0 +1,100 @@
+{
+  "case_id": "case_487",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_487",
+    "closed_scopes": [],
+    "min_outcomes": 9,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_576"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 60,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_576"
+      },
+      "spend_usd": 89.35,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_576"
+      },
+      "spend_usd": 89.35,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_576",
+        "detail": "Scope for NYC/Chicago dresser owners requesting wall-anchoring kits on Facebook feed."
+      },
+      {
+        "source_id": "ad-limit_114",
+        "detail": "Current approved ceiling for delivery line ad_05 is USD 60.0."
+      }
+    ],
+    "rationale": "For case_487, ad_05 has a confirmed cost per outcome of $8.12 and meets the secondary limit of 9.88% kit eligibility rejection rate against a limit of 12%. The current allocation of $60 to ad_05 leaves $60 unallocated out of the $120 budget. Since the limit for ad_05 caps further spend at $60.0, the remaining budget cannot be assigned to this line."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

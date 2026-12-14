@@ -1,0 +1,134 @@
+{
+  "case_id": "case_501",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_501",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "Count one eligible first app open following a new install attributed to the ad."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_164",
+      "scope": {
+        "scope_id": "scope_181"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_164",
+      "scope": {
+        "scope_id": "scope_181"
+      },
+      "spend_usd": 516.84,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 3.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_181"
+      },
+      "spend_usd": 516.84,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.63,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 3.66,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_164",
+        "element": "ad_copy",
+        "proposed_change": "Added an opening line to the existing ad copy (\"Eligible adults can open the fantasy app to see the Battle Royale format.\") compared to control ad_63.",
+        "reference": "ab-test_501"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_501",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_164) achieved 162 outcomes at a cost per outcome of USD 3.19 and a secondary install eligibility rejection rate of 3.74%, while Arm A (ad_63) achieved 78 outcomes at USD 6.63 with a 3.66% rejection rate."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_501",
+        "detail": "A/B test comparing control ad_63 and ad_164 with added copy."
+      },
+      {
+        "source_id": "scope_181",
+        "detail": "Scope 181 allocated USD 140 with max spend and confirmed eligible status."
+      }
+    ],
+    "rationale": "The campaign allocated USD 140 to scope_181 with zero unallocated budget remaining. Based on the A/B test ab-test_501, adding an opening line to the ad copy in ad_164 successfully improved performance, doubling outcomes and reducing the cost per eligible first app open compared to control ad_63 while keeping the secondary install eligibility rejection rate below the 5% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

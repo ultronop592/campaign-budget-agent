@@ -1,0 +1,134 @@
+{
+  "case_id": "case_503",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_503",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "Credit one review per eligible developer once the assigned change passes the tests and they submit the review."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_186",
+      "scope": {
+        "scope_id": "scope_246"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_246"
+      },
+      "spend_usd": 324.68,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_186",
+      "scope": {
+        "scope_id": "scope_246"
+      },
+      "spend_usd": 324.68,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 11.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_186",
+        "element": "ad_copy and cta",
+        "proposed_change": "Add the opening line 'Run the starter tests before submitting your first agent-change review.' and change the CTA to 'Learn More'.",
+        "reference": "ab-test_503"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_503",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy.",
+          "The CTA changed from 'Open the starter exercise' to 'Learn More'."
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_186) achieved 104 outcomes at a cost per outcome of USD 3.12 with a secondary first exercise test failure rate of 11.46%, compared to Arm A (ad_135) which achieved 48 outcomes at USD 6.76 with a 10.68% failure rate, both meeting the secondary limit of <=12%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_503",
+        "detail": "Compared ad_135 and ad_186 in scope_246 showing outcome and secondary metric performance."
+      },
+      {
+        "source_id": "scope_246",
+        "detail": "US Northeast audience segment with max spend USD 125.0."
+      }
+    ],
+    "rationale": "Campaign 29 allocated USD 125 to scope_246 using ad_variant ad_186, leaving USD 0 unallocated. The A/B test ab-test_503 demonstrated that the creative edits in ad_186 successfully improved outcome efficiency while keeping the first exercise test failure rate within the secondary limit of 12%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

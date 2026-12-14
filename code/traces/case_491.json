@@ -1,0 +1,99 @@
+{
+  "case_id": "case_491",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_491",
+    "closed_scopes": [
+      "scope_963",
+      "scope_965"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_964"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_964"
+      },
+      "spend_usd": 648.76,
+      "qualifying_outcomes": 91,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_964"
+      },
+      "spend_usd": 648.76,
+      "qualifying_outcomes": 182,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.56,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_964",
+        "detail": "Texas scope for LinkedIn sandbox campaign publish with eligible status."
+      }
+    ],
+    "rationale": "For case_491, scope_963 and scope_965 are closed, leaving scope_964 active with ad_132 achieving a primary cost per outcome of $3.56 and a publish failure rate of 7.14%. The entire $120 budget is allocated to ad_132, leaving $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

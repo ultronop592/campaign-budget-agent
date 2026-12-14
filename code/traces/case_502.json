@@ -1,0 +1,104 @@
+{
+  "case_id": "case_502",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_502",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2294"
+    ],
+    "other_conditions": [
+      "Count each eligible wall-anchoring kit request once, after fulfillment confirms it."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_1321"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_1321"
+      },
+      "spend_usd": 341.72,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_1321"
+      },
+      "spend_usd": 341.72,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.23,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2294",
+        "detail": "Delivery 2294 referenced as benchmark extract."
+      },
+      {
+        "source_id": "scope_1321",
+        "detail": "Scope 1321 max spend is $120.0 with $120 allocated to ad_01."
+      }
+    ],
+    "rationale": "The budget of $120 is fully allocated to ad_01 in scope_1321 with $0 unallocated. Secondary metrics confirm a kit eligibility rejection rate of 9.09%, which meets the <= 12% limit. Delivery_2294 serves as the reference extract for benchmarking."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

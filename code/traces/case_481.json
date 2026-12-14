@@ -1,0 +1,106 @@
+{
+  "case_id": "case_481",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_481",
+    "closed_scopes": [
+      "scope_573"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_572"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_572"
+      },
+      "spend_usd": 283.2,
+      "qualifying_outcomes": 76,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 2.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_572"
+      },
+      "spend_usd": 283.2,
+      "qualifying_outcomes": 56,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.06,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_572",
+        "detail": "US Eastern scope for Stripe campaign_23."
+      },
+      {
+        "source_id": "scope_573",
+        "detail": "US Pacific scope which is closed."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign specifications and limits."
+      }
+    ],
+    "rationale": "The USD 140 budget is allocated to ad_107 in the US Eastern scope (scope_572). Scope_573 is closed. Ad_107 achieves a cost per outcome of 3.73 USD with a live-mode misrouting rate of 2.0%, satisfying the secondary limit of <=2%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

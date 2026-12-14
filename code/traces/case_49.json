@@ -1,0 +1,111 @@
+{
+  "case_id": "case_49",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_49",
+    "closed_scopes": [
+      "scope_667",
+      "scope_669"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_666"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_666"
+      },
+      "spend_usd": 382.88,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.98,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.59,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_668"
+      },
+      "spend_usd": 382.88,
+      "qualifying_outcomes": 44,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 6.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_666",
+        "detail": "Eligible scope for Parbhani parlour visitors on Facebook feed with $150.0 max spend."
+      },
+      {
+        "source_id": "scope_668",
+        "detail": "Eligible scope for Nashik parlour visitors on Facebook feed with $150.0 max spend."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Ad variant ad_72 in scope_666 achieved cost per outcome of $5.98 and invalid campaign code rate of 7.59%."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Ad variant ad_71 in scope_668 achieved cost per outcome of $8.70 and invalid campaign code rate of 6.76%."
+      }
+    ],
+    "rationale": "The regional breakdown highlights that Parbhani (scope_666) is substantially more efficient than Nashik (scope_668), achieving a $5.98 cost per outcome for ad_72 versus $8.70 for ad_71. Both ad_72 (7.59%) and ad_71 (6.76%) meet the <= 10% invalid campaign code rate limit. The full $150 budget is allocated to ad_72 in scope_666, leaving zero unallocated budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

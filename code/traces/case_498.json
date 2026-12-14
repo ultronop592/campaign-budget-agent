@@ -1,0 +1,108 @@
+{
+  "case_id": "case_498",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_498",
+    "closed_scopes": [],
+    "min_outcomes": 11,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_583"
+      },
+      "allocation_usd": 72
+    }
+  ],
+  "unallocated_budget_usd": 73,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_583"
+      },
+      "spend_usd": 111.76,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_583"
+      },
+      "spend_usd": 111.76,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_583",
+        "detail": "Greater London scope eligible for Red Bull multipack delivery."
+      },
+      {
+        "source_id": "ad-limit_115",
+        "detail": "Approved spending ceiling of 72 USD for ad_68."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Alternative ad variant with pending outcome count."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Proven ad variant with 13 confirmed outcomes meeting the minimum requirement."
+      }
+    ],
+    "rationale": "Allocated 72 USD to scope_583 for ad_68 based on its confirmed 13 outcomes, satisfying the requirement of at least 11 confirmed outcomes before funding unproven options. The remaining 73 USD of the 145 USD budget is unallocated today. Stock-related cancellation rates for the variants met the secondary limit of <=8% at 6.25% and 5.41%."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

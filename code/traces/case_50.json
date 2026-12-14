@@ -1,0 +1,231 @@
+{
+  "case_id": "case_50",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_50",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": "2026-01-31",
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "C",
+      "o",
+      "u",
+      "n",
+      "t",
+      " ",
+      "e",
+      "a",
+      "c",
+      "h",
+      " ",
+      "e",
+      "l",
+      "i",
+      "g",
+      "i",
+      "b",
+      "l",
+      "e",
+      " ",
+      "a",
+      "n",
+      "c",
+      "h",
+      "o",
+      "r",
+      "i",
+      "n",
+      "g",
+      "-",
+      "k",
+      "i",
+      "t",
+      " ",
+      "r",
+      "e",
+      "q",
+      "u",
+      "e",
+      "s",
+      "t",
+      " ",
+      "o",
+      "n",
+      "c",
+      "e",
+      " ",
+      "a",
+      "f",
+      "t",
+      "e",
+      "r",
+      " ",
+      "f",
+      "u",
+      "l",
+      "f",
+      "i",
+      "l",
+      "l",
+      "m",
+      "e",
+      "n",
+      "t",
+      " ",
+      "c",
+      "o",
+      "n",
+      "f",
+      "i",
+      "r",
+      "m",
+      "s",
+      " ",
+      "i",
+      "t",
+      "."
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_287"
+      },
+      "allocation_usd": 47
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_288"
+      },
+      "allocation_usd": 68
+    }
+  ],
+  "unallocated_budget_usd": 51,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_287"
+      },
+      "spend_usd": 91,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_287"
+      },
+      "spend_usd": 91,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 14.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_288"
+      },
+      "spend_usd": 91,
+      "qualifying_outcomes": 15,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 8.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_01",
+          "ad_143"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "channel",
+          "media_files"
+        ],
+        "decision_rule": "Test whether surfacing the model eligibility check reduces rejection rate and lowers cost per eligible confirmed kit request."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_10",
+        "detail": "Signed placement clearance caps ad_01 in scope_287 at $47.0 and details test slot costs and schedules."
+      },
+      {
+        "source_id": "scope_287",
+        "detail": "Eligible Facebook feed scope in New York City with max spend USD 99.0."
+      },
+      {
+        "source_id": "scope_288",
+        "detail": "Eligible Facebook feed scope in Chicago with max spend USD 68.0 allocated to ad_05."
+      }
+    ],
+    "rationale": "Following the question instructions, supported rollouts are reserved first: ad_01 in New York City (scope_287) is capped at $47 by ad-limit_10, while ad_05 in Chicago (scope_288) receives its full cap of $68. Both ads satisfy the secondary limit of kit_eligibility_rejection_rate <= 12% (8.33% and 8.89% respectively), leaving $51 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
