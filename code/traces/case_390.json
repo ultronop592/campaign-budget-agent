@@ -1,0 +1,100 @@
+{
+  "case_id": "case_390",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_390",
+    "closed_scopes": [],
+    "min_outcomes": 9,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_529"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "unallocated_budget_usd": 75,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_529"
+      },
+      "spend_usd": 82.11,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_529"
+      },
+      "spend_usd": 82.11,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_529",
+        "detail": "California scope_529 has max spend USD 150."
+      },
+      {
+        "source_id": "campaign_25",
+        "detail": "Campaign 25 total budget is USD 570."
+      }
+    ],
+    "rationale": "We cannot commit the remaining $150 unallocated budget to unproven options because ad_117 is still pending confirmed outcomes and has not reached the required minimum of 9 confirmed outcomes. Ad_118 has received $82.11 in spend and successfully generated 11 qualifying outcomes with an eligible return rate of 8.0% (satisfying the <=10% limit). Thus, USD 75 remains unallocated until further criteria are met."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

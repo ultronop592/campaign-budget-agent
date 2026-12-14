@@ -1,0 +1,136 @@
+{
+  "case_id": "case_394",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_394",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_193",
+      "scope": {
+        "scope_id": "scope_896"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_192",
+      "scope": {
+        "scope_id": "scope_896"
+      },
+      "spend_usd": 593.44,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 21.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 5.13,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_193",
+      "scope": {
+        "scope_id": "scope_896"
+      },
+      "spend_usd": 593.44,
+      "qualifying_outcomes": 38,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.54,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_394",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Ad variant ad_193 achieved 38 qualifying outcomes at a cost per outcome of USD 15.62 and a seven-day uninstall rate of 6.54%, whereas ad_192 achieved 28 qualifying outcomes at a cost per outcome of USD 21.19 and a seven-day uninstall rate of 5.13%."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_193",
+          "ad_192"
+        ],
+        "varied": [
+          "Call to action and presentation package"
+        ],
+        "held_fixed": [
+          "Currently approved cue, audience, placement, offer, destination, and CTA"
+        ],
+        "decision_rule": "Run ad_193 in scope_896 since it met secondary limit criteria and delivered a lower cost per outcome than ad_192."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_394",
+        "detail": "Comparison between ad_193 and ad_192 detailing spend, outcomes, and secondary metrics."
+      },
+      {
+        "source_id": "scope_896",
+        "detail": "Eligible placement scope in Seattle for Instagram feed with a USD 130 max spend."
+      },
+      {
+        "source_id": "ad-limit_778",
+        "detail": "Signed trafficking handoff requiring visible pickup-time selector and approved package for ad_193."
+      }
+    ],
+    "rationale": "Ad variant ad_193 is allocated the full USD 130 budget for Seattle Instagram feed delivery under scope_896, achieving a lower cost per outcome of USD 15.62 compared to ad_192's USD 21.19 while successfully maintaining the secondary seven-day uninstall rate limit below 10%. Unallocated budget remains at USD 0. The comparison established performance differences between the two ad variants while holding the audience and placement fixed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

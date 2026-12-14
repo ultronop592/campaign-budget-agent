@@ -1,0 +1,145 @@
+{
+  "case_id": "case_401",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_401",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "ad_46",
+      "ad_47"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1423"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1424"
+      },
+      "allocation_usd": 50
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1423"
+      },
+      "spend_usd": 434.04,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 3.03,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1424"
+      },
+      "spend_usd": 434.04,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.03,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate explicit audience sizing details in the ad copy to address whether the sizing guide should show its audience more explicitly.",
+        "reference": "ad_46"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_46",
+          "ad_47"
+        ],
+        "varied": [
+          "ad_copy",
+          "media_files"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "audience"
+        ],
+        "decision_rule": "Select the variant with the lower cost per unique confirmed AI factory guide download while keeping the failed guide delivery rate at or below 8 percent."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1423",
+        "detail": "Northeast scope max spend of 120.0 USD."
+      },
+      {
+        "source_id": "scope_1424",
+        "detail": "West Coast scope max spend of 85.0 USD."
+      },
+      {
+        "source_id": "ad-limit_570",
+        "detail": "Ad limit 570 max spend of 70.0 USD for ad_46."
+      },
+      {
+        "source_id": "ad-limit_571",
+        "detail": "Ad limit 571 max spend of 50.0 USD for ad_47."
+      }
+    ],
+    "rationale": "The current rollout allocates $70 to ad_46 under scope_1423 and $50 to ad_47 under scope_1424, fully utilizing the $120 budget with $0 unallocated. Both variants successfully meet the secondary limit for failed guide delivery rate (<= 8%). A proposed comparison between ad_46 and ad_47 addresses the draft creative question regarding audience sizing visibility."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

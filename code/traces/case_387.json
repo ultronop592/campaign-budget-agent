@@ -1,0 +1,100 @@
+{
+  "case_id": "case_387",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_387",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_892"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_892"
+      },
+      "spend_usd": 694.16,
+      "qualifying_outcomes": 152,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.27,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_892"
+      },
+      "spend_usd": 694.16,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.89,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_892",
+        "detail": "Scope 892 is eligible and allocated USD 160."
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign 18 total budget is USD 640 with a testing allowance up to USD 320."
+      }
+    ],
+    "rationale": "The next spend is backed by Atlanta Facebook feed scope_892 using ad_81, which achieved 152 qualifying outcomes at a cost of 4.57 USD per outcome and a substitution rate of 7.27% (well under the 10% limit). The total campaign budget is USD 640 with USD 160 allocated here and no unallocated budget remaining. Secondary metrics and limits have been fully satisfied."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

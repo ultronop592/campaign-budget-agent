@@ -1,0 +1,165 @@
+{
+  "case_id": "case_404",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_404",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1427"
+      },
+      "allocation_usd": 87
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1428"
+      },
+      "allocation_usd": 58
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1427"
+      },
+      "spend_usd": 1137.92,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.77,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_70",
+      "scope": {
+        "scope_id": "scope_1427"
+      },
+      "spend_usd": 1137.92,
+      "qualifying_outcomes": 232,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 13.04,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1428"
+      },
+      "spend_usd": 1137.92,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.16,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 4.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_67",
+        "element": "video_segments",
+        "proposed_change": "Rearrange video timing to show retailer availability before the festive dance montage.",
+        "reference": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_67",
+          "ad_70"
+        ],
+        "varied": [
+          "ad_variant_id",
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "audience"
+        ],
+        "decision_rule": "Select the variant optimizing cost per outcome while maintaining a stock-related cancellation rate below 8 percent."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1427",
+        "detail": "Greater London scope with max spend 145.0 USD."
+      },
+      {
+        "source_id": "scope_1428",
+        "detail": "West Midlands scope with max spend 145.0 USD."
+      },
+      {
+        "source_id": "ad-limit_578",
+        "detail": "Ad limit 578 spend clearance of 87.0 USD for ad_67."
+      },
+      {
+        "source_id": "ad-limit_579",
+        "detail": "Ad limit 579 spend clearance of 83.0 USD for ad_68."
+      }
+    ],
+    "rationale": "The $145 budget is allocated as $87 to ad_67 in Greater London and $58 to ad_68 in the West Midlands, with $0 unallocated. Both allocations satisfy the secondary limit of <= 8% for stock-related cancellation rate. The proposed creative test addressing retailer availability timing is awaiting approval and does not affect today's spend."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

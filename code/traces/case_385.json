@@ -1,0 +1,104 @@
+{
+  "case_id": "case_385",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_385",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_891"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 65,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_890"
+      },
+      "spend_usd": 1435.56,
+      "qualifying_outcomes": 252,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_891"
+      },
+      "spend_usd": 1435.56,
+      "qualifying_outcomes": 180,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.98,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_890",
+        "detail": "Colorado scope with zero remaining capacity due to local availability limits"
+      },
+      {
+        "source_id": "scope_891",
+        "detail": "Texas scope with 65.0 approved backup capacity"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Allocated ad variant for Texas scope"
+      }
+    ],
+    "rationale": "An additional $65 can be utilized for fulfilled first app orders in Texas (scope_891) via ad_98, while Colorado (scope_890) has zero remaining capacity due to local stock limits. This leaves an unallocated budget of $65 from the total $130 case budget. Secondary uninstall rates remained safely below the 10% limit."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

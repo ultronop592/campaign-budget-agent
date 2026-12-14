@@ -1,0 +1,102 @@
+{
+  "case_id": "case_389",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_389",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "audited rate must be at least 75%"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_527"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_527"
+      },
+      "spend_usd": 187.77,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "target_company_share_of_booked_demos",
+        "value": 75.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 75,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_527"
+      },
+      "spend_usd": 187.77,
+      "qualifying_outcomes": 57,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "target_company_share_of_booked_demos",
+        "value": 72.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 75,
+        "meets_limit": false
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_527",
+        "detail": "Northeast scope_527 is eligible with max spend USD 130 and allocated USD 130."
+      },
+      {
+        "source_id": "campaign_12",
+        "detail": "Campaign 12 total budget is USD 770."
+      }
+    ],
+    "rationale": "Ad variant ad_54 is allocated USD 130 for the Northeast Ramp campaign scope_527 because it successfully meets the secondary audit threshold with a 75.0% target company share of booked demos (meeting the >=75% requirement), whereas ad_55 fails the limit at 72.0%. Ad_54 achieves an efficient cost per outcome of 4.17 USD. No budget remains unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

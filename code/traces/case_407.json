@@ -1,0 +1,110 @@
+{
+  "case_id": "case_407",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_407",
+    "closed_scopes": [
+      "scope_1280"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1279"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1279"
+      },
+      "spend_usd": 686.49,
+      "qualifying_outcomes": 77,
+      "primary": {
+        "name": "net_value",
+        "value": 1315.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1279"
+      },
+      "spend_usd": 686.49,
+      "qualifying_outcomes": 77,
+      "primary": {
+        "name": "net_value",
+        "value": 1315.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_50",
+        "element": "ad_copy",
+        "proposed_change": "Add a delivery promise callout to the Cozy Cottage playset copy to assist late gift shoppers.",
+        "reference": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1279",
+        "detail": "Northeast scope with max spend 125.0 USD."
+      },
+      {
+        "source_id": "scope_1280",
+        "detail": "Midwest scope marked ineligible."
+      }
+    ],
+    "rationale": "We allocate the full $125 budget to ad_50 under scope_1279, with $0 unallocated. Scope_1280 in the Midwest is closed. The ad satisfies the secondary limit for late gift delivery rate (<= 8%) and delivers a strong positive net value."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

@@ -1,0 +1,165 @@
+{
+  "case_id": "case_402",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_402",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1425"
+      },
+      "allocation_usd": 52
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1426"
+      },
+      "allocation_usd": 83
+    }
+  ],
+  "unallocated_budget_usd": 10,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1425"
+      },
+      "spend_usd": 1622.61,
+      "qualifying_outcomes": 231,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_70",
+      "scope": {
+        "scope_id": "scope_1425"
+      },
+      "spend_usd": 1622.61,
+      "qualifying_outcomes": 319,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 13.04,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1426"
+      },
+      "spend_usd": 1622.61,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 4.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_67",
+        "element": "video_segments",
+        "proposed_change": "Test featuring retailer availability before the festive montage in the animated video.",
+        "reference": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_67",
+          "ad_70"
+        ],
+        "varied": [
+          "ad_variant_id",
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "audience"
+        ],
+        "decision_rule": "Choose the creative variant that achieves a lower cost per verified multipack order without exceeding the 8 percent stock-related cancellation rate limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1425",
+        "detail": "Greater London scope with max spend 145.0 USD."
+      },
+      {
+        "source_id": "scope_1426",
+        "detail": "West Midlands scope with max spend 145.0 USD."
+      },
+      {
+        "source_id": "ad-limit_574",
+        "detail": "Ad limit 574 spend clearance of 52.0 USD for ad_67."
+      },
+      {
+        "source_id": "ad-limit_575",
+        "detail": "Ad limit 575 spend clearance of 83.0 USD for ad_68."
+      }
+    ],
+    "rationale": "The budget of $145 is split with $52 allocated to ad_67 in Greater London and $83 allocated to ad_68 in the West Midlands, leaving $10 unallocated. Both active allocations meet the stock-related cancellation rate secondary limit of <= 8%. The proposed creative test will evaluate whether showing retailer availability earlier affects performance, but should not disrupt today's spend pending approval."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

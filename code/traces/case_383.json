@@ -1,0 +1,145 @@
+{
+  "case_id": "case_383",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_383",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_85": 120.0,
+      "ad_86": 120.0
+    },
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1417"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_1418"
+      },
+      "allocation_usd": 50
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1417"
+      },
+      "spend_usd": 456.88,
+      "qualifying_outcomes": 216,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.97,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_1418"
+      },
+      "spend_usd": 456.88,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.79,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "ad_copy",
+        "proposed_change": "Test stating PIN-code eligibility explicitly in the ad copy to see if it reduces mismatched clicks.",
+        "reference": "ad_171"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_85",
+          "ad_171"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media",
+          "placement",
+          "CTA"
+        ],
+        "decision_rule": "Select the ad variant that achieves a lower cost per completed first app order while keeping the delivery failure rate within the 10% limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1417",
+        "detail": "Allocation of USD 70 for ad_85 supporting Hyderabad."
+      },
+      {
+        "source_id": "scope_1418",
+        "detail": "Allocation of USD 50 for ad_86 supporting Pune."
+      },
+      {
+        "source_id": "ad-limit_558",
+        "detail": "Current signed spend clearance of USD 70 for ad_85."
+      },
+      {
+        "source_id": "ad-limit_559",
+        "detail": "Current signed spend clearance of USD 50 for ad_86."
+      }
+    ],
+    "rationale": "The client has USD 120 left, which is fully allocated across next week's budget to support first paid delivered eligible app orders with USD 70 assigned to ad_85 and USD 50 assigned to ad_86 under the shared cap of USD 120. Secondary limit checks confirm both variants maintain delivery failure rates well below the 10% limit (7.97% and 7.79% respectively). A creative test comparing ad_85 and ad_171 is proposed to address whether stating PIN-code eligibility reduces mismatched clicks."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

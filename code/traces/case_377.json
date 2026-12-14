@@ -1,0 +1,116 @@
+{
+  "case_id": "case_377",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_377",
+    "closed_scopes": [
+      "scope_1267"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2218"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_1266"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_1266"
+      },
+      "spend_usd": 1414.72,
+      "qualifying_outcomes": 256,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.53,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_1266"
+      },
+      "spend_usd": 1414.72,
+      "qualifying_outcomes": 320,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "bundle_offer",
+        "proposed_change": "Introduce a bundled breakfast deal combining food items and a medium coffee inspired by peer creative.",
+        "reference": "ad_17"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1266",
+        "detail": "Seattle scope allocated USD 130."
+      },
+      {
+        "source_id": "campaign_03",
+        "detail": "Campaign total budget USD 580 with testing allowance up to USD 280."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Confirmed ad variant ad_13 with a cost per outcome of USD 4.42."
+      }
+    ],
+    "rationale": "Client spend of USD 130 is fully allocated to scope_1266 for ad_13, which achieved an efficient cost per outcome of USD 4.42 and a 6.52% uninstall rate (below the 10% limit). Peer creative from Dunkin' inspires bundled meal offers for future creative exploration."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

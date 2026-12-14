@@ -1,0 +1,102 @@
+{
+  "case_id": "case_380",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_380",
+    "closed_scopes": [
+      "scope_522"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_521"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_521"
+      },
+      "spend_usd": 538.79,
+      "qualifying_outcomes": 56,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 88.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 85,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_521"
+      },
+      "spend_usd": 538.79,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 81.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 85,
+        "meets_limit": false
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_521",
+        "detail": "Greater London scope allocation of 135 USD."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Selected ad variant ad_21 meeting the secondary approved poster share limit of 88.33%."
+      }
+    ],
+    "rationale": "For case_380, the budget of 135 USD is allocated to scope_521 using ad variant ad_21. Variant ad_23 failed the secondary limit requirement for approved poster share of QR entries (81.67% < 85%), making ad_21 the lowest-cost eligible choice meeting all constraints. Unallocated budget is 0 USD."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

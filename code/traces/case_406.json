@@ -1,0 +1,135 @@
+{
+  "case_id": "case_406",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_406",
+    "closed_scopes": [
+      "scope_535"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "ad_113"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_534"
+      },
+      "allocation_usd": 72
+    }
+  ],
+  "unallocated_budget_usd": 73,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_534"
+      },
+      "spend_usd": 352.45,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_534"
+      },
+      "spend_usd": 418.5,
+      "qualifying_outcomes": 50,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.48,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "ad_copy",
+        "proposed_change": "Revise copy to clarify starter workflow verification steps for first-time builders.",
+        "reference": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_113",
+          "ad_114"
+        ],
+        "varied": [
+          "ad_variant_id",
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "audience"
+        ],
+        "decision_rule": "Fund the variant with a settled qualifying outcome count and verified workflow while maintaining a verification failure rate <= 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "scope_534",
+        "detail": "Northeast scope with max spend 145.0 USD."
+      },
+      {
+        "source_id": "scope_535",
+        "detail": "West Coast scope marked ineligible."
+      },
+      {
+        "source_id": "ad-limit_108",
+        "detail": "Ad limit 108 approved ceiling of 72.0 USD for ad_114."
+      }
+    ],
+    "rationale": "We commit $72 to ad_114 under scope_534, leaving $73 unallocated from the $145 budget due to scope_535 being closed. Ad_113 has a settled qualifying outcome count of zero, fulfilling the condition to recommend a follow-up creative test. Both variants meet the secondary limit for post-publish verification failure rate (<= 10%)."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

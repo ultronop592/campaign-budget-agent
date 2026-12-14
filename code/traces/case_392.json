@@ -1,0 +1,144 @@
+{
+  "case_id": "case_392",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_392",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {
+      "ad_24": 125.0,
+      "ad_25": 125.0
+    },
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_1421"
+      },
+      "allocation_usd": 80
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_1422"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_1421"
+      },
+      "spend_usd": 797.3,
+      "qualifying_outcomes": 140,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 4.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_1422"
+      },
+      "spend_usd": 797.3,
+      "qualifying_outcomes": 98,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_25",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate finance-specific examples into the ad copy to test if it makes the right guide easier to recognize.",
+        "reference": "ad_25"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_24",
+          "ad_25"
+        ],
+        "varied": [
+          "ad_copy",
+          "media_files"
+        ],
+        "held_fixed": [
+          "channel",
+          "platform"
+        ],
+        "decision_rule": "Test whether finance-specific examples in ad_25 increase unique intended PDF downloads compared to ad_24 while keeping the failed guide delivery rate at or below 8 percent."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_566",
+        "detail": "Max spend USD 80.0 allocated to ad_24 under scope_1421."
+      },
+      {
+        "source_id": "ad-limit_567",
+        "detail": "Max spend USD 60.0 allocated to ad_25 under scope_1422."
+      },
+      {
+        "source_id": "scope_1421",
+        "detail": "US audience scope with max spend USD 115.0."
+      },
+      {
+        "source_id": "scope_1422",
+        "detail": "Canada audience scope with max spend USD 140.0."
+      }
+    ],
+    "rationale": "The current rollout allocates USD 80 to ad_24 and USD 60 to ad_25, totaling the remaining $140 budget with zero unallocated funds. Both variants meet the secondary metric limit with failed guide delivery rates below the 8 percent threshold (4.6 percent for ad_24 and 5.68 percent for ad_25). A proposed comparison is included to test the second variant (ad_25) incorporating finance-specific examples to evaluate unique intended PDF downloads."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

@@ -1,0 +1,104 @@
+{
+  "case_id": "case_398",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_398",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_900"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_900"
+      },
+      "spend_usd": 446.95,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.06,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.72,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_901"
+      },
+      "spend_usd": 446.95,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.59,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.34,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_321",
+        "detail": "Updated operations approval for worker slots on scope_900 for ad_135 with max spend of 125.0 USD."
+      },
+      {
+        "source_id": "scope_900",
+        "detail": "Northeast scope with eligible status."
+      },
+      {
+        "source_id": "scope_901",
+        "detail": "West Coast scope with max spend 75.0 USD."
+      }
+    ],
+    "rationale": "The budget of USD 125 is fully allocated to ad_135 on scope_900, leaving USD 0 unallocated. Secondary limits for first exercise test failure rate <= 12% are satisfied at 9.72%. Ad-limit_321 correctly bounds the local operations approval."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

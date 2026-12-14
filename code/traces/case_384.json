@@ -1,0 +1,112 @@
+{
+  "case_id": "case_384",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_384",
+    "closed_scopes": [
+      "scope_1272"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [
+      "delivery_2225"
+    ],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1271"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1271"
+      },
+      "spend_usd": 1061.7,
+      "qualifying_outcomes": 225,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_1271"
+      },
+      "spend_usd": 1061.7,
+      "qualifying_outcomes": 165,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_93",
+        "element": "ad_copy",
+        "proposed_change": "Adopt an engagement target inspired by New Balance's promotional style offering percentage-off select styles.",
+        "reference": "ad_95"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1271",
+        "detail": "Active scope in California with max spend USD 125.0."
+      },
+      {
+        "source_id": "scope_1272",
+        "detail": "Closed scope in New York."
+      }
+    ],
+    "rationale": "The allocation of $125 is directed to scope_1271 using ad_92, fully utilizing the budget for retained Air Monarch IV orders. Secondary return rates are within the 10% limit. New Balance's peer creative (ad_95) provides an engagement framing that can inspire future creative tests."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

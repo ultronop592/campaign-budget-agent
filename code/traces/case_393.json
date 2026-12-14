@@ -1,0 +1,124 @@
+{
+  "case_id": "case_393",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify",
+    "retry"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_393",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_144",
+      "scope": {
+        "scope_id": "scope_129"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_129"
+      },
+      "spend_usd": 464.45,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 10.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_144",
+      "scope": {
+        "scope_id": "scope_129"
+      },
+      "spend_usd": 464.45,
+      "qualifying_outcomes": 130,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 10.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_393",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy",
+          "CTA changed from “Learn More” to “See Details”"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_144) achieved 130 qualifying outcomes at a cost per outcome of USD 3.57 and secondary rejection rate of 10.89%, outperforming Arm A (ad_01) which had 60 outcomes at USD 7.74 and 10.71% rejection rate."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_393",
+        "detail": "Comparison results and test details between ad_01 and ad_144."
+      },
+      {
+        "source_id": "scope_129",
+        "detail": "Scope 129 allocation and performance in New York City."
+      }
+    ],
+    "rationale": "The allocation of USD 120 was directed entirely to scope_129 using ad_variant_id ad_144 with no unallocated budget remaining. Secondary limit checks confirm that the kit eligibility rejection rate of 10.89% meets the required limit of <= 12%. Based on comparison ab-test_393, the creative edit and CTA change in ad_144 successfully improved verified eligible kit requests."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": true
+}

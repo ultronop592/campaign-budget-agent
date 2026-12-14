@@ -1,0 +1,108 @@
+{
+  "case_id": "case_38",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_38",
+    "closed_scopes": [
+      "scope_330"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": false,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": [
+      "max_cancellation_rate"
+    ]
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_329"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_329"
+      },
+      "spend_usd": 1007.36,
+      "qualifying_outcomes": 384,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_329"
+      },
+      "spend_usd": 1007.36,
+      "qualifying_outcomes": 304,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad_67",
+        "detail": "Ad variant ad_67 delivered 384 qualifying outcomes at a cost per outcome of $2.62 and an 8.0% stock-related cancellation rate."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Ad variant ad_68 achieved 304 qualifying outcomes at a cost per outcome of $3.31 and a 6.0% stock-related cancellation rate."
+      },
+      {
+        "source_id": "scope_329",
+        "detail": "Scope scope_329 is eligible for funding, whereas scope_330 is closed."
+      }
+    ],
+    "rationale": "In the eligible region of Greater London (scope_329), ad_67 achieved a lower cost per outcome of $2.62 compared to $3.31 for ad_68. Both variants satisfy the stock-related cancellation rate threshold of <= 8%, with ad_67 exactly at 8.0%. Consequently, the entire $145 block is allocated to ad_67 in scope_329, leaving $0 unallocated."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

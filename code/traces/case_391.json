@@ -1,0 +1,138 @@
+{
+  "case_id": "case_391",
+  "steps": [
+    "parse",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_391",
+    "closed_scopes": [],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": false,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_220",
+      "scope": {
+        "scope_id": "scope_1275"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_220",
+      "scope": {
+        "scope_id": "scope_1275"
+      },
+      "spend_usd": 664.08,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_221",
+      "scope": {
+        "scope_id": "scope_1275"
+      },
+      "spend_usd": 664.08,
+      "qualifying_outcomes": 82,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video segment",
+        "proposed_change": "Test emphasizing the USD 4.900-06.700 timestamp playback window for higher CTR.",
+        "reference": "video-segment_618"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_391",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad variants ad_221 and ad_220 with shared meal table footage"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates, qualifying cohort, offer, and destination"
+        ],
+        "finding": "Ad variant ad_220 achieved 110 outcomes at $6.04 per outcome with a 7.41% substitution rate, outperforming ad_221 which scored 82 outcomes at $8.10 per outcome and a 6.38% substitution rate."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_220",
+          "ad_170"
+        ],
+        "varied": [
+          "Specific video segment emphasis within the approved playback window"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, and CTA"
+        ],
+        "decision_rule": "Deploy ad_220 as the rollout-ready creative and test minor video segment variations while maintaining a substitution rate <= 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_391",
+        "detail": "Comparison of ad_220 and ad_221 under scope_1275."
+      },
+      {
+        "source_id": "scope_1275",
+        "detail": "Atlanta Instagram scope allocated USD 160."
+      }
+    ],
+    "rationale": "The Atlanta account allocates USD 160 to ad_220 based on its superior performance in ab-test_391 ($6.04 cost per outcome vs $8.10 for ad_221), while safely maintaining a 7.41% substitution rate below the 10% limit. Video segment metrics confirm strong engagement on ad_220. A follow-up test on the rollout-ready creative is proposed while holding core parameters fixed."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}

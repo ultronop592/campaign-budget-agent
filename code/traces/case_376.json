@@ -1,0 +1,145 @@
+{
+  "case_id": "case_376",
+  "steps": [
+    "parse",
+    "media",
+    "tools",
+    "allocate",
+    "write",
+    "verify"
+  ],
+  "parsed_conditions": {
+    "case_id": "case_376",
+    "closed_scopes": [
+      "scope_1264"
+    ],
+    "min_outcomes": null,
+    "unit_values": {},
+    "wants_creative": true,
+    "wants_test": true,
+    "test_cost_per_arm": null,
+    "test_fee": null,
+    "test_deadline": null,
+    "wants_forecast": false,
+    "reference_delivery_ids": [],
+    "other_conditions": []
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_205",
+      "scope": {
+        "scope_id": "scope_1263"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_204",
+      "scope": {
+        "scope_id": "scope_1263"
+      },
+      "spend_usd": 362.2,
+      "qualifying_outcomes": 34,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_205",
+      "scope": {
+        "scope_id": "scope_1263"
+      },
+      "spend_usd": 362.2,
+      "qualifying_outcomes": 46,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+      }
+    }
+  ],
+  "writer_output": {
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_205",
+        "element": "presentation",
+        "proposed_change": "Keep the opening shot featuring the presenter at an open laptop and maintain the currently approved CTA and asset.",
+        "reference": "ad_205"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_376",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation and traffic handoff CTA."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 02 using ad_205 achieved a lower cost per outcome of USD 7.87 compared to Arm 01's USD 10.65."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_205",
+          "ad_204"
+        ],
+        "varied": [
+          "Presentation style and CTA"
+        ],
+        "held_fixed": [
+          "Audience, placement, delivery dates, offer, and destination"
+        ],
+        "decision_rule": "Select ad_205 if cost per outcome remains lower and live-mode misrouting rate stays below 2%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_376",
+        "detail": "Completed A/B test comparing arm_01 (ad_204) and arm_02 (ad_205)."
+      },
+      {
+        "source_id": "ad-limit_843",
+        "detail": "Signed trafficking handoff for both trial variants with max spend USD 140."
+      },
+      {
+        "source_id": "scope_1263",
+        "detail": "US Eastern scope allocated USD 140."
+      }
+    ],
+    "rationale": "Ad_205 is selected to go live today given its superior cost per outcome (USD 7.87 vs USD 10.65) while maintaining a 0.0% live-mode misrouting rate against the 2% limit. All USD 140 is fully allocated to scope_1263 with zero unallocated budget."
+  },
+  "verifier_ok": true,
+  "verifier_errors": [],
+  "retried": false
+}
